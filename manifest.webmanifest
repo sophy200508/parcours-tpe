@@ -1,0 +1,32 @@
+{
+ "name": "Parcours TPE",
+ "short_name": "Parcours TPE",
+ "lang": "fr",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "description": "Les cours de la formation Entrepreneur de la TPE, lisibles sans connexion.",
+ "display": "standalone",
+ "background_color": "#fbfbf2",
+ "theme_color": "#fbfbf2",
+ "icons": [
+  {
+   "src": "icones/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-512-masque.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

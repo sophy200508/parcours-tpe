@@ -1,0 +1,45 @@
+{
+ "formation": "Entrepreneur de la TPE",
+ "cours": [
+  {
+   "id": "bc1",
+   "code": "BC1",
+   "title": "Détecter et analyser les informations utiles à la création ou la reprise de la TPE",
+   "resume": "Macro-environnement, forces concurrentielles, benchmark, étude de marché, personas, SWOT, veille, circuits de financement et synthèse.",
+   "couleur": "#a8551b",
+   "prevus": []
+  },
+  {
+   "id": "bc2",
+   "code": "BC2",
+   "title": "Élaborer et piloter la stratégie opérationnelle de la TPE",
+   "resume": "52 h de formation et de tutorat : Business Circular Canvas, statut juridique, planification, objectifs SMART et PDCA, plan RH, pitch, réseau et pilotage.",
+   "couleur": "#d6127e",
+   "prevus": []
+  },
+  {
+   "id": "bc3",
+   "code": "BC3",
+   "title": "Contrôler la viabilité économique et financière de la TPE",
+   "resume": "36 h de formation et de tutorat : plan de financement et prêt, comptes prévisionnels, BFR, trésorerie mensuelle et plan à 13 semaines, rentabilité des projets (VAN, TRI), seuils de rentabilité, tableau de bord et analyse des écarts.",
+   "couleur": "#1e8a73",
+   "prevus": []
+  },
+  {
+   "id": "bc4",
+   "code": "BC4",
+   "title": "Élaborer l’action commerciale et de communication de la TPE",
+   "resume": "59 h de formation et de tutorat : techniques de vente (CAP, SONCAS), pitch deck commercial, storytelling, charte graphique, réseaux sociaux, usage éthique de l’IA, CRM et fidélisation, prospection multicanale.",
+   "couleur": "#5e4aa0",
+   "prevus": []
+  },
+  {
+   "id": "bc5",
+   "code": "BC5",
+   "title": "Conduire un projet entrepreneurial écoresponsable",
+   "resume": "17 h de formation et de tutorat : RSE et ISO 26000 dans la stratégie, parties prenantes et matérialité, KPI RSE et bilan carbone simplifié, méthode PDCA appliquée aux pratiques écoresponsables, communication transparente et sans écoblanchiment.",
+   "couleur": "#4d7c2a",
+   "prevus": []
+  }
+ ]
+}

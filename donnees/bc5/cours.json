@@ -1,0 +1,444 @@
+{
+ "id": "bc5",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "Conduire un projet entrepreneurial écoresponsable",
+   "minutes": 10,
+   "sections": [
+    "1. Pourquoi une TPE s’occupe de RSE",
+    "2. La démarche en cinq temps",
+    "3. Le fil rouge : où en est Nora en octobre 2027 ?",
+    "4. Ce que le cours n’est pas, et le fil juridique",
+    "5. À qui s’adresse ce cours et comment l’utiliser"
+   ],
+   "quiz": 0,
+   "glossary": 0,
+   "figures": 1,
+   "tables": 5
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Intégrer les principes de la RSE dans la stratégie",
+   "minutes": 20,
+   "sections": [
+    "1. Développement durable et RSE : de quoi parle-t-on ?",
+    "2. Les sept questions centrales de l’ISO 26000",
+    "3. Le cadre en décembre 2026 : ce qui s’impose, ce qui est choisi",
+    "4. Pourquoi une TPE s’engage",
+    "5. Faire le diagnostic de la reprise",
+    "6. Choisir ses priorités : la matrice de matérialité",
+    "7. Raison d’être et feuille de route 2027-2030"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 6
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Identifier et gérer les parties prenantes du projet",
+   "minutes": 18,
+   "sections": [
+    "1. Qu’est-ce qu’une partie prenante ?",
+    "2. Cartographier les parties prenantes du Fournil",
+    "3. Hiérarchiser : pouvoir, intérêt et saillance",
+    "4. Attentes et tensions : arbitrer en le disant",
+    "5. Construire un plan de dialogue",
+    "6. Réagir à une réclamation ou à une crise",
+    "7. Faire des parties prenantes des alliées"
+   ],
+   "quiz": 5,
+   "glossary": 13,
+   "figures": 3,
+   "tables": 5
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Définir et mesurer des KPI RSE",
+   "minutes": 19,
+   "sections": [
+    "1. Du principe à l’indicateur",
+    "2. Trois référentiels pour ne pas tout inventer",
+    "3. Les indicateurs environnementaux",
+    "4. Le bilan carbone simplifié",
+    "5. Les indicateurs sociaux et sociétaux",
+    "6. Le tableau de bord RSE du Fournil",
+    "7. Collecter sans y passer ses journées"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 6
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Appliquer la méthode PDCA aux pratiques écoresponsables",
+   "minutes": 19,
+   "sections": [
+    "1. Le PDCA, du coup d’éclat à l’amélioration continue",
+    "2. Premier cycle : l’énergie du fournil",
+    "3. Deuxième cycle : les emballages et les contenants",
+    "4. Troisième cycle : les invendus au-delà de 4 %",
+    "5. La boîte à outils du PDCA",
+    "6. Le PDCA de la démarche entière : la revue annuelle",
+    "7. Embarquer l’équipe"
+   ],
+   "quiz": 5,
+   "glossary": 12,
+   "figures": 3,
+   "tables": 6
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Communiquer de manière transparente et authentique sur les engagements RSE",
+   "minutes": 17,
+   "sections": [
+    "1. Pourquoi la transparence",
+    "2. Le cadre : ce que la loi interdit",
+    "3. Les règles d’une allégation honnête",
+    "4. Les labels : utiles, pas indispensables",
+    "5. Les supports : à chacun son message",
+    "6. Les questions difficiles",
+    "7. La communication interne et la charte"
+   ],
+   "quiz": 5,
+   "glossary": 12,
+   "figures": 2,
+   "tables": 5
+  }
+ ],
+ "glossary": [
+  [
+   "Développement durable",
+   "Développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs (rapport Brundtland, 1987).",
+   "ch1"
+  ],
+  [
+   "RSE (responsabilité sociétale des entreprises)",
+   "Responsabilité d’une entreprise vis-à-vis des effets qu’elle exerce sur la société et l’environnement ; elle se traduit par des décisions, des actions et des résultats mesurés.",
+   "ch1"
+  ],
+  [
+   "Partie prenante",
+   "Personne ou groupe qui influence l’entreprise ou qui est touché par ses décisions : salariés, clients, fournisseurs, banque, voisins, collectivité, etc.",
+   "ch1"
+  ],
+  [
+   "Question centrale",
+   "L’un des sept grands domaines de la responsabilité sociétale définis par l’ISO 26000 (gouvernance, droits de l’homme, conditions de travail, environnement, loyauté des pratiques, consommateurs, communautés).",
+   "ch1"
+  ],
+  [
+   "Autodiagnostic RSE",
+   "État des lieux réalisé par l’entreprise elle-même, question par question, pour repérer ses points forts et ses points faibles.",
+   "ch1"
+  ],
+  [
+   "Enjeu",
+   "Sujet sur lequel l’entreprise a un effet ou qui peut avoir un effet sur elle (énergie, invendus, sécurité, etc.).",
+   "ch1"
+  ],
+  [
+   "Matérialité",
+   "Importance d’un enjeu, à la fois pour les parties prenantes et pour l’entreprise ; un enjeu « matériel » mérite d’être piloté.",
+   "ch1"
+  ],
+  [
+   "Matrice de matérialité",
+   "Graphique qui place les enjeux selon deux notes (importance pour les parties prenantes, impact sur l’entreprise) pour choisir les priorités.",
+   "ch1"
+  ],
+  [
+   "Double matérialité",
+   "Principe du rapport de durabilité européen : regarder à la fois l’impact de l’entreprise sur la société et l’environnement, et l’impact de ces enjeux sur l’entreprise.",
+   "ch1"
+  ],
+  [
+   "Triple bilan",
+   "Idée de mesurer la performance sur trois plans : social, environnemental et économique (« people, planet, profit », Elkington, 1997).",
+   "ch1"
+  ],
+  [
+   "Valeur partagée",
+   "Idée de créer de la valeur économique en répondant à un besoin de la société (Porter et Kramer, 2011).",
+   "ch1"
+  ],
+  [
+   "Raison d’être",
+   "Phrase qui dit pourquoi l’entreprise existe, au-delà du profit ; elle peut être inscrite dans les statuts (facultatif).",
+   "ch1"
+  ],
+  [
+   "Société à mission",
+   "Société dont les statuts fixent une raison d’être et des objectifs sociaux et environnementaux, suivis par un comité ou un référent et vérifiés par un organisme tiers indépendant.",
+   "ch1"
+  ],
+  [
+   "Feuille de route RSE",
+   "Plan de quelques engagements datés, chacun avec un responsable, un coût et un indicateur.",
+   "ch1"
+  ],
+  [
+   "Partie prenante interne, externe",
+   "Interne : membre de l’entreprise (dirigeant, salariés). Externe : personne ou groupe extérieur (clients, fournisseurs, banque, voisins, collectivité).",
+   "ch2"
+  ],
+  [
+   "Partie prenante directe, indirecte",
+   "Directe : liée à l’entreprise par un contrat ou un échange (client, fournisseur, banque). Indirecte : touchée ou influente sans contrat (voisins, association, mairie, concurrents).",
+   "ch2"
+  ],
+  [
+   "Cartographie des parties prenantes",
+   "Représentation de toutes les parties prenantes d’une entreprise, souvent en cercles autour d’elle, pour n’en oublier aucune.",
+   "ch2"
+  ],
+  [
+   "Matrice pouvoir / intérêt",
+   "Grille (attribuée à Mendelow, 1981) qui classe les parties prenantes selon leur pouvoir d’influence et leur intérêt pour les décisions : acteurs clés, tenir satisfait, tenir informé, effort minimal.",
+   "ch2"
+  ],
+  [
+   "Saillance",
+   "Degré de priorité qu’une entreprise accorde à une partie prenante ; il dépend de trois attributs : pouvoir, légitimité, urgence (Mitchell, Agle et Wood, 1997).",
+   "ch2"
+  ],
+  [
+   "Légitimité",
+   "Caractère fondé de la relation ou de la demande d’une partie prenante (contrat, droit, risque qu’elle supporte du fait de l’entreprise).",
+   "ch2"
+  ],
+  [
+   "Urgence",
+   "Caractère pressant d’une demande : elle ne peut pas attendre, ou elle compte beaucoup pour celui qui la porte.",
+   "ch2"
+  ],
+  [
+   "Partie prenante définitive",
+   "Partie prenante qui réunit pouvoir, légitimité et urgence ; elle est prioritaire.",
+   "ch2"
+  ],
+  [
+   "Plan de dialogue",
+   "Tableau qui fixe, pour chaque partie prenante, le niveau d’échange (informer, consulter, associer, coopérer), l’outil, la fréquence et le responsable.",
+   "ch2"
+  ],
+  [
+   "Consultation",
+   "Démarche qui demande l’avis des parties prenantes avant de décider, et qui leur dit ensuite ce qui en a été retenu.",
+   "ch2"
+  ],
+  [
+   "Convention de don",
+   "Accord écrit entre un commerce et une association sur les dons d’invendus : quantités, collecte, responsabilités, reçus.",
+   "ch2"
+  ],
+  [
+   "Mécénat",
+   "Don à un organisme d’intérêt général ; pour une entreprise, il ouvre droit à une réduction d’impôt (art. 238 bis du Code général des impôts).",
+   "ch2"
+  ],
+  [
+   "Trouble anormal de voisinage",
+   "Nuisance (bruit, odeur, vibration) qui dépasse ce que l’on doit normalement supporter entre voisins ; il engage la responsabilité de son auteur, même sans faute.",
+   "ch2"
+  ],
+  [
+   "Indicateur (KPI)",
+   "Chiffre suivi dans le temps qui dit si un objectif est atteint ; il a une formule, une unité, une source et un responsable.",
+   "ch3"
+  ],
+  [
+   "Cible",
+   "Valeur que l’on veut atteindre à une date donnée pour un indicateur.",
+   "ch3"
+  ],
+  [
+   "Seuil d’alerte",
+   "Valeur qui déclenche une discussion et une action, sans attendre la fin de l’année.",
+   "ch3"
+  ],
+  [
+   "Situation de référence",
+   "Valeur de départ d’un indicateur, à laquelle on compare les années suivantes.",
+   "ch3"
+  ],
+  [
+   "Indicateur d’intensité",
+   "Indicateur rapporté à l’activité (par exemple des kWh par k€ de chiffre d’affaires), pour comparer des années où l’activité change.",
+   "ch3"
+  ],
+  [
+   "Indicateur de suivi",
+   "Indicateur que l’on observe sans lui fixer de cible, parce que sa hausse ou sa baisse n’est pas un but en soi.",
+   "ch3"
+  ],
+  [
+   "Gaz à effet de serre",
+   "Gaz qui retient la chaleur dans l’atmosphère : dioxyde de carbone, méthane, protoxyde d’azote, fluides frigorigènes.",
+   "ch3"
+  ],
+  [
+   "CO₂e (équivalent CO₂)",
+   "Unité commune qui convertit tous les gaz à effet de serre en quantité de CO₂ ayant le même effet sur le climat.",
+   "ch3"
+  ],
+  [
+   "Donnée d’activité",
+   "Quantité mesurée dans l’entreprise et utilisée dans le bilan carbone : kilos de farine, kWh, litres de gazole, euros d’achats.",
+   "ch3"
+  ],
+  [
+   "Facteur d’émission",
+   "Coefficient qui convertit une donnée d’activité en émissions (par exemple des kg de CO₂e par kilo de farine).",
+   "ch3"
+  ],
+  [
+   "Scopes 1, 2 et 3",
+   "Les trois périmètres du bilan carbone : émissions directes (1), émissions liées à l’énergie achetée (2), autres émissions indirectes, en amont et en aval (3).",
+   "ch3"
+  ],
+  [
+   "Pouvoir de réchauffement global",
+   "Nombre qui compare l’effet d’un gaz sur le climat à celui du CO₂, sur cent ans.",
+   "ch3"
+  ],
+  [
+   "Tableau de bord RSE",
+   "Page unique qui réunit une douzaine d’indicateurs RSE avec leurs cibles, leurs seuils d’alerte et leur couleur.",
+   "ch3"
+  ],
+  [
+   "Taux d’absentéisme",
+   "Part du temps de travail prévu perdue pour maladie ou accident ; les congés et la formation n’en font pas partie.",
+   "ch3"
+  ],
+  [
+   "Amélioration continue",
+   "Façon de progresser par petits pas répétés, en mesurant avant et après chaque changement.",
+   "ch4"
+  ],
+  [
+   "PDCA (roue de Deming)",
+   "Cycle en quatre étapes : préparer (Plan), faire (Do), vérifier (Check), ancrer ou corriger (Act).",
+   "ch4"
+  ],
+  [
+   "Cause racine",
+   "Cause première d’un problème, sur laquelle on peut agir ; tant qu’elle demeure, le problème revient.",
+   "ch4"
+  ],
+  [
+   "Diagramme d’Ishikawa",
+   "Schéma en arête de poisson qui classe les causes possibles d’un problème par familles (matériel, méthodes, main-d’œuvre, mesure, milieu, matière).",
+   "ch4"
+  ],
+  [
+   "5 pourquoi",
+   "Méthode qui consiste à demander plusieurs fois « pourquoi ? » pour remonter d’un constat à sa cause racine.",
+   "ch4"
+  ],
+  [
+   "Plan d’action",
+   "Tableau qui dit, pour chaque action, qui la fait, pour quand, à quel coût et où elle en est.",
+   "ch4"
+  ],
+  [
+   "Standard",
+   "Meilleure façon connue de faire un geste aujourd’hui, écrite, courte et affichée là où le geste se fait.",
+   "ch4"
+  ],
+  [
+   "Référent",
+   "Salarié qui suit un sujet (énergie, invendus, emballages), relève l’indicateur et anime les essais, sans autorité hiérarchique nouvelle.",
+   "ch4"
+  ],
+  [
+   "Revue RSE annuelle",
+   "Réunion qui, après la clôture des comptes, relit les indicateurs, explique les écarts et met à jour la feuille de route.",
+   "ch4"
+  ],
+  [
+   "Système de management environnemental",
+   "Organisation écrite par laquelle une entreprise fixe, suit et améliore ses résultats environnementaux ; la norme ISO 14001 en donne un modèle.",
+   "ch4"
+  ],
+  [
+   "Consigne",
+   "Somme versée pour un contenant réutilisable et rendue quand il revient.",
+   "ch4"
+  ],
+  [
+   "Fluide frigorigène",
+   "Gaz qui circule dans un groupe froid ; certains réchauffent fortement le climat quand ils fuient.",
+   "ch4"
+  ],
+  [
+   "Allégation environnementale",
+   "Tout message, texte, image, logo ou nom, qui laisse entendre qu’un produit ou une entreprise a un effet positif, ou moins négatif, sur l’environnement.",
+   "ch5"
+  ],
+  [
+   "Allégation générique",
+   "Allégation vague, comme « écologique », « vert » ou « durable », qui ne précise ni sur quoi elle porte ni de combien.",
+   "ch5"
+  ],
+  [
+   "Écoblanchiment (greenwashing)",
+   "Communication qui donne une image plus écologique que la réalité, par exagération, imprécision ou omission.",
+   "ch5"
+  ],
+  [
+   "Écosilence (greenhushing)",
+   "Fait de taire ses actions environnementales par peur d’être critiqué ou de commettre une erreur.",
+   "ch5"
+  ],
+  [
+   "Pratique commerciale trompeuse",
+   "Message qui induit ou peut induire le consommateur en erreur, par une affirmation fausse ou une omission ; elle est sanctionnée par le code de la consommation.",
+   "ch5"
+  ],
+  [
+   "Compensation carbone",
+   "Financement de projets qui évitent ou absorbent des émissions ailleurs ; elle ne réduit pas les émissions de l’entreprise elle-même.",
+   "ch5"
+  ],
+  [
+   "Neutralité carbone",
+   "Équilibre entre les émissions et les absorptions ; à l’échelle d’une entreprise ou d’un produit, l’allégation est strictement encadrée.",
+   "ch5"
+  ],
+  [
+   "Label de durabilité",
+   "Marque de confiance volontaire qui distingue un produit, un service ou une entreprise pour ses caractéristiques environnementales ou sociales.",
+   "ch5"
+  ],
+  [
+   "Organisme certificateur",
+   "Organisme agréé qui contrôle le respect d’un cahier des charges, comme celui de l’agriculture biologique, et délivre le certificat.",
+   "ch5"
+  ],
+  [
+   "Dossier de preuves",
+   "Classement des documents (factures, relevés, certificats) qui justifient chaque chiffre publié.",
+   "ch5"
+  ],
+  [
+   "Bilan RSE d’une page",
+   "Document court, publié chaque année, qui présente les indicateurs, les écarts, ce qui n’a pas marché et les prochaines étapes.",
+   "ch5"
+  ],
+  [
+   "Charte de communication responsable",
+   "Quelques règles écrites que l’entreprise applique à tout message sur ses engagements, avec une personne qui valide.",
+   "ch5"
+  ]
+ ]
+}

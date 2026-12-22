@@ -1,0 +1,748 @@
+{
+ "id": "bc4",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "Vendre et faire connaître : élaborer l’action commerciale et de communication de la TPE",
+   "minutes": 9,
+   "sections": [
+    "1. De la stratégie et des chiffres à l’action commerciale",
+    "2. À qui s’adresse ce cours et comment l’utiliser",
+    "3. La démarche d’ensemble",
+    "4. Le fil rouge : où en est Nora ?",
+    "5. Le calendrier commercial du projet"
+   ],
+   "quiz": 0,
+   "glossary": 0,
+   "figures": 1,
+   "tables": 5
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Maîtriser les techniques de vente CAP et SONCAS",
+   "minutes": 25,
+   "sections": [
+    "1. Vendre en TPE : une relation, pas une transaction",
+    "2. Les six étapes de l’entretien de vente",
+    "3. La découverte : questionner, écouter, reformuler",
+    "4. SONCAS : repérer le mobile d’achat",
+    "5. CAP : construire l’argumentaire",
+    "6. Traiter les objections",
+    "7. Conclure, vendre plus sans forcer, fidéliser",
+    "8. Former l’équipe de vente",
+    "9. Vendre aux professionnels : la visite des 25 clients"
+   ],
+   "quiz": 5,
+   "glossary": 15,
+   "figures": 3,
+   "tables": 9
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Concevoir un pitch deck commercial convaincant",
+   "minutes": 17,
+   "sections": [
+    "1. Du pitch de financement au pitch commercial",
+    "2. La structure d’un deck commercial en dix diapositives",
+    "3. Les règles de conception",
+    "4. Application 1 : l’offre de restauration collective",
+    "5. Application 2 : le dépôt-relais et le partenariat des halles",
+    "6. Le script, les cinq minutes et les questions",
+    "7. Le document à laisser et le suivi"
+   ],
+   "quiz": 5,
+   "glossary": 12,
+   "figures": 3,
+   "tables": 7
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Utiliser le storytelling au service de la marque",
+   "minutes": 24,
+   "sections": [
+    "1. Pourquoi raconter une histoire",
+    "2. Trois cadres pour construire le récit",
+    "3. Collecter la matière : écouter avant d’écrire",
+    "4. La plateforme de marque",
+    "5. Application : raconter la reprise sans effacer les Lebrun",
+    "6. Décliner le récit sur tous les supports",
+    "7. Authenticité et preuves : ne raconter que du vrai",
+    "8. Atelier : écrire, tester, corriger",
+    "9. Mesurer l’effet du récit"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 4,
+   "tables": 11
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Construire une charte graphique et une identité visuelle",
+   "minutes": 25,
+   "sections": [
+    "1. Identité visuelle et charte graphique",
+    "2. Les composants de l’identité",
+    "3. Auditer l’existant : photographier, trier, décider",
+    "4. Décliner l’identité sur les supports",
+    "5. Faire évoluer une identité reprise",
+    "6. Travailler avec un graphiste",
+    "7. Protéger la marque et faire autoriser l’enseigne",
+    "8. Les outils",
+    "9. La mini-charte graphique en quatre pages"
+   ],
+   "quiz": 5,
+   "glossary": 15,
+   "figures": 4,
+   "tables": 13
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Animer les réseaux sociaux avec une stratégie éditoriale",
+   "minutes": 28,
+   "sections": [
+    "1. Choisir ses réseaux selon ses cibles",
+    "2. Partir des personas et fixer des objectifs",
+    "3. Ligne éditoriale et piliers de contenu",
+    "4. Le calendrier éditorial d’un trimestre",
+    "5. Produire vite et bien",
+    "6. Animer une communauté",
+    "7. Mesurer les résultats",
+    "8. Le temps et le budget"
+   ],
+   "quiz": 5,
+   "glossary": 15,
+   "figures": 4,
+   "tables": 15
+  },
+  {
+   "id": "ch6",
+   "num": 6,
+   "title": "Utiliser l’IA de manière éthique pour la communication",
+   "minutes": 23,
+   "sections": [
+    "1. Ce que l’IA générative sait faire pour une TPE",
+    "2. Bien rédiger un prompt",
+    "3. Les limites de l’IA",
+    "4. Le cadre : données, transparence, droits, loyauté",
+    "5. La charte d’usage de l’IA en 10 règles",
+    "6. L’éthique au-delà du droit",
+    "7. Mesurer le gain réel et garder la voix de la marque"
+   ],
+   "quiz": 5,
+   "glossary": 13,
+   "figures": 3,
+   "tables": 14
+  },
+  {
+   "id": "ch7",
+   "num": 7,
+   "title": "Mettre en place et exploiter un CRM",
+   "minutes": 25,
+   "sections": [
+    "1. La relation client : la stratégie avant le logiciel",
+    "2. Les données utiles et les autres",
+    "3. Le RGPD appliqué au fichier client",
+    "4. Choisir un outil",
+    "5. Paramétrer : fiches, pipeline, relances",
+    "6. Exploiter : segmentation RFM et campagnes",
+    "7. Les indicateurs de la relation client"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 4,
+   "tables": 16
+  },
+  {
+   "id": "ch8",
+   "num": 8,
+   "title": "Développer une prospection commerciale multicanale",
+   "minutes": 25,
+   "sections": [
+    "1. Cibler : qui prospecter en premier ?",
+    "2. Le plan de prospection",
+    "3. Le courriel de prospection",
+    "4. Le téléphone",
+    "5. Le terrain et les réseaux",
+    "6. La restauration collective et les marchés publics",
+    "7. Coordonner les canaux et mesurer"
+   ],
+   "quiz": 5,
+   "glossary": 15,
+   "figures": 4,
+   "tables": 14
+  }
+ ],
+ "glossary": [
+  [
+   "Entretien de vente",
+   "Échange entre un vendeur et un client, du premier regard au départ du client, en six étapes : accueil, découverte, argumentation, objections, conclusion, prise de congé.",
+   "ch1"
+  ],
+  [
+   "Découverte",
+   "Étape où le vendeur cherche à comprendre le besoin, les habitudes et les mobiles du client, par des questions et de l’écoute, avant de proposer quoi que ce soit.",
+   "ch1"
+  ],
+  [
+   "Question ouverte",
+   "Question qui appelle une réponse libre (« Qu’est-ce qui compte pour vous dans un pain ? »). Elle fait parler le client.",
+   "ch1"
+  ],
+  [
+   "Question fermée",
+   "Question qui appelle « oui », « non » ou un choix précis (« Tranché ou entier ? »). Elle fait préciser ou conclure.",
+   "ch1"
+  ],
+  [
+   "Reformulation",
+   "Redire avec ses mots ce que le client vient d’exprimer, pour vérifier que l’on a compris et lui montrer qu’on l’a écouté.",
+   "ch1"
+  ],
+  [
+   "Écoute active",
+   "Attitude qui consiste à laisser parler le client, sans l’interrompre, en montrant son attention et en relançant par de courtes questions.",
+   "ch1"
+  ],
+  [
+   "SONCAS",
+   "Grille des six mobiles d’achat : Sécurité, Orgueil, Nouveauté, Confort, Argent, Sympathie. SONCASE ajoute l’Environnement.",
+   "ch1"
+  ],
+  [
+   "Mobile d’achat",
+   "Raison profonde, souvent non dite, qui pousse un client à acheter : se rassurer, faire plaisir, gagner du temps, économiser…",
+   "ch1"
+  ],
+  [
+   "Frein",
+   "Raison qui retient le client d’acheter (prix, doute, habitude). Il s’exprime souvent par une objection.",
+   "ch1"
+  ],
+  [
+   "CAP",
+   "Méthode d’argumentation : Caractéristique (ce qu’est le produit), Avantage (ce qu’il apporte à ce client), Preuve (ce qui le démontre).",
+   "ch1"
+  ],
+  [
+   "Argumentaire",
+   "Document qui rassemble, produit par produit, les arguments CAP, les réponses aux objections et les ventes complémentaires à proposer.",
+   "ch1"
+  ],
+  [
+   "Objection",
+   "Remarque ou réserve du client pendant la vente. Elle montre son intérêt et se traite sans contredire : accueillir, reformuler, questionner, répondre.",
+   "ch1"
+  ],
+  [
+   "Vente complémentaire",
+   "Proposer un produit qui accompagne l’achat (une viennoiserie avec le pain, une boisson avec le sandwich) ; en anglais, cross-selling.",
+   "ch1"
+  ],
+  [
+   "Montée en gamme",
+   "Proposer une version plus complète ou de meilleure qualité du produit demandé (la formule plus complète) ; en anglais, upselling.",
+   "ch1"
+  ],
+  [
+   "Panier moyen",
+   "Chiffre d’affaires divisé par le nombre de tickets de caisse sur une période.",
+   "ch1"
+  ],
+  [
+   "Pitch commercial",
+   "Présentation courte et structurée d’une offre à un client ou à un partenaire, qui se termine par une demande précise (un essai, une commande, un rendez-vous).",
+   "ch2"
+  ],
+  [
+   "Pitch deck",
+   "Suite de diapositives qui accompagne le pitch ; en commercial, 8 à 12 diapositives, une idée par diapositive.",
+   "ch2"
+  ],
+  [
+   "Titre-message",
+   "Titre de diapositive rédigé comme une phrase qui dit ce qu’il faut retenir (« Votre pain livré avant 7 h ») plutôt que comme une étiquette (« Logistique »).",
+   "ch2"
+  ],
+  [
+   "Appel à l’action",
+   "Demande concrète formulée à la fin du pitch : ce que l’on attend du client et quand.",
+   "ch2"
+  ],
+  [
+   "Document à laisser",
+   "Version courte (une à deux pages) de l’offre, remise ou envoyée après le rendez-vous, lisible sans le présentateur.",
+   "ch2"
+  ],
+  [
+   "Gabarit",
+   "Fichier de présentation qui fixe les couleurs, les polices, le logo et la mise en page des diapositives ; on le réutilise pour chaque nouveau deck.",
+   "ch2"
+  ],
+  [
+   "Notes de l’orateur",
+   "Texte associé à chaque diapositive, visible du seul présentateur : on y écrit le script.",
+   "ch2"
+  ],
+  [
+   "Restauration collective",
+   "Repas servis par une collectivité ou un établissement à ses usagers : cantine scolaire, crèche, EHPAD, restaurant d’entreprise.",
+   "ch2"
+  ],
+  [
+   "Dépôt-relais",
+   "Point de vente tiers (épicerie, café) qui vend les produits de la boulangerie pour son compte, contre une commission ; la boulangerie reste propriétaire des produits et reprend les invendus.",
+   "ch2"
+  ],
+  [
+   "Commission",
+   "Rémunération du dépositaire, calculée en pourcentage du chiffre d’affaires qu’il réalise avec les produits en dépôt.",
+   "ch2"
+  ],
+  [
+   "Référence client",
+   "Client existant, cité avec son accord, dont la satisfaction sert de preuve auprès d’un prospect.",
+   "ch2"
+  ],
+  [
+   "Acheteur public",
+   "Collectivité ou établissement public soumis au Code de la commande publique (crèche municipale, cantine, hôpital…).",
+   "ch2"
+  ],
+  [
+   "Storytelling",
+   "Art de raconter une histoire vraie et structurée pour transmettre un message, faire comprendre et faire retenir une marque.",
+   "ch3"
+  ],
+  [
+   "Marque",
+   "Ensemble formé par un nom, des signes (logo, couleurs) et ce que les clients en pensent et en ressentent.",
+   "ch3"
+  ],
+  [
+   "Plateforme de marque",
+   "Document court qui fixe la mission, la vision, les valeurs, la promesse, le ton et les preuves de la marque ; il guide toute la communication.",
+   "ch3"
+  ],
+  [
+   "Mission",
+   "Ce que fait l’entreprise, pour qui, chaque jour.",
+   "ch3"
+  ],
+  [
+   "Vision",
+   "L’avenir que l’entreprise veut contribuer à construire.",
+   "ch3"
+  ],
+  [
+   "Valeurs",
+   "Les principes qui guident les décisions et les comportements de l’équipe.",
+   "ch3"
+  ],
+  [
+   "Promesse",
+   "Ce que le client peut attendre à chaque contact avec la marque.",
+   "ch3"
+  ],
+  [
+   "Preuve",
+   "Fait vérifiable qui rend crédibles la promesse et les valeurs.",
+   "ch3"
+  ],
+  [
+   "Ton",
+   "La manière de parler de la marque : vocabulaire, niveau de langue, tutoiement ou vouvoiement, humour ou non.",
+   "ch3"
+  ],
+  [
+   "Schéma narratif",
+   "Structure d’un récit en cinq temps : situation initiale, élément déclencheur, péripéties, résolution, situation finale.",
+   "ch3"
+  ],
+  [
+   "Cercle d’or",
+   "Modèle de Simon Sinek (« Golden Circle ») : expliquer pourquoi, puis comment, puis quoi.",
+   "ch3"
+  ],
+  [
+   "Communiqué de presse",
+   "Texte court envoyé aux journalistes : un fait nouveau, une date, une citation, un contact.",
+   "ch3"
+  ],
+  [
+   "Verbatim",
+   "Citation exacte des mots d’une personne interrogée.",
+   "ch3"
+  ],
+  [
+   "Récit de marque",
+   "Texte court (100 à 200 mots) qui raconte l’histoire de l’entreprise du point de vue du client.",
+   "ch3"
+  ],
+  [
+   "Identité visuelle",
+   "Ensemble des signes graphiques qui permettent de reconnaître une entreprise : logo, couleurs, typographies, images, mise en page.",
+   "ch4"
+  ],
+  [
+   "Charte graphique",
+   "Document qui fixe les règles d’usage de l’identité visuelle, pour que tous les supports soient cohérents.",
+   "ch4"
+  ],
+  [
+   "Logo",
+   "Signe graphique (symbole, nom stylisé ou les deux) qui représente l’entreprise.",
+   "ch4"
+  ],
+  [
+   "Déclinaison",
+   "Variante du logo adaptée à un usage : complète, compacte, monochrome.",
+   "ch4"
+  ],
+  [
+   "Zone de protection",
+   "Espace vide à laisser autour du logo, sans texte ni image.",
+   "ch4"
+  ],
+  [
+   "HEX",
+   "Code hexadécimal d’une couleur pour l’écran (par exemple #2E5A4C).",
+   "ch4"
+  ],
+  [
+   "RVB",
+   "Rouge, vert, bleu : codage des couleurs pour les écrans.",
+   "ch4"
+  ],
+  [
+   "CMJN",
+   "Cyan, magenta, jaune, noir : codage des couleurs pour l’impression en quadrichromie.",
+   "ch4"
+  ],
+  [
+   "Contraste",
+   "Rapport de luminosité entre un texte et son fond ; il conditionne la lisibilité.",
+   "ch4"
+  ],
+  [
+   "Brief créatif",
+   "Document qui présente au graphiste le contexte, les objectifs, les cibles, les contraintes et le budget d’une création.",
+   "ch4"
+  ],
+  [
+   "Cession de droits",
+   "Contrat écrit par lequel l’auteur transfère tout ou partie de ses droits d’exploitation sur une œuvre.",
+   "ch4"
+  ],
+  [
+   "Luminance",
+   "Mesure de la clarté d’une couleur, de 0 (noir) à 1 (blanc), utilisée pour calculer un contraste.",
+   "ch4"
+  ],
+  [
+   "Antériorité",
+   "Droit plus ancien (marque, nom d’entreprise) qui peut empêcher un dépôt.",
+   "ch4"
+  ],
+  [
+   "Épreuve",
+   "Essai imprimé que l’on valide avant de lancer le tirage.",
+   "ch4"
+  ],
+  [
+   "Marque déposée",
+   "Signe enregistré à l’INPI qui donne un droit exclusif sur son usage pour les produits et services désignés.",
+   "ch4"
+  ],
+  [
+   "Stratégie éditoriale",
+   "Choix des réseaux, des cibles, des objectifs, des thèmes et du rythme de publication, au service de la stratégie commerciale.",
+   "ch5"
+  ],
+  [
+   "Ligne éditoriale",
+   "Ce dont la marque parle, et comment : thèmes, ton, style visuel, sujets exclus.",
+   "ch5"
+  ],
+  [
+   "Pilier de contenu",
+   "Grande famille de sujets qui revient régulièrement dans le calendrier.",
+   "ch5"
+  ],
+  [
+   "Calendrier éditorial",
+   "Planning des publications : date, réseau, pilier, format, sujet, responsable et statut.",
+   "ch5"
+  ],
+  [
+   "Portée",
+   "Nombre de comptes différents qui ont vu une publication.",
+   "ch5"
+  ],
+  [
+   "Impressions",
+   "Nombre total d’affichages d’une publication (un même compte peut la voir plusieurs fois).",
+   "ch5"
+  ],
+  [
+   "Taux d’engagement",
+   "Interactions divisées par la portée (ou par le nombre d’abonnés, selon l’outil) ; toujours préciser la définition.",
+   "ch5"
+  ],
+  [
+   "Story",
+   "Publication éphémère (24 heures) en format vertical.",
+   "ch5"
+  ],
+  [
+   "Fiche d’établissement",
+   "Fiche d’un commerce dans un moteur de recherche et une application de cartes : adresse, horaires, photos, avis.",
+   "ch5"
+  ],
+  [
+   "Modération",
+   "Lecture, réponse et, si besoin, masquage ou signalement des commentaires.",
+   "ch5"
+  ],
+  [
+   "Audit de comptes",
+   "État des lieux noté des comptes existants : accès, informations, visuels, activité, réponses.",
+   "ch5"
+  ],
+  [
+   "Code QR",
+   "Image à scanner avec un téléphone, qui ouvre une page web.",
+   "ch5"
+  ],
+  [
+   "Plan",
+   "En vidéo, prise de vue continue, sans coupure.",
+   "ch5"
+  ],
+  [
+   "Publicité locale",
+   "Annonce payante diffusée autour d’un lieu, avec un budget et une durée fixés.",
+   "ch5"
+  ],
+  [
+   "Collaboration commerciale",
+   "Partenariat rémunéré, en argent ou en nature, avec un créateur de contenus qui fait la promotion d’un produit.",
+   "ch5"
+  ],
+  [
+   "IA générative",
+   "Système qui produit du texte, des images, du son ou de la vidéo à partir d’une demande écrite en langage courant.",
+   "ch6"
+  ],
+  [
+   "Modèle de langage",
+   "Programme entraîné sur de très grands volumes de textes, qui prédit la suite la plus probable d’un texte.",
+   "ch6"
+  ],
+  [
+   "Prompt",
+   "Consigne donnée à l’outil : contexte, rôle, tâche, format, ton, exemples.",
+   "ch6"
+  ],
+  [
+   "Hallucination",
+   "Réponse fausse ou inventée, présentée avec assurance par l’outil.",
+   "ch6"
+  ],
+  [
+   "Biais",
+   "Déformation systématique des réponses, héritée des données d’entraînement.",
+   "ch6"
+  ],
+  [
+   "Hypertrucage",
+   "Image, son ou vidéo générés ou modifiés, réalistes, qui peuvent passer pour authentiques (en anglais, deepfake).",
+   "ch6"
+  ],
+  [
+   "Anonymisation",
+   "Traitement qui rend impossible, de façon irréversible, d’identifier une personne.",
+   "ch6"
+  ],
+  [
+   "Pseudonymisation",
+   "Remplacement du nom par un code : la personne reste identifiable avec une table de correspondance ; les données restent personnelles.",
+   "ch6"
+  ],
+  [
+   "Charte d’usage de l’IA",
+   "Règles internes qui disent qui utilise l’IA, pour quoi, avec quelles données et quelles vérifications.",
+   "ch6"
+  ],
+  [
+   "Bibliothèque de prompts",
+   "Recueil de consignes testées, réutilisables par l’équipe.",
+   "ch6"
+  ],
+  [
+   "Itération",
+   "Aller-retour avec l’outil : on lit la réponse, on précise la demande, on recommence.",
+   "ch6"
+  ],
+  [
+   "Réutilisation des données",
+   "Emploi, par le fournisseur de l’outil, de ce que vous saisissez pour améliorer ses modèles.",
+   "ch6"
+  ],
+  [
+   "Feuille d’émargement",
+   "Liste signée par les personnes présentes à une formation ; elle en garde la preuve.",
+   "ch6"
+  ],
+  [
+   "GRC (CRM)",
+   "Gestion de la relation client : stratégie, données et outils qui servent à connaître, servir et fidéliser les clients.",
+   "ch7"
+  ],
+  [
+   "Pipeline",
+   "Suite des étapes qui mènent un prospect professionnel jusqu’au statut de client fidèle.",
+   "ch7"
+  ],
+  [
+   "Segmentation RFM",
+   "Classement des clients selon la récence, la fréquence et le montant de leurs achats.",
+   "ch7"
+  ],
+  [
+   "Valeur vie client",
+   "Marge (ou EBE) qu’un client rapporte sur toute la durée de la relation.",
+   "ch7"
+  ],
+  [
+   "Taux de transformation",
+   "Part des contacts d’une étape qui passent à l’étape suivante.",
+   "ch7"
+  ],
+  [
+   "Prévision pondérée",
+   "Somme des valeurs du pipeline, chacune multipliée par la probabilité de son étape.",
+   "ch7"
+  ],
+  [
+   "Violation de données",
+   "Perte de confidentialité, d’intégrité ou de disponibilité de données personnelles, accidentelle ou non.",
+   "ch7"
+  ],
+  [
+   "Taux de fidélisation",
+   "Part des clients actifs en début de période qui le sont encore à la fin.",
+   "ch7"
+  ],
+  [
+   "Donnée personnelle",
+   "Toute information qui permet d’identifier une personne, directement ou non.",
+   "ch7"
+  ],
+  [
+   "Responsable du traitement",
+   "Entité qui décide pourquoi et comment les données sont traitées : ici, l’EURL qui exploite le Fournil.",
+   "ch7"
+  ],
+  [
+   "Base légale",
+   "Fondement qui autorise un traitement (consentement, contrat, obligation légale, intérêt légitime…).",
+   "ch7"
+  ],
+  [
+   "Minimisation",
+   "Principe selon lequel on ne collecte que les données nécessaires à la finalité annoncée.",
+   "ch7"
+  ],
+  [
+   "Registre des traitements",
+   "Document qui recense les traitements de données personnelles de l’entreprise.",
+   "ch7"
+  ],
+  [
+   "Consentement",
+   "Accord libre, spécifique, éclairé et univoque ; une case pré-cochée n’en est pas un.",
+   "ch7"
+  ],
+  [
+   "Prospection",
+   "Recherche organisée de nouveaux clients : cibler, contacter, convaincre, suivre.",
+   "ch8"
+  ],
+  [
+   "Prospect",
+   "Personne ou établissement qui n’est pas encore client et que l’entreprise cherche à gagner.",
+   "ch8"
+  ],
+  [
+   "Matrice potentiel / accessibilité",
+   "Grille qui classe les prospects selon ce qu’ils peuvent rapporter et la facilité à joindre le décideur.",
+   "ch8"
+  ],
+  [
+   "Objectif SMART",
+   "Objectif spécifique, mesurable, atteignable, réaliste et temporellement défini.",
+   "ch8"
+  ],
+  [
+   "Séquence de prospection",
+   "Suite planifiée de contacts (courriel, appel, relance) avec un délai entre chacun.",
+   "ch8"
+  ],
+  [
+   "Barrage",
+   "Personne (accueil, secrétariat) qui filtre l’accès au décideur.",
+   "ch8"
+  ],
+  [
+   "Appel à l’action",
+   "Phrase qui dit au lecteur, simplement, ce qu’il peut faire tout de suite.",
+   "ch8"
+  ],
+  [
+   "Coût d’acquisition client",
+   "Total des dépenses d’une action de prospection divisé par le nombre de clients gagnés.",
+   "ch8"
+  ],
+  [
+   "Délai de récupération",
+   "Temps nécessaire pour que la marge d’un nouveau client couvre son coût d’acquisition.",
+   "ch8"
+  ],
+  [
+   "Démarchage téléphonique",
+   "Appel d’un professionnel à un consommateur pour lui proposer un bien ou un service.",
+   "ch8"
+  ],
+  [
+   "Restauration collective",
+   "Restauration des crèches, écoles, EHPAD, hôpitaux et restaurants d’entreprise.",
+   "ch8"
+  ],
+  [
+   "Marché public",
+   "Contrat conclu par un acheteur public pour ses besoins de fournitures, de services ou de travaux.",
+   "ch8"
+  ],
+  [
+   "Consultation",
+   "Demande de prix ou d’offre adressée par un acheteur à plusieurs fournisseurs.",
+   "ch8"
+  ],
+  [
+   "Proposition commerciale",
+   "Document qui relie le besoin d’un client à une offre, un prix, des engagements et une date.",
+   "ch8"
+  ],
+  [
+   "Procédure adaptée",
+   "Procédure de marché public dont l’acheteur fixe les modalités selon le montant et l’objet.",
+   "ch8"
+  ]
+ ]
+}

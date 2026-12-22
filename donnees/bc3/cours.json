@@ -1,0 +1,624 @@
+{
+ "id": "bc3",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "Des chiffres pour décider : contrôler la viabilité économique et financière de la TPE",
+   "minutes": 11,
+   "sections": [
+    "1. De la stratégie aux chiffres",
+    "2. À qui s’adresse ce cours et comment l’utiliser",
+    "3. La démarche d’ensemble",
+    "4. Le fil rouge : où en est Nora ?",
+    "5. Le calendrier financier du projet"
+   ],
+   "quiz": 0,
+   "glossary": 0,
+   "figures": 1,
+   "tables": 5
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Élaborer le plan de financement initial et identifier les sources de financement",
+   "minutes": 24,
+   "sections": [
+    "1. Pourquoi un plan de financement",
+    "2. Recenser les besoins",
+    "3. Réunir les ressources et équilibrer le plan",
+    "4. Le panorama des sources de financement",
+    "5. Les critères du banquier et l’échéancier du prêt",
+    "6. Le plan de financement pluriannuel",
+    "7. Contrepoint : le financement d’une création",
+    "8. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 7
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Construire le business plan financier sur 3 ans",
+   "minutes": 28,
+   "sections": [
+    "1. Trois documents qui se parlent",
+    "2. Écrire les hypothèses",
+    "3. Le compte de résultat prévisionnel et les soldes de gestion",
+    "4. La capacité d’autofinancement et la capacité de remboursement",
+    "5. Le bilan d’ouverture et les bilans prévisionnels",
+    "6. Le plan de trésorerie sur trois ans",
+    "7. Scénarios et tests de sensibilité",
+    "8. Présenter le business plan",
+    "9. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 13,
+   "figures": 3,
+   "tables": 6
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Le besoin en fonds de roulement",
+   "minutes": 17,
+   "sections": [
+    "1. Le cycle d’exploitation",
+    "2. Calculer le BFR d’exploitation",
+    "3. Fonds de roulement, BFR et trésorerie",
+    "4. Le BFR normatif",
+    "5. Pourquoi le BFR de Nora est négatif, et pourquoi il le sera de moins en moins",
+    "6. BFR négatif, trésorerie tendue : le mois d’août",
+    "7. Agir sur le BFR",
+    "8. Reprise et création : deux démarrages opposés",
+    "9. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 12,
+   "figures": 3,
+   "tables": 6
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Suivre et optimiser la trésorerie au quotidien",
+   "minutes": 23,
+   "sections": [
+    "1. Résultat, CAF et trésorerie : trois chiffres différents",
+    "2. Prolonger le budget sur l’année 2",
+    "3. Le plan glissant à 13 semaines",
+    "4. Rapprochement bancaire et suivi hebdomadaire",
+    "5. Les leviers",
+    "6. Placer l’excédent, constituer une réserve",
+    "7. Signaux d’alerte, plan de repli et dispositifs",
+    "8. Rémunération de Nora : trésorerie n’est pas bénéfice",
+    "9. Reprise et création : deux départs différents",
+    "10. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 7
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Calculer le retour sur investissement (ROI) des actions et des projets",
+   "minutes": 20,
+   "sections": [
+    "1. Trois questions avant d’investir",
+    "2. La méthode : coût complet et raisonnement différentiel",
+    "3. Les quatre projets du fil rouge",
+    "4. Les décisions sans gros investissement",
+    "5. Le rendement de la reprise : l’apport de Nora et l’effet de levier",
+    "6. Mesurer le retour des actions marketing",
+    "7. Classer et arbitrer",
+    "8. Reprise et création : deux points de départ",
+    "9. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 7
+  },
+  {
+   "id": "ch6",
+   "num": 6,
+   "title": "Déterminer et surveiller le seuil de rentabilité (point mort)",
+   "minutes": 18,
+   "sections": [
+    "1. Charges variables, charges fixes et marge sur coûts variables",
+    "2. Le seuil de rentabilité, en euros, en tickets et en jours",
+    "3. Trois seuils, trois questions",
+    "4. Marge de sécurité et levier opérationnel",
+    "5. Le seuil d’une action : l’exemple du mercredi",
+    "6. Dater et surveiller le point mort",
+    "7. Reprise et création : deux points morts différents",
+    "8. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 11,
+   "figures": 3,
+   "tables": 8
+  },
+  {
+   "id": "ch7",
+   "num": 7,
+   "title": "Mettre en place un tableau de bord de reporting avec des KPI financiers",
+   "minutes": 20,
+   "sections": [
+    "1. Du business plan au pilotage",
+    "2. Choisir une douzaine d’indicateurs",
+    "3. La fiche de chaque indicateur",
+    "4. Le tableau de bord d’une page",
+    "5. Le reporting : informer avant d’être interrogé",
+    "6. Lire les comptes annuels en écarts",
+    "7. Reprise et création : deux premiers tableaux de bord",
+    "8. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 13,
+   "figures": 3,
+   "tables": 6
+  }
+ ],
+ "glossary": [
+  [
+   "Plan de financement",
+   "Tableau qui met en face les besoins durables d’un projet (investissements, BFR de départ, réserve) et les ressources durables qui les financent. Il est dit initial au démarrage et pluriannuel quand il couvre plusieurs exercices.",
+   "ch1"
+  ],
+  [
+   "Règle de l’équilibre financier",
+   "Principe selon lequel un besoin durable se finance par une ressource durable, d’une durée comparable à la durée d’utilisation du bien financé.",
+   "ch1"
+  ],
+  [
+   "Fonds propres",
+   "Ressources apportées par les associés ou laissées dans l’entreprise : capital, réserves, résultat non distribué, subventions d’investissement. Elles ne se remboursent pas à date fixe.",
+   "ch1"
+  ],
+  [
+   "Quasi-fonds propres",
+   "Ressources assimilées aux fonds propres par le banquier : compte courant d’associé (surtout s’il est bloqué), prêts d’honneur, prêts participatifs.",
+   "ch1"
+  ],
+  [
+   "Compte courant d’associé",
+   "Somme prêtée par un associé à sa société, inscrite en dette au bilan ; elle se rembourse sans impôt, selon une convention écrite.",
+   "ch1"
+  ],
+  [
+   "Prêt d’honneur",
+   "Prêt personnel à taux zéro, sans garantie, accordé au porteur de projet par un réseau (Initiative, Réseau Entreprendre, France Active) ; le porteur l’apporte à son entreprise.",
+   "ch1"
+  ],
+  [
+   "Annuité",
+   "Somme des remboursements d’un emprunt sur un an : intérêts et capital.",
+   "ch1"
+  ],
+  [
+   "Différé d’amortissement",
+   "Période pendant laquelle l’emprunteur ne paie que les intérêts ; le remboursement du capital commence ensuite.",
+   "ch1"
+  ],
+  [
+   "Capacité d’autofinancement (CAF)",
+   "Ressource que l’activité dégage sur un exercice, avant remboursements : résultat net + amortissements − reprise de subvention au résultat.",
+   "ch1"
+  ],
+  [
+   "Crédit-bail",
+   "Location d’un bien avec option d’achat en fin de contrat ; les loyers sont des charges et l’entreprise ne devient propriétaire qu’en levant l’option.",
+   "ch1"
+  ],
+  [
+   "Crédit vendeur",
+   "Paiement différé d’une partie du prix accordé par le cédant au repreneur, garanti par le privilège du vendeur inscrit au greffe.",
+   "ch1"
+  ],
+  [
+   "Nantissement du fonds",
+   "Garantie donnée à la banque sur le fonds de commerce : en cas de défaut, elle peut faire vendre le fonds pour être payée.",
+   "ch1"
+  ],
+  [
+   "Caution personnelle",
+   "Engagement d’une personne, ici la dirigeante, de payer la dette de la société si celle-ci ne le peut pas ; elle doit être limitée en montant et en durée.",
+   "ch1"
+  ],
+  [
+   "Love money",
+   "Argent prêté ou apporté par les proches (famille, amis) au démarrage du projet.",
+   "ch1"
+  ],
+  [
+   "Business plan financier",
+   "Ensemble des documents prévisionnels d’un projet sur trois à cinq ans : hypothèses écrites, comptes de résultat, bilans, plan de financement et plan de trésorerie.",
+   "ch2"
+  ],
+  [
+   "Compte de résultat",
+   "Document qui récapitule les produits et les charges d’un exercice et calcule le bénéfice ou la perte : il mesure l’enrichissement de l’entreprise sur l’année.",
+   "ch2"
+  ],
+  [
+   "Bilan",
+   "Photographie du patrimoine de l’entreprise à une date : à l’actif, ce qu’elle possède ; au passif, l’origine des fonds (capitaux propres et dettes). Les deux colonnes sont toujours égales.",
+   "ch2"
+  ],
+  [
+   "Plan de trésorerie",
+   "Tableau des encaissements et des décaissements prévus, par mois ou par année, qui calcule le solde de trésorerie à la fin de chaque période.",
+   "ch2"
+  ],
+  [
+   "Soldes intermédiaires de gestion (SIG)",
+   "Cascade d’indicateurs calculés à partir du compte de résultat : marge commerciale, valeur ajoutée, EBE, résultat d’exploitation, résultat courant, résultat net.",
+   "ch2"
+  ],
+  [
+   "Marge commerciale",
+   "Ventes de marchandises et produits moins le coût des achats consommés ; rapportée au chiffre d’affaires, elle donne le taux de marge.",
+   "ch2"
+  ],
+  [
+   "Valeur ajoutée",
+   "Richesse créée par l’entreprise : marge moins consommations venant des tiers (loyer, énergie, services). Elle sert à payer le personnel, l’État, les prêteurs et les associés.",
+   "ch2"
+  ],
+  [
+   "Excédent brut d’exploitation (EBE)",
+   "Ce que l’activité courante dégage avant amortissements, intérêts et impôt sur les bénéfices. En EURL, préciser s’il est calculé avant ou après la rémunération de la gérante.",
+   "ch2"
+  ],
+  [
+   "Amortissement",
+   "Constatation comptable de l’usure d’un bien sur sa durée d’utilisation : une charge sans décaissement, qui réduit le résultat et l’impôt.",
+   "ch2"
+  ],
+  [
+   "Capitaux propres",
+   "Ressources qui appartiennent aux associés : capital, réserves, résultat de l’exercice, subventions d’investissement non encore reprises.",
+   "ch2"
+  ],
+  [
+   "Acompte d’impôt sur les sociétés",
+   "Versement anticipé de l’IS, égal en principe à 25 % de l’impôt de l’exercice précédent, payé quatre fois par an ; un solde régularise ensuite.",
+   "ch2"
+  ],
+  [
+   "Scénario",
+   "Jeu cohérent d’hypothèses (pessimiste, réaliste, optimiste) qui décrit un avenir possible et dont on calcule toutes les conséquences.",
+   "ch2"
+  ],
+  [
+   "Test de sensibilité",
+   "Calcul de l’effet sur le résultat ou la trésorerie d’une variation d’une seule hypothèse, toutes choses égales par ailleurs.",
+   "ch2"
+  ],
+  [
+   "Cycle d’exploitation",
+   "Suite des opérations qui transforment l’argent en marchandises puis de nouveau en argent : acheter, stocker, produire, vendre, encaisser.",
+   "ch3"
+  ],
+  [
+   "Besoin en fonds de roulement (BFR)",
+   "Argent immobilisé par le cycle d’exploitation : stocks et créances clients, diminués des dettes fournisseurs, fiscales et sociales d’exploitation. Négatif, il devient une ressource.",
+   "ch3"
+  ],
+  [
+   "BFR normatif",
+   "BFR calculé à partir de délais moyens exprimés en jours de chiffre d’affaires, pour un niveau d’activité normal ; il sert à prévoir le BFR quand le chiffre d’affaires change.",
+   "ch3"
+  ],
+  [
+   "Coefficient de structure",
+   "Rapport entre un poste et le chiffre d’affaires HT (achats / CA, CA TTC / CA HT…) qui permet de convertir un délai en jours de chiffre d’affaires.",
+   "ch3"
+  ],
+  [
+   "Rotation des stocks",
+   "Nombre de jours d’achats que représente le stock : stock / achats HT × 360.",
+   "ch3"
+  ],
+  [
+   "Délai clients",
+   "Nombre moyen de jours entre la vente et l’encaissement : créances clients / CA TTC × 360.",
+   "ch3"
+  ],
+  [
+   "Délai fournisseurs",
+   "Nombre moyen de jours entre l’achat et le paiement : dettes fournisseurs / achats TTC × 360.",
+   "ch3"
+  ],
+  [
+   "Fonds de roulement",
+   "Excédent des ressources durables (capitaux propres, emprunts) sur les emplois durables (immobilisations). Il finance le BFR ; le reste forme la trésorerie.",
+   "ch3"
+  ],
+  [
+   "Trésorerie nette",
+   "Disponibilités moins concours bancaires courants ; elle est égale au fonds de roulement moins le BFR.",
+   "ch3"
+  ],
+  [
+   "Escompte",
+   "Réduction de prix accordée pour un paiement anticipé ; elle se compare au coût du financement qu’elle exige.",
+   "ch3"
+  ],
+  [
+   "Saisonnalité",
+   "Variation régulière de l’activité au cours de l’année (été, fêtes), qui fait varier le BFR d’un mois à l’autre.",
+   "ch3"
+  ],
+  [
+   "Ressource en fonds de roulement",
+   "BFR négatif : les dettes d’exploitation dépassent les stocks et les créances, et financent une partie de la trésorerie.",
+   "ch3"
+  ],
+  [
+   "Trésorerie",
+   "Argent dont l’entreprise dispose immédiatement : soldes bancaires et caisse, diminués des découverts.",
+   "ch4"
+  ],
+  [
+   "Capacité d’autofinancement (CAF)",
+   "Ressource que l’activité dégage pour rembourser les emprunts, investir ou rémunérer l’associé : résultat net + dotations aux amortissements − reprises et quote-part de subvention.",
+   "ch4"
+  ],
+  [
+   "Plan de trésorerie glissant",
+   "Prévision des encaissements et des décaissements, semaine par semaine ou mois par mois, que l’on prolonge à chaque mise à jour pour garder toujours le même horizon.",
+   "ch4"
+  ],
+  [
+   "Rapprochement bancaire",
+   "Comparaison du solde de la banque et du solde tenu par l’entreprise, en expliquant chaque écart (chèque non débité, remise carte non créditée, prélèvement non saisi).",
+   "ch4"
+  ],
+  [
+   "Point bas",
+   "Trésorerie la plus faible prévue sur l’horizon du plan ; c’est elle qu’on compare au plancher.",
+   "ch4"
+  ],
+  [
+   "Plancher de trésorerie",
+   "Montant minimal que l’entreprise s’interdit de franchir, fixé à l’avance (15 000 € pour Nora), avec un seuil d’alerte plus bas (10 000 €).",
+   "ch4"
+  ],
+  [
+   "Facilité de caisse",
+   "Autorisation de découvert de courte durée, pour passer un creux de quelques jours ou semaines (échéance de salaires, TVA).",
+   "ch4"
+  ],
+  [
+   "Découvert autorisé",
+   "Autorisation de compte débiteur sur une période plus longue, pour un besoin saisonnier ; plus coûteux et plus difficile à obtenir qu’on ne le croit.",
+   "ch4"
+  ],
+  [
+   "Cession Dailly",
+   "Cession de créances professionnelles à une banque, qui avance leur montant avant l’échéance.",
+   "ch4"
+  ],
+  [
+   "Affacturage",
+   "Vente des factures clients à une société spécialisée, qui les paie par avance et se charge du recouvrement.",
+   "ch4"
+  ],
+  [
+   "Compte à terme",
+   "Placement d’une somme bloquée pour une durée fixée, à taux connu d’avance.",
+   "ch4"
+  ],
+  [
+   "Réserve de précaution",
+   "Trésorerie conservée pour faire face à l’imprévu, souvent exprimée en mois de charges fixes.",
+   "ch4"
+  ],
+  [
+   "Plan d’apurement",
+   "Échéancier accordé par un créancier public (Urssaf, impôts) pour payer une dette en plusieurs fois.",
+   "ch4"
+  ],
+  [
+   "Cessation des paiements",
+   "Situation d’une entreprise qui ne peut plus faire face à ses dettes exigibles avec son actif disponible ; elle doit être déclarée au tribunal.",
+   "ch4"
+  ],
+  [
+   "Retour sur investissement (ROI)",
+   "Rapport entre ce qu’un projet rapporte chaque année et ce qu’il coûte. Dans ce cours : (gain annuel − amortissement annuel) / investissement.",
+   "ch5"
+  ],
+  [
+   "Délai de récupération",
+   "Temps nécessaire pour que les gains cumulés remboursent l’investissement : investissement / gain annuel, quand le gain est constant.",
+   "ch5"
+  ],
+  [
+   "Actualisation",
+   "Calcul qui ramène à aujourd’hui la valeur d’une somme reçue plus tard, avec un taux d’actualisation : 1 € reçu dans n années vaut 1 / (1 + taux)ⁿ aujourd’hui.",
+   "ch5"
+  ],
+  [
+   "Taux d’actualisation",
+   "Rendement minimal exigé d’un projet ; il tient compte du coût de l’argent et du risque (6 % pour Nora, hypothèse du cours).",
+   "ch5"
+  ],
+  [
+   "Valeur actuelle nette (VAN)",
+   "Somme des gains actualisés, moins l’investissement. Positive : le projet rapporte plus que le taux exigé.",
+   "ch5"
+  ],
+  [
+   "Taux de rendement interne (TRI)",
+   "Taux d’actualisation pour lequel la VAN est nulle ; le projet est rentable si son TRI dépasse le taux exigé.",
+   "ch5"
+  ],
+  [
+   "Indice de profitabilité",
+   "VAN par euro investi ; utile pour classer des projets quand le budget est limité.",
+   "ch5"
+  ],
+  [
+   "Coût complet",
+   "Tout ce que coûte un projet : achat, installation, formation, temps passé, maintenance, abonnements, perte d’activité pendant les travaux.",
+   "ch5"
+  ],
+  [
+   "Raisonnement différentiel",
+   "Ne compter que ce qui change avec la décision : la marge et les charges en plus ou en moins, par rapport à la situation sans le projet.",
+   "ch5"
+  ],
+  [
+   "Cannibalisation",
+   "Ventes d’un nouveau produit qui remplacent des ventes d’un produit existant ; elles ne sont pas un gain.",
+   "ch5"
+  ],
+  [
+   "Rentabilité économique",
+   "Résultat d’exploitation après impôt rapporté aux capitaux investis (capitaux propres et dettes financières).",
+   "ch5"
+  ],
+  [
+   "Rentabilité financière",
+   "Résultat net rapporté aux capitaux propres : ce que rapporte l’argent de l’associé.",
+   "ch5"
+  ],
+  [
+   "Effet de levier",
+   "Hausse de la rentabilité financière obtenue en empruntant à un taux inférieur à la rentabilité économique ; il joue aussi à la baisse.",
+   "ch5"
+  ],
+  [
+   "Groupe témoin",
+   "Période, jour ou groupe de clients sans l’action, que l’on compare à ceux qui en bénéficient, pour isoler son effet.",
+   "ch5"
+  ],
+  [
+   "Charge variable",
+   "Charge qui augmente avec les ventes : farine, beurre, emballages. En boulangerie, surtout les matières premières.",
+   "ch6"
+  ],
+  [
+   "Charge fixe",
+   "Charge qui ne dépend pas du volume vendu sur l’année : loyer, salaires, assurances, amortissements, intérêts.",
+   "ch6"
+  ],
+  [
+   "Marge sur coûts variables (MCV)",
+   "CA moins les charges variables ; elle paie les charges fixes, puis forme le résultat.",
+   "ch6"
+  ],
+  [
+   "Taux de marge sur coûts variables",
+   "MCV / CA : 64 % au Fournil en année 1.",
+   "ch6"
+  ],
+  [
+   "Seuil de rentabilité (S1)",
+   "CA pour lequel le résultat est nul : charges fixes / taux de marge sur coûts variables.",
+   "ch6"
+  ],
+  [
+   "Point mort",
+   "Date à laquelle le CA cumulé de l’exercice atteint le seuil de rentabilité.",
+   "ch6"
+  ],
+  [
+   "Seuil de survie bancaire (S2)",
+   "CA qui couvre les charges payées en trésorerie, y compris le capital des emprunts et du compte courant remboursés (notion de ce cours).",
+   "ch6"
+  ],
+  [
+   "Seuil du revenu cible (S3)",
+   "CA qui permet en plus de verser à la gérante la rémunération qu’elle vise (notion de ce cours).",
+   "ch6"
+  ],
+  [
+   "Marge de sécurité",
+   "Écart entre le CA prévu et le seuil de rentabilité, en euros ou en pourcentage du CA prévu.",
+   "ch6"
+  ],
+  [
+   "Levier opérationnel",
+   "MCV / résultat : coefficient qui multiplie la variation du CA pour donner celle du résultat.",
+   "ch6"
+  ],
+  [
+   "Seuil d’une action",
+   "CA supplémentaire qu’une action doit apporter pour couvrir les charges fixes qu’elle ajoute : charges ajoutées / taux de marge.",
+   "ch6"
+  ],
+  [
+   "Indicateur clé (KPI)",
+   "Chiffre suivi régulièrement, choisi parce qu’il éclaire une décision ; toujours accompagné d’une cible et d’un seuil d’alerte.",
+   "ch7"
+  ],
+  [
+   "Tableau de bord",
+   "Document court, mis à jour à date fixe, qui rassemble les indicateurs clés et les compare à leur cible.",
+   "ch7"
+  ],
+  [
+   "Seuil d’alerte",
+   "Valeur d’un indicateur au-delà de laquelle une action est décidée à l’avance.",
+   "ch7"
+  ],
+  [
+   "Code couleur",
+   "Vert : conforme ; orange : sous la cible, alerte non franchie ; rouge : seuil d’alerte franchi.",
+   "ch7"
+  ],
+  [
+   "Fiche indicateur",
+   "Description d’un indicateur : définition, formule, source, fréquence, cible et alerte, responsable, action.",
+   "ch7"
+  ],
+  [
+   "Atterrissage",
+   "Estimation du résultat de fin d’exercice : réalisé à date, plus le budget (corrigé si besoin) des mois restants.",
+   "ch7"
+  ],
+  [
+   "Analyse des écarts",
+   "Décomposition de la différence entre le prévu et le réel en causes : volume, prix, coûts.",
+   "ch7"
+  ],
+  [
+   "Effet volume",
+   "Part de l’écart due au nombre de ventes (tickets), à prix et marge inchangés.",
+   "ch7"
+  ],
+  [
+   "Effet prix",
+   "Part de l’écart due au prix ou au panier moyen.",
+   "ch7"
+  ],
+  [
+   "Reporting",
+   "Information régulière, écrite et chiffrée, adressée aux partenaires (banque, prêteur d’honneur, comptable).",
+   "ch7"
+  ],
+  [
+   "Situation intermédiaire",
+   "Comptes arrêtés en cours d’exercice (à six mois, par exemple) par l’expert-comptable.",
+   "ch7"
+  ],
+  [
+   "Approbation des comptes",
+   "Décision de l’associé (ou des associés) qui valide les comptes annuels et l’affectation du résultat.",
+   "ch7"
+  ],
+  [
+   "Déclaration de confidentialité",
+   "Demande faite au dépôt des comptes pour qu’ils ne soient pas consultables par le public.",
+   "ch7"
+  ]
+ ]
+}

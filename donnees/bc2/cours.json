@@ -1,0 +1,746 @@
+{
+ "id": "bc2",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "De la décision à l’action : élaborer et piloter la stratégie opérationnelle de la TPE",
+   "minutes": 9,
+   "sections": [
+    "1. De l’analyse à l’action",
+    "2. À qui s’adresse ce cours et comment l’utiliser",
+    "3. La démarche d’ensemble",
+    "4. Le fil rouge : où en est Nora ?",
+    "5. Le calendrier du projet"
+   ],
+   "quiz": 0,
+   "glossary": 0,
+   "figures": 1,
+   "tables": 5
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Construire un Business Circular Canvas adapté au modèle économique de la TPE",
+   "minutes": 31,
+   "sections": [
+    "1. Le modèle économique : de quoi parle-t-on ?",
+    "2. Le Business Model Canvas : neuf blocs pour décrire l’entreprise",
+    "3. L’économie circulaire : principes et cadre réglementaire",
+    "4. Du BMC au Business Circular Canvas",
+    "5. Construire son canvas pas à pas",
+    "6. Application : le BCC du Fournil des Halles",
+    "7. Contrepoint création : le canvas de l’option B",
+    "8. Tester et faire évoluer le canvas",
+    "9. L’IA générative au service du canvas"
+   ],
+   "quiz": 5,
+   "glossary": 13,
+   "figures": 4,
+   "tables": 7
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Choisir et justifier le statut juridique le plus adapté à son projet",
+   "minutes": 31,
+   "sections": [
+    "1. Ce que le statut engage",
+    "2. Panorama des statuts en 2026",
+    "3. Fiscalité et régime social du dirigeant",
+    "4. Les spécificités de la reprise",
+    "5. Appliquer au projet de Nora : la comparaison chiffrée",
+    "6. Décider avec une grille pondérée",
+    "7. Le montage retenu : capital, compte courant, prêt et garanties",
+    "8. Immatriculer la société : statuts, guichet unique, coûts",
+    "9. Contrepoint « création », pièges et intelligence artificielle"
+   ],
+   "quiz": 5,
+   "glossary": 15,
+   "figures": 4,
+   "tables": 7
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Planifier les étapes de création ou de reprise avec un diagramme de Gantt",
+   "minutes": 30,
+   "sections": [
+    "1. Pourquoi planifier une création ou une reprise",
+    "2. Découper le projet : l’organigramme des tâches",
+    "3. Estimer les durées",
+    "4. Ordonner les tâches : antériorités et jalons",
+    "5. Calculer le chemin critique et les marges",
+    "6. Construire et lire le diagramme de Gantt",
+    "7. Création ou reprise : des étapes et des délais différents",
+    "8. Application : le planning de la reprise d’« Au Fournil des Halles »",
+    "9. Suivre l’avancement et replanifier"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 4,
+   "tables": 7
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Fixer des objectifs SMART et piloter leur atteinte par la méthode PDCA",
+   "minutes": 32,
+   "sections": [
+    "1. De la stratégie aux objectifs",
+    "2. Rédiger des objectifs SMART",
+    "3. Choisir les bons indicateurs",
+    "4. Les OKR, un contrepoint utile",
+    "5. Décliner les objectifs dans l’équipe",
+    "6. La méthode PDCA",
+    "7. Application : les objectifs et les deux premiers cycles PDCA du Fournil",
+    "8. Reprise ou création : des objectifs différents",
+    "9. Pièges, intelligence artificielle et mise en pratique"
+   ],
+   "quiz": 5,
+   "glossary": 15,
+   "figures": 4,
+   "tables": 7
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Élaborer un plan de ressources humaines : recrutement, fiches de poste, organisation",
+   "minutes": 34,
+   "sections": [
+    "1. Le plan RH d’une TPE : à quoi sert-il ?",
+    "2. Diagnostiquer l’équipe reprise : l’audit social",
+    "3. L’équipe, ses compétences et ses risques",
+    "4. Rédiger les fiches de poste",
+    "5. Organiser le travail : organigramme, rôles et planning",
+    "6. Recruter pas à pas",
+    "7. Préparer l’apprentissage en année 3",
+    "8. Fidéliser, faire progresser et réussir le changement",
+    "9. Budget et calendrier du plan RH"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 8
+  },
+  {
+   "id": "ch6",
+   "num": 6,
+   "title": "Préparer et réaliser un pitch de présentation efficace pour des investisseurs ou partenaires",
+   "minutes": 36,
+   "sections": [
+    "1. Le pitch : à quoi il sert et sous quelles formes",
+    "2. Analyser son public avant d’écrire une ligne",
+    "3. Construire le message : structure, récit et pitch d’ascenseur",
+    "4. Les chiffres qui convainquent un financeur",
+    "5. Concevoir une présentation de 10 diapositives",
+    "6. Le script de 5 minutes et la prestation orale",
+    "7. Préparer les questions difficiles",
+    "8. Adapter le pitch à chaque public et assurer le suivi",
+    "9. S’évaluer, éviter les pièges et utiliser l’IA"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 3,
+   "tables": 8
+  },
+  {
+   "id": "ch7",
+   "num": 7,
+   "title": "Développer son réseau professionnel et ses partenariats stratégiques",
+   "minutes": 34,
+   "sections": [
+    "1. Pourquoi le réseau est un actif de la TPE",
+    "2. Panorama des réseaux utiles à une TPE",
+    "3. Cartographier son réseau et ses parties prenantes",
+    "4. Construire et piloter son plan de réseau",
+    "5. En reprise : hériter du réseau du cédant",
+    "6. Partenariats stratégiques : une méthode en six étapes",
+    "7. Application : les partenariats d’Au Fournil des Halles",
+    "8. Les pièges à éviter et l’apport de l’IA générative"
+   ],
+   "quiz": 5,
+   "glossary": 12,
+   "figures": 3,
+   "tables": 7
+  },
+  {
+   "id": "ch8",
+   "num": 8,
+   "title": "Piloter la mise en œuvre opérationnelle du projet d’entreprise",
+   "minutes": 32,
+   "sections": [
+    "1. Du plan à l’exécution : pourquoi les plans échouent",
+    "2. Organiser le système de pilotage",
+    "3. Réussir les 100 premiers jours",
+    "4. Construire le budget et le plan de trésorerie de l’année 1",
+    "5. Suivre le tableau de bord et analyser les écarts",
+    "6. Anticiper : registre des risques et plan de repli",
+    "7. Conduire le changement dans une entreprise reprise",
+    "8. Revues, outils numériques et santé du dirigeant",
+    "9. Synthèse de la BC2 et pièges à éviter"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 4,
+   "tables": 7
+  }
+ ],
+ "glossary": [
+  [
+   "Modèle économique",
+   "Logique par laquelle une entreprise crée de la valeur pour des clients, la leur délivre et en capte une partie sous forme de revenus (business model).",
+   "ch1"
+  ],
+  [
+   "Business Model Canvas (BMC)",
+   "Outil d’Osterwalder et Pigneur (2010) qui décrit un modèle économique en neuf blocs sur une page : segments, proposition de valeur, canaux, relation client, revenus, ressources, activités, partenaires, coûts.",
+   "ch1"
+  ],
+  [
+   "Business Circular Canvas (BCC)",
+   "Extension du BMC, non normalisée, qui ajoute les boucles de reprise et de valorisation des flux, les facteurs d’adoption, les coûts environnementaux et les bénéfices environnementaux et sociaux.",
+   "ch1"
+  ],
+  [
+   "Proposition de valeur",
+   "Ensemble des bénéfices qu’une offre apporte à un segment de clientèle et qui la distingue de celle des concurrents.",
+   "ch1"
+  ],
+  [
+   "Segment de clientèle",
+   "Groupe de clients ayant des besoins, des comportements ou des moments d’achat communs, servi par une proposition de valeur adaptée.",
+   "ch1"
+  ],
+  [
+   "Économie circulaire",
+   "Système de production et d’échange qui vise, à toutes les étapes de la vie des produits, à utiliser les ressources plus efficacement et à réduire l’impact sur l’environnement.",
+   "ch1"
+  ],
+  [
+   "Boucle de reprise",
+   "Circuit par lequel un flux sortant de l’entreprise (invendu, emballage, déchet, chaleur) est récupéré et valorisé par l’entreprise ou par un partenaire.",
+   "ch1"
+  ],
+  [
+   "Facteurs d’adoption",
+   "Éléments qui favorisent ou freinent l’acceptation d’un modèle circulaire par les clients, les salariés et les partenaires.",
+   "ch1"
+  ],
+  [
+   "Hiérarchie anti-gaspillage",
+   "Ordre de priorité fixé par le code de l’environnement : prévenir, donner ou transformer, nourrir les animaux, puis composter ou méthaniser.",
+   "ch1"
+  ],
+  [
+   "Biodéchets",
+   "Déchets alimentaires et déchets verts biodégradables ; leur tri à la source est obligatoire pour tous les professionnels depuis le 1ᵉʳ janvier 2024.",
+   "ch1"
+  ],
+  [
+   "Canvas actuel et canvas cible",
+   "En reprise, description du modèle du cédant, puis du modèle visé par le repreneur ; l’écart entre les deux forme la liste des changements.",
+   "ch1"
+  ],
+  [
+   "Hypothèse critique",
+   "Élément du canvas non encore prouvé dont l’échec remettrait en cause le modèle ; elle se transforme en test, en indicateur et en seuil de décision.",
+   "ch1"
+  ],
+  [
+   "Consigne",
+   "Système dans lequel un contenant ou une caisse est prêté, rendu puis réutilisé, parfois contre un dépôt remboursé au retour.",
+   "ch1"
+  ],
+  [
+   "Statut juridique",
+   "Cadre légal dans lequel s’exerce l’activité : entreprise individuelle ou société, avec ses règles de responsabilité, de fiscalité, de régime social et de fonctionnement.",
+   "ch2"
+  ],
+  [
+   "Entreprise individuelle (EI)",
+   "Activité exercée en nom propre, sans création d’une personne morale ; depuis 2022, le patrimoine personnel est séparé de plein droit du patrimoine professionnel.",
+   "ch2"
+  ],
+  [
+   "Micro-entreprise",
+   "Régime simplifié de l’entreprise individuelle, réservé aux chiffres d’affaires sous des plafonds ; cotisations et impôt calculés sur le chiffre d’affaires.",
+   "ch2"
+  ],
+  [
+   "EURL",
+   "Société à responsabilité limitée à associé unique ; à l’impôt sur le revenu par défaut lorsque l’associé est une personne physique, avec option possible pour l’impôt sur les sociétés.",
+   "ch2"
+  ],
+  [
+   "SASU",
+   "Société par actions simplifiée à associé unique ; son président relève du régime des assimilés salariés.",
+   "ch2"
+  ],
+  [
+   "Impôt sur les sociétés (IS)",
+   "Impôt sur le bénéfice de la société : en 2026, 15 % jusqu’à 42 500 € pour les PME qui remplissent les conditions, 25 % au-delà.",
+   "ch2"
+  ],
+  [
+   "Travailleur non salarié (TNS)",
+   "Dirigeant affilié au régime des indépendants (entrepreneur individuel, gérant majoritaire de SARL ou d’EURL) ; cotisations calculées sur son revenu professionnel.",
+   "ch2"
+  ],
+  [
+   "Assimilé salarié",
+   "Dirigeant (président de SAS ou de SASU, gérant minoritaire de SARL) affilié au régime général, sans assurance chômage ; rémunéré par bulletin de paie.",
+   "ch2"
+  ],
+  [
+   "Compte courant d’associé",
+   "Somme prêtée par l’associé à sa société, remboursable selon une convention ; elle renforce les quasi-fonds propres sans augmenter le capital.",
+   "ch2"
+  ],
+  [
+   "Prélèvement forfaitaire unique (PFU)",
+   "Imposition des dividendes : 31,4 % en 2026 (12,8 % d’impôt sur le revenu et 18,6 % de prélèvements sociaux), sauf option pour le barème progressif.",
+   "ch2"
+  ],
+  [
+   "Règle des 10 %",
+   "Pour le gérant majoritaire d’une SARL ou d’une EURL à l’IS, part des dividendes supérieure à 10 % du capital, des primes d’émission et des comptes courants, soumise aux cotisations sociales.",
+   "ch2"
+  ],
+  [
+   "Garantie d’actif et de passif (GAP)",
+   "Engagement du cédant de titres d’indemniser l’acquéreur si un passif antérieur à la cession apparaît ou si un actif se révèle surévalué.",
+   "ch2"
+  ],
+  [
+   "Société en formation",
+   "Société dont les statuts sont en préparation ou signés mais qui n’est pas encore immatriculée ; ses fondateurs répondent des actes passés en son nom jusqu’à leur reprise.",
+   "ch2"
+  ],
+  [
+   "Nantissement du fonds de commerce",
+   "Sûreté qui permet au prêteur d’être payé en priorité sur le prix du fonds en cas de défaillance, sans dessaisir l’exploitant.",
+   "ch2"
+  ],
+  [
+   "Cautionnement",
+   "Engagement d’une personne (la caution) de payer la dette d’un débiteur s’il ne le fait pas ; pour une personne physique, il doit être proportionné à ses biens et revenus.",
+   "ch2"
+  ],
+  [
+   "Planification",
+   "démarche qui découpe un projet en tâches, estime leurs durées, les ordonne et les place dans le temps avec des responsables et des ressources.",
+   "ch3"
+  ],
+  [
+   "Organigramme des tâches (WBS)",
+   "découpage hiérarchique du projet en lots, puis en lots de travail assez petits pour être estimés et confiés à un responsable.",
+   "ch3"
+  ],
+  [
+   "Lot de travail",
+   "plus petit élément de la WBS : un livrable identifiable, une durée de une à quatre semaines, un responsable.",
+   "ch3"
+  ],
+  [
+   "Antériorité",
+   "contrainte d’enchaînement entre deux tâches (fin-début, début-début, fin-fin, début-fin), éventuellement assortie d’un décalage.",
+   "ch3"
+  ],
+  [
+   "Jalon",
+   "événement de durée nulle qui marque une étape clé (signature, décision, ouverture).",
+   "ch3"
+  ],
+  [
+   "Chemin critique",
+   "suite de tâches de marge nulle qui fixe la durée totale du projet : tout retard sur l’une d’elles retarde la fin.",
+   "ch3"
+  ],
+  [
+   "Marge totale",
+   "retard maximal qu’une tâche peut prendre sans retarder la fin du projet (fin au plus tard moins fin au plus tôt).",
+   "ch3"
+  ],
+  [
+   "Marge libre",
+   "retard maximal qu’une tâche peut prendre sans retarder le début au plus tôt d’aucune tâche qui la suit.",
+   "ch3"
+  ],
+  [
+   "Diagramme de Gantt",
+   "représentation des tâches sous forme de barres horizontales sur une échelle de temps, avec jalons et liens d’antériorité.",
+   "ch3"
+  ],
+  [
+   "Planning de référence",
+   "version validée et figée du planning, qui sert de base de comparaison pendant le suivi.",
+   "ch3"
+  ],
+  [
+   "Date d’état",
+   "date à laquelle on mesure l’avancement réel et on recalcule les dates prévues.",
+   "ch3"
+  ],
+  [
+   "Nivellement des ressources",
+   "décalage de tâches disposant de marge pour qu’aucune personne ne soit surchargée.",
+   "ch3"
+  ],
+  [
+   "Condition suspensive",
+   "événement futur et incertain (prêt, accord du bailleur…) dont dépend la réalisation de la vente prévue par la promesse.",
+   "ch3"
+  ],
+  [
+   "Séquestre",
+   "dépôt du prix chez un tiers (avocat, notaire) jusqu’à l’expiration des délais d’opposition des créanciers et des délais fiscaux.",
+   "ch3"
+  ],
+  [
+   "Vision",
+   "Image de ce que l’entreprise veut devenir à long terme ; elle oriente les choix sans être chiffrée.",
+   "ch4"
+  ],
+  [
+   "Mission",
+   "Raison d’être de l’entreprise : ce qu’elle fait, pour qui et avec quelles valeurs.",
+   "ch4"
+  ],
+  [
+   "Objectif stratégique",
+   "Résultat global à atteindre à trois ans environ (rentabilité, position, revenu du dirigeant).",
+   "ch4"
+  ],
+  [
+   "Objectif opérationnel",
+   "Cible précise, à douze mois au plus, dans un domaine donné, confiée à un responsable.",
+   "ch4"
+  ],
+  [
+   "Objectif SMART",
+   "Objectif spécifique, mesurable, attribué, réaliste et temporellement défini (G. T. Doran, 1981).",
+   "ch4"
+  ],
+  [
+   "Indicateur clé de performance (KPI)",
+   "Donnée chiffrée, calculée toujours de la même manière, retenue au tableau de bord pour suivre un objectif important.",
+   "ch4"
+  ],
+  [
+   "Indicateur avancé",
+   "Indicateur qui annonce un résultat futur et permet d’agir à temps (précommandes, tickets).",
+   "ch4"
+  ],
+  [
+   "Indicateur retardé",
+   "Indicateur qui constate un résultat acquis (EBE annuel, CA du mois écoulé).",
+   "ch4"
+  ],
+  [
+   "Seuil d’alerte",
+   "Valeur d’un indicateur qui déclenche une analyse et une action sans attendre l’échéance de l’objectif.",
+   "ch4"
+  ],
+  [
+   "Fiche indicateur",
+   "Document qui fixe la définition, le calcul, la source, la fréquence, la cible, le seuil d’alerte et le responsable d’un indicateur.",
+   "ch4"
+  ],
+  [
+   "OKR",
+   "Méthode associant un objectif qualitatif à quelques résultats clés chiffrés et ambitieux, suivis chaque trimestre.",
+   "ch4"
+  ],
+  [
+   "PDCA (roue de Deming)",
+   "Cycle d’amélioration en quatre étapes : planifier, faire, vérifier, agir ; chaque tour se termine par un standard.",
+   "ch4"
+  ],
+  [
+   "Kaizen",
+   "Amélioration continue par petits pas répétés, impliquant toute l’équipe.",
+   "ch4"
+  ],
+  [
+   "Diagramme d’Ishikawa",
+   "Diagramme en arête de poisson qui classe les causes possibles d’un effet par familles (5M : méthodes, main-d’œuvre, matières, matériel, milieu, plus la mesure).",
+   "ch4"
+  ],
+  [
+   "Diagramme de Pareto",
+   "Classement des causes ou des produits par impact décroissant, avec pourcentages cumulés, pour traiter d’abord l’essentiel.",
+   "ch4"
+  ],
+  [
+   "Plan de ressources humaines",
+   "Document chiffré et daté qui confronte les besoins en personnel aux ressources disponibles et fixe les actions pour combler l’écart.",
+   "ch5"
+  ],
+  [
+   "GPEC",
+   "Démarche d’anticipation de l’évolution des emplois et des compétences à moyen terme.",
+   "ch5"
+  ],
+  [
+   "Transfert des contrats de travail",
+   "Maintien de plein droit des contrats en cours avec le nouvel employeur en cas de cession de l’entreprise (art. L.1224-1 du Code du travail).",
+   "ch5"
+  ],
+  [
+   "Audit social",
+   "Examen, avant la reprise, des contrats, de la paie, du temps de travail, de la santé et sécurité et des litiges de l’entreprise cible.",
+   "ch5"
+  ],
+  [
+   "Usage d’entreprise",
+   "Avantage accordé de façon générale, constante et fixe, sans texte ; il est transféré avec les contrats et ne peut être supprimé qu’en suivant une procédure.",
+   "ch5"
+  ],
+  [
+   "Matrice des compétences",
+   "Tableau croisant les personnes et les compétences clés avec un niveau de maîtrise, pour repérer les dépendances et organiser la polyvalence.",
+   "ch5"
+  ],
+  [
+   "Fiche de poste",
+   "Description d’un poste réel : finalité, missions, responsabilités, compétences, conditions de travail, indicateurs.",
+   "ch5"
+  ],
+  [
+   "Coefficient",
+   "Niveau d’un poste dans la grille de classification de la convention collective, qui détermine le salaire minimal.",
+   "ch5"
+  ],
+  [
+   "Travailleur de nuit",
+   "Salarié qui accomplit régulièrement un nombre minimal d’heures de nuit (dans la boulangerie, 3 heures deux fois par semaine ou 270 heures par an).",
+   "ch5"
+  ],
+  [
+   "Entretien structuré",
+   "Entretien de recrutement fondé sur les mêmes questions pour tous les candidats et sur une grille de notation préparée à partir de la fiche de poste.",
+   "ch5"
+  ],
+  [
+   "Période d’essai",
+   "Période du début du contrat pendant laquelle chaque partie peut rompre librement, dans les limites légales et conventionnelles ; elle doit être écrite.",
+   "ch5"
+  ],
+  [
+   "Maître d’apprentissage",
+   "Salarié ou employeur qualifié qui forme l’apprenti dans l’entreprise, en lien avec le CFA.",
+   "ch5"
+  ],
+  [
+   "Entretien de parcours professionnel",
+   "Entretien sur les compétences, la formation et l’évolution du salarié, qui remplace l’entretien professionnel depuis la loi du 24 octobre 2025.",
+   "ch5"
+  ],
+  [
+   "Retraite progressive",
+   "Dispositif qui permet de travailler à temps partiel en percevant une partie de sa retraite, accessible dès 60 ans depuis septembre 2025 sous conditions.",
+   "ch5"
+  ],
+  [
+   "Pitch",
+   "Présentation orale, courte et structurée d’un projet, destinée à obtenir une décision précise d’un public précis.",
+   "ch6"
+  ],
+  [
+   "Pitch d’ascenseur",
+   "Version de 30 à 60 secondes du pitch, prononcée sans support et terminée par une demande concrète.",
+   "ch6"
+  ],
+  [
+   "Pitch deck",
+   "Jeu de diapositives (une dizaine en général) qui accompagne la présentation orale d’un projet.",
+   "ch6"
+  ],
+  [
+   "Executive summary",
+   "Note de synthèse écrite d’une à deux pages présentant le projet, souvent envoyée avant un rendez-vous ou un comité.",
+   "ch6"
+  ],
+  [
+   "Comité d’agrément",
+   "Instance d’un réseau de financement (Initiative, France Active, Réseau Entreprendre…) qui entend le porteur de projet et décide de l’octroi d’un prêt d’honneur.",
+   "ch6"
+  ],
+  [
+   "Prêt d’honneur",
+   "Prêt personnel à taux zéro, accordé au porteur de projet, qui renforce ses fonds propres et facilite l’obtention d’un prêt bancaire.",
+   "ch6"
+  ],
+  [
+   "Quasi-fonds propres",
+   "Ressources assimilées par la banque à des fonds propres, comme l’apport personnel et le prêt d’honneur.",
+   "ch6"
+  ],
+  [
+   "Effet de levier",
+   "Capacité d’un financement (apport, prêt d’honneur) à déclencher un financement plus important, en général bancaire.",
+   "ch6"
+  ],
+  [
+   "Ratio EBE/annuité",
+   "Nombre de fois où l’excédent brut d’exploitation couvre les remboursements annuels d’emprunt ; il mesure la capacité de remboursement.",
+   "ch6"
+  ],
+  [
+   "Titre-message",
+   "Titre de diapositive rédigé sous forme de phrase complète qui énonce ce que le public doit retenir.",
+   "ch6"
+  ],
+  [
+   "Appel à l’action",
+   "Dernière phrase du pitch, qui formule la demande et la prochaine étape datée.",
+   "ch6"
+  ],
+  [
+   "Storytelling",
+   "Mise en récit d’un projet (situation, tension, résolution) pour le rendre compréhensible et mémorisable, sans altérer les faits.",
+   "ch6"
+  ],
+  [
+   "Ethos, pathos, logos",
+   "Les trois leviers de persuasion distingués par Aristote : crédibilité de l’orateur, émotion du public, arguments rationnels.",
+   "ch6"
+  ],
+  [
+   "Différé d’amortissement",
+   "Période au début d’un prêt pendant laquelle l’emprunteur ne rembourse pas le capital (il paie en général les intérêts).",
+   "ch6"
+  ],
+  [
+   "Réseau professionnel",
+   "Ensemble des relations qu’un dirigeant entretient avec des personnes et des organisations susceptibles de l’informer, de le financer, de lui acheter, de le fournir ou de le soutenir.",
+   "ch7"
+  ],
+  [
+   "Partie prenante",
+   "Personne ou organisation qui influence l’entreprise ou est affectée par ses décisions (salariés, banquier, fournisseurs, clients, collectivité, voisins…).",
+   "ch7"
+  ],
+  [
+   "Matrice de Mendelow",
+   "Grille qui classe les parties prenantes selon leur pouvoir et leur intérêt pour décider de l’effort à leur consacrer : gérer de près, satisfaire, tenir informé, surveiller.",
+   "ch7"
+  ],
+  [
+   "Partenariat stratégique",
+   "Coopération durable et réciproque entre deux organisations indépendantes, formalisée, qui sert un objectif de la stratégie de chacune.",
+   "ch7"
+  ],
+  [
+   "Prêt d’honneur",
+   "Prêt personnel à taux zéro et sans garantie accordé au dirigeant par un réseau d’accompagnement, qui renforce ses fonds propres et facilite le prêt bancaire.",
+   "ch7"
+  ],
+  [
+   "Parrainage",
+   "Accompagnement bénévole d’un créateur ou d’un repreneur par un chef d’entreprise expérimenté, souvent associé au prêt d’honneur.",
+   "ch7"
+  ],
+  [
+   "Plan de réseau",
+   "Document qui fixe les objectifs relationnels, les cibles, les actions, leur fréquence et les indicateurs de suivi.",
+   "ch7"
+  ],
+  [
+   "CRM",
+   "Outil (logiciel ou simple tableur) de gestion de la relation avec les contacts : coordonnées professionnelles, historique des échanges, prochaine action.",
+   "ch7"
+  ],
+  [
+   "Clause d’accompagnement",
+   "Engagement du cédant, prévu dans l’acte de cession, d’accompagner le repreneur pendant une durée donnée : présentations, transmission du savoir-faire, disponibilité.",
+   "ch7"
+  ],
+  [
+   "Dépôt-relais",
+   "Point de vente tiers (épicerie, conciergerie) qui vend les produits de l’entreprise contre une remise ou une commission.",
+   "ch7"
+  ],
+  [
+   "Mécénat en nature",
+   "Don de biens à un organisme éligible ouvrant droit à une réduction d’impôt, calculée sur le coût de revient des biens donnés.",
+   "ch7"
+  ],
+  [
+   "Dépendance économique",
+   "Situation où une part trop importante des achats ou des ventes dépend d’un seul partenaire, qui peut alors imposer ses conditions.",
+   "ch7"
+  ],
+  [
+   "Pilotage",
+   "Ensemble des rendez-vous, des indicateurs et des règles de décision qui permettent de comparer le réalisé au prévu, de comprendre les écarts et de corriger à temps.",
+   "ch8"
+  ],
+  [
+   "Budget de trésorerie",
+   "Prévision mois par mois des encaissements et des décaissements, toutes taxes comprises, qui donne la trésorerie de fin de mois et révèle les mois en tension.",
+   "ch8"
+  ],
+  [
+   "Différé d’amortissement",
+   "Période, négociée avec la banque, pendant laquelle l’emprunteur ne paie que les intérêts ; le capital est remboursé ensuite, en général sur une durée allongée.",
+   "ch8"
+  ],
+  [
+   "Facilité de caisse",
+   "Autorisation de découvert de courte durée, accordée par la banque pour absorber un décalage ponctuel de trésorerie ; elle coûte des agios.",
+   "ch8"
+  ],
+  [
+   "Crédit de TVA",
+   "Situation où la TVA déductible du mois dépasse la TVA collectée ; le crédit est imputé sur les déclarations suivantes ou remboursé sur demande.",
+   "ch8"
+  ],
+  [
+   "Besoin en fonds de roulement (BFR)",
+   "Argent immobilisé par le décalage entre les paiements des clients, les stocks et les paiements aux fournisseurs ; il est négatif quand les clients paient avant les fournisseurs.",
+   "ch8"
+  ],
+  [
+   "Analyse des écarts",
+   "Comparaison du réalisé au budget, décomposée en effets (volume, prix ou panier, taux de marge, charges) pour identifier la cause et l’action corrective.",
+   "ch8"
+  ],
+  [
+   "Indicateur avancé",
+   "Indicateur qui annonce un résultat futur (tickets, avis clients, heures travaillées), par opposition à l’indicateur de résultat, connu trop tard pour agir (EBE, résultat).",
+   "ch8"
+  ],
+  [
+   "Criticité",
+   "Produit de la probabilité et de l’impact d’un risque, notés de 1 à 5 ; elle sert à classer les risques et à choisir ceux qui reçoivent une parade.",
+   "ch8"
+  ],
+  [
+   "Registre des risques",
+   "Liste tenue à jour des risques du projet, avec leur criticité, leur déclencheur, leur parade et leur responsable.",
+   "ch8"
+  ],
+  [
+   "Plan de repli",
+   "Ensemble de mesures préparées à l’avance et déclenchées par un seuil chiffré (CA, trésorerie) pour protéger l’entreprise quand le scénario se dégrade.",
+   "ch8"
+  ],
+  [
+   "Conduite du changement",
+   "Démarche qui accompagne les personnes d’une situation connue vers une situation nouvelle : expliquer, associer, former, consolider.",
+   "ch8"
+  ],
+  [
+   "Plan des 100 jours",
+   "Feuille de route des trois premiers mois d’un dirigeant : écouter, sécuriser, obtenir des gains rapides, préparer la transformation.",
+   "ch8"
+  ],
+  [
+   "Revue de direction",
+   "Rendez-vous périodique où le dirigeant examine les résultats, les risques et les leviers, et décide de poursuivre, d’ajuster ou d’arrêter.",
+   "ch8"
+  ]
+ ]
+}

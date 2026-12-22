@@ -1,0 +1,996 @@
+{
+ "id": "bc1",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "Pourquoi et comment analyser l’information avant de créer ou de reprendre une TPE",
+   "minutes": 12,
+   "sections": [
+    "1. À qui s’adresse ce cours et comment l’utiliser",
+    "2. Ce qu’est une TPE",
+    "3. Pourquoi l’information est décisive",
+    "4. Création ou reprise : des besoins d’information différents",
+    "5. Donnée, information, renseignement : qualifier ce que l’on collecte",
+    "6. Où trouver l’information : panorama des sources",
+    "7. La démarche d’ensemble du cours",
+    "8. Le fil rouge : le projet de Nora"
+   ],
+   "quiz": 0,
+   "glossary": 10,
+   "figures": 1,
+   "tables": 6
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Réaliser une analyse macro-environnementale avec la méthode PESTEL",
+   "minutes": 17,
+   "sections": [
+    "1. Définition, origine et place dans la démarche",
+    "2. Les six dimensions en détail",
+    "3. La méthode en sept étapes",
+    "4. Application au projet de Nora",
+    "5. Sources et repères juridiques utiles",
+    "6. Faire vivre la PESTEL"
+   ],
+   "quiz": 5,
+   "glossary": 11,
+   "figures": 2,
+   "tables": 8
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Analyser les forces concurrentielles du marché avec les 5 forces de Porter",
+   "minutes": 18,
+   "sections": [
+    "1. Origine et logique du modèle",
+    "2. Délimiter le secteur pertinent",
+    "3. Les cinq forces en détail",
+    "4. Mesurer l’intensité : la méthode en six étapes",
+    "5. Compléter le modèle : pouvoirs publics, complémenteurs, plateformes",
+    "6. Des forces à la stratégie",
+    "7. Application au projet de Nora",
+    "8. Sources, outils et pièges"
+   ],
+   "quiz": 5,
+   "glossary": 11,
+   "figures": 3,
+   "tables": 11
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Effectuer un benchmark concurrentiel approfondi pour positionner son offre",
+   "minutes": 14,
+   "sections": [
+    "1. Définition, origines et types de benchmark",
+    "2. La démarche en six étapes",
+    "3. Application au projet de Nora",
+    "4. De l’analyse à la proposition de valeur : la grille ERRC",
+    "5. Formuler le positionnement et fixer le prix",
+    "6. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 12,
+   "figures": 3,
+   "tables": 7
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Concevoir et mener une étude de marché (quantitative et qualitative)",
+   "minutes": 18,
+   "sections": [
+    "1. Rôle et démarche de l’étude de marché",
+    "2. L’étude documentaire : exploiter l’existant",
+    "3. L’étude qualitative : comprendre",
+    "4. L’étude quantitative : mesurer",
+    "5. Analyser les résultats",
+    "6. Délimiter la zone de chalandise",
+    "7. Chiffrer le marché et le chiffre d’affaires prévisionnel",
+    "8. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 13,
+   "figures": 2,
+   "tables": 9
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Construire des personas clients pour segmenter et cibler son marché",
+   "minutes": 24,
+   "sections": [
+    "1. Segmenter, cibler, positionner : la démarche STP",
+    "2. Les segments de clientèle de Nora",
+    "3. Évaluer les segments et choisir ses cibles",
+    "4. Construire un persona fondé sur des données",
+    "5. La carte d’empathie : comprendre ce que vit le client",
+    "6. Le parcours client : repérer les moments de vérité",
+    "7. Utiliser les personas pour décider",
+    "8. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 14,
+   "figures": 4,
+   "tables": 10
+  },
+  {
+   "id": "ch6",
+   "num": 6,
+   "title": "Réaliser une analyse SWOT pour identifier forces, faiblesses, opportunités et menaces",
+   "minutes": 25,
+   "sections": [
+    "1. Comprendre la SWOT",
+    "2. Le diagnostic interne : forces et faiblesses",
+    "3. Le diagnostic externe : opportunités et menaces",
+    "4. Les règles d’une SWOT utile",
+    "5. La SWOT des deux options de Nora",
+    "6. Pondérer : les matrices IFE et EFE",
+    "7. De la SWOT aux stratégies : la matrice TOWS",
+    "8. La SWOT personnelle du porteur de projet",
+    "9. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 19,
+   "figures": 4,
+   "tables": 9
+  },
+  {
+   "id": "ch7",
+   "num": 7,
+   "title": "Mettre en place une veille stratégique assistée par l’intelligence artificielle",
+   "minutes": 26,
+   "sections": [
+    "1. Comprendre la veille stratégique",
+    "2. Le cycle de la veille",
+    "3. Étape 1 : construire le plan de veille",
+    "4. Étape 2 : sélectionner et évaluer les sources",
+    "5. Étapes 3 et 4 : collecter et traiter avec l’IA",
+    "6. Étapes 5 et 6 : diffuser et exploiter",
+    "7. Le cadre juridique et éthique",
+    "8. Le dispositif de veille de Nora",
+    "9. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 10,
+   "figures": 2,
+   "tables": 11
+  },
+  {
+   "id": "ch8",
+   "num": 8,
+   "title": "Identifier et analyser les circuits de fabrication, de distribution et de commercialisation",
+   "minutes": 25,
+   "sections": [
+    "1. Comprendre les circuits et la chaîne de valeur",
+    "2. Cartographier la filière et les approvisionnements",
+    "3. Faire, faire faire ou acheter",
+    "4. Comprendre la formation du prix",
+    "5. Analyser les circuits et les canaux de distribution",
+    "6. Analyser la commercialisation et le parcours client",
+    "7. Repérer les dépendances et sécuriser les circuits",
+    "8. Fil rouge : la carte cible des circuits de Nora",
+    "9. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 16,
+   "figures": 2,
+   "tables": 10
+  },
+  {
+   "id": "ch9",
+   "num": 9,
+   "title": "Synthétiser les informations clés pour orienter les décisions stratégiques de création ou reprise",
+   "minutes": 56,
+   "sections": [
+    "1. Des données à la décision",
+    "2. Le tableau de synthèse : une ligne par outil",
+    "3. Facteurs clés de succès et hypothèses critiques",
+    "4. Traduire la synthèse en chiffres",
+    "5. La matrice de décision multicritère",
+    "6. La recommandation : décider sous conditions",
+    "7. Rédiger la note de synthèse",
+    "8. Encadrés pratiques"
+   ],
+   "quiz": 5,
+   "glossary": 42,
+   "figures": 3,
+   "tables": 18
+  }
+ ],
+ "glossary": [
+  [
+   "Accord de confidentialité (NDA)",
+   "Engagement de ne pas divulguer les informations reçues. En reprise, il se signe avant d’obtenir les documents sensibles du cédant : bilans, liasses fiscales, bail, contrats.",
+   "intro"
+  ],
+  [
+   "Asymétrie d’information",
+   "Situation dans laquelle une partie en sait plus que l’autre. En reprise, le cédant en sait plus que le repreneur : d’où l’audit et le recoupement avec des sources indépendantes.",
+   "intro"
+  ],
+  [
+   "Code de l’Amirauté",
+   "Grille de cotation d’une information : fiabilité de la source, de A à F, et crédibilité de l’information, de 1 à 6. Les deux se notent séparément : une source fiable peut relayer une information erronée et une source douteuse peut dire vrai.",
+   "intro"
+  ],
+  [
+   "Donnée, information, renseignement",
+   "La donnée est un fait brut ; l’information, une donnée mise en contexte et interprétable ; le renseignement, une information qui éclaire une décision.",
+   "intro"
+  ],
+  [
+   "Fonds de commerce",
+   "Ensemble des éléments corporels (matériel, outillage, marchandises) et incorporels (clientèle, enseigne, nom commercial, droit au bail) réunis pour exploiter une activité. Le stock est en général payé en plus du prix. Reprendre un fonds n’est pas racheter les parts de la société qui l’exploite.",
+   "intro"
+  ],
+  [
+   "Information primaire, information secondaire",
+   "Primaire : collectée par vous pour votre besoin (enquête, entretien, comptage). Secondaire : elle existe déjà, produite par d’autres (INSEE, fédération, presse).",
+   "intro"
+  ],
+  [
+   "Liasse fiscale",
+   "Ensemble des tableaux comptables et fiscaux que l’entreprise transmet chaque année à l’administration (bilan, compte de résultat et leurs annexes). En reprise, on demande les trois dernières.",
+   "intro"
+  ],
+  [
+   "Microentreprise",
+   "Catégorie statistique (décret n° 2008-1354 du 18 décembre 2008) : moins de 10 personnes et un chiffre d’affaires annuel ou un total de bilan n’excédant pas 2 millions d’euros. À ne pas confondre avec le régime du micro-entrepreneur, régime fiscal et social simplifié réservé aux entrepreneurs individuels sous des plafonds de chiffre d’affaires.",
+   "intro"
+  ],
+  [
+   "Question de décision",
+   "Question précise à laquelle l’analyse doit répondre, formulée avant de collecter. Celle de Nora : quelle option offre la meilleure probabilité de dégager, d’ici trois ans, un revenu d’au moins 2 500 € nets par mois avec un risque financier acceptable ?",
+   "intro"
+  ],
+  [
+   "TPE (très petite entreprise)",
+   "Nom courant de la catégorie statistique « microentreprise » : moins de 10 personnes et un chiffre d’affaires annuel ou un total de bilan n’excédant pas 2 millions d’euros.",
+   "intro"
+  ],
+  [
+   "Analyse PESTEL",
+   "Méthode de diagnostic qui recense les forces du macro-environnement selon six dimensions — Politique, Économique, Socioculturelle, Technologique, Écologique (environnementale) et Légale — afin d’en déduire les opportunités et les menaces pour un projet.",
+   "ch1"
+  ],
+  [
+   "Criticité",
+   "Dans la PESTEL, produit de l’impact par la probabilité, chacun coté de 1 à 5 : de 1 à 25, avec le signe « + » pour une opportunité et « − » pour une menace. La matrice de criticité sert à retenir les facteurs prioritaires.",
+   "ch1"
+  ],
+  [
+   "EBE (excédent brut d’exploitation)",
+   "Ce que l’activité dégage avant de rembourser les emprunts, de renouveler le matériel et de payer l’impôt.",
+   "ch1"
+  ],
+  [
+   "Incertitude critique",
+   "Facteur à fort impact dont l’issue est inconnue ; on le traite par des scénarios.",
+   "ch1"
+  ],
+  [
+   "Macro-environ&shy;nement",
+   "Ensemble des forces générales, extérieures au secteur, qui s’imposent à toutes les entreprises d’un territoire et sur lesquelles une TPE n’a pas de prise directe.",
+   "ch1"
+  ],
+  [
+   "Prompt (requête)",
+   "Instruction rédigée pour un outil d’IA générative. La méthode RCTFC en fixe les cinq éléments : Rôle, Contexte, Tâche, Format, Contraintes.",
+   "ch1"
+  ],
+  [
+   "Scénario",
+   "Jeu cohérent d’hypothèses (pessimiste, réaliste, optimiste) traduit en chiffres.",
+   "ch1"
+  ],
+  [
+   "Seuil d’alerte",
+   "Valeur d’un indicateur, fixée à l’avance, dont le franchissement déclenche une action prévue. Dans le fil rouge : une hausse de la farine de plus de 10 % sur six mois, un kWh à plus de 0,25 € HT.",
+   "ch1"
+  ],
+  [
+   "Signal faible",
+   "Information fragmentaire qui annonce un changement possible avant qu’il ne devienne évident (notion popularisée par H. I. Ansoff, 1975) : un concurrent qui teste la livraison, un projet de piétonnisation évoqué en conseil municipal. On le place sous veille.",
+   "ch1"
+  ],
+  [
+   "Tendance lourde",
+   "Évolution lente, durable et documentée ; on l’intègre comme une donnée du projet.",
+   "ch1"
+  ],
+  [
+   "Test de sensibilité",
+   "Calcul qui fait varier une seule hypothèse à la fois, autour du scénario réaliste, et mesure l’effet sur le résultat (dans le fil rouge, le reste pour vivre).",
+   "ch1"
+  ],
+  [
+   "Attractivité d’un secteur",
+   "Capacité structurelle d’un secteur à dégager des marges durables. Plus les cinq forces sont fortes, plus la marge est captée par d’autres acteurs ou détruite par la rivalité.",
+   "ch2"
+  ],
+  [
+   "Barrière à l’entrée",
+   "Obstacle qui freine l’arrivée d’un nouveau concurrent : capital nécessaire, qualification et réglementation, accès aux emplacements, fidélité et notoriété des acteurs installés. Plus les barrières sont hautes, plus la menace des nouveaux entrants est faible.",
+   "ch2"
+  ],
+  [
+   "Cinq forces de Porter",
+   "Modèle (M. E. Porter, 1979) qui mesure l’attractivité d’un secteur à travers l’intensité de la rivalité entre concurrents existants, la menace des nouveaux entrants, la menace des produits de substitution, le pouvoir de négociation des fournisseurs et celui des clients.",
+   "ch2"
+  ],
+  [
+   "Clause de non-concurrence",
+   "Engagement du cédant de ne pas se réinstaller à proximité, limité dans le temps et dans l’espace. Elle complète la garantie légale d’éviction.",
+   "ch2"
+  ],
+  [
+   "Concurrent direct, concurrent indirect",
+   "Le concurrent direct propose la même offre sur la même zone : il capte aujourd’hui vos futurs clients. Le concurrent indirect répond au même besoin par une offre différente (substitut) : il fixe un plafond de prix.",
+   "ch2"
+  ],
+  [
+   "Domaine d’activité stratégique (DAS)",
+   "Un besoin × une clientèle × une zone. On conduit une analyse des cinq forces par DAS significatif (plus de 20 % du chiffre d’affaires ou fort potentiel).",
+   "ch2"
+  ],
+  [
+   "Exclusivité d’approvi&shy;sionnement",
+   "Engagement de s’approvisionner auprès d’un seul fournisseur, souvent adossé à un prêt (le « prêt de meunier » en boulangerie). Sa durée est limitée à dix ans (art. L.330-1 C. com.).",
+   "ch2"
+  ],
+  [
+   "Garantie légale d’éviction",
+   "Obligation légale du vendeur de ne pas troubler l’acheteur dans la jouissance de ce qu’il lui a vendu : le cédant d’un fonds ne peut pas détourner la clientèle cédée. Une clause de non-concurrence la complète.",
+   "ch2"
+  ],
+  [
+   "Produit de substitution",
+   "Produit qui répond au même besoin par une autre solution. Il plafonne le prix que l’entreprise peut demander : au-delà, le client bascule.",
+   "ch2"
+  ],
+  [
+   "Secteur (ou industrie)",
+   "Ensemble des entreprises qui proposent des produits ou services étroitement substituables pour un même besoin, sur une même zone.",
+   "ch2"
+  ],
+  [
+   "Stratégies génériques",
+   "Trois voies (M. Porter, 1980) vers un avantage concurrentiel durable : domination par les coûts, différenciation, focalisation sur un segment, une zone ou un besoin. La focalisation est la stratégie naturelle d’une TPE ; le risque est l’enlisement dans la voie médiane.",
+   "ch2"
+  ],
+  [
+   "Benchmark concurrentiel",
+   "Analyse comparative, structurée et documentée, des offres, pratiques et performances d’entreprises sélectionnées, menée sur des critères définis à l’avance, afin d’en tirer des décisions de positionnement et d’amélioration.",
+   "ch3"
+  ],
+  [
+   "Biais de décision",
+   "Raccourci de jugement prévisible qui fausse une décision (D. Kahneman et A. Tversky). Le cours en retient cinq : confirmation, ancrage, coûts irrécupérables, excès de confiance, disponibilité. Parades : chercher la preuve contraire, fixer les seuils à l’avance, imaginer l’échec (« pre-mortem »).",
+   "ch3"
+  ],
+  [
+   "Canevas stratégique",
+   "Graphique (Kim et Mauborgne, 2005) qui porte en abscisse les facteurs de concurrence du secteur et en ordonnée le niveau d’offre de chaque acteur. Chaque acteur y dessine une « courbe de valeur » ; une courbe qui s’écarte nettement des autres signale une différenciation claire.",
+   "ch3"
+  ],
+  [
+   "Carte de positionnement (carte perceptuelle)",
+   "Représentation des offres sur deux axes choisis parmi les critères décisifs pour les clients. Elle fait apparaître les zones encombrées et les espaces libres.",
+   "ch3"
+  ],
+  [
+   "Click & collect",
+   "Commande à distance et retrait en boutique : le client commande en ligne, puis vient chercher son achat.",
+   "ch3"
+  ],
+  [
+   "Concurrent direct, concurrent indirect",
+   "Le concurrent direct propose la même offre sur la même zone : il capte aujourd’hui vos futurs clients. Le concurrent indirect répond au même besoin par une offre différente (substitut) : il fixe un plafond de prix.",
+   "ch3"
+  ],
+  [
+   "Coût de revient",
+   "Somme des coûts d’un produit : matière, main-d’œuvre, énergie et quote-part de charges fixes. C’est le plancher du prix de vente.",
+   "ch3"
+  ],
+  [
+   "Déclaration de positionnement",
+   "Phrase-type (G. Moore, 1991) qui oblige à être précis : « Pour [cible] qui [besoin ou problème], [nom] est [catégorie] qui [bénéfice principal]. Contrairement à [alternative principale], [nom] [différence clé], parce que [preuves]. »",
+   "ch3"
+  ],
+  [
+   "Grille ERRC",
+   "Quatre questions (Kim et Mauborgne) pour dessiner une courbe de valeur nouvelle : quels facteurs éliminer, réduire, relever ou créer par rapport aux standards du marché ?",
+   "ch3"
+  ],
+  [
+   "Positionnement",
+   "Place que l’entreprise veut occuper dans l’esprit de sa cible par rapport aux concurrents ; il se formule en une phrase et se prouve par l’offre.",
+   "ch3"
+  ],
+  [
+   "Prix psychologique",
+   "Prix que la plupart des clients de la cible jugent acceptable : ni assez bas pour faire douter de la qualité, ni assez haut pour paraître trop cher. Il se mesure par l’étude de marché (méthode de Van Westendorp) ; le seuil « cher » donne le prix maximal, qui sert de plafond au prix de vente (4,80 € TTC pour le pain au levain bio de Nora).",
+   "ch3"
+  ],
+  [
+   "Proposition de valeur",
+   "Ce que l’entreprise fait différemment pour sa cible, au-delà des attentes minimales du marché.",
+   "ch3"
+  ],
+  [
+   "Échantillon",
+   "Partie de la population mère (l’ensemble des personnes concernées), interrogée pour en déduire des proportions. Sa taille commande la marge d’erreur ; son mode de constitution (tirage aléatoire ou quotas), sa représentativité.",
+   "ch4"
+  ],
+  [
+   "Entretien semi-directif",
+   "Entretien individuel de 30 à 60 minutes mené à partir d’un guide de thèmes, avec des questions ouvertes et des relances.",
+   "ch4"
+  ],
+  [
+   "Étude de marché",
+   "Ensemble des recherches menées pour connaître la demande (clients, besoins, comportements, volumes), l’offre (concurrents) et l’environnement d’un produit ou d’un service sur un territoire, afin de valider un projet et d’en estimer le chiffre d’affaires.",
+   "ch4"
+  ],
+  [
+   "Étude qualitative, étude quantitative",
+   "La première cherche à comprendre (motivations, freins, perceptions) auprès d’un petit nombre de personnes ; la seconde cherche à mesurer (proportions, fréquences, montants) auprès d’un échantillon suffisamment nombreux.",
+   "ch4"
+  ],
+  [
+   "Loi de Reilly, modèle de Huff",
+   "Deux modèles d’attraction commerciale. La loi de Reilly (1931), prolongée par Converse (1949), situe, entre deux villes, le point au-delà duquel les consommateurs préfèrent l’autre pôle ; le modèle de Huff (1964) calcule la probabilité qu’un consommateur fréquente chaque point de vente, selon son attractivité et le temps d’accès.",
+   "ch4"
+  ],
+  [
+   "Marché potentiel, accessible, captable",
+   "Trois niveaux du chiffrage en entonnoir : le marché potentiel (dépense totale de la zone), le marché accessible (part dépensée dans le circuit visé) et la part de marché captable (compte tenu des concurrents, de l’emplacement et des intentions corrigées).",
+   "ch4"
+  ],
+  [
+   "Marge d’erreur",
+   "Écart accepté, en points, entre la proportion mesurée sur l’échantillon et la proportion réelle, pour un niveau de confiance donné (95 % dans le cours). Elle entre dans la formule n = z2 × p × (1 − p) / e2 ; seules les méthodes aléatoires permettent de la calculer rigoureusement.",
+   "ch4"
+  ],
+  [
+   "Méthode des quotas",
+   "Méthode d’échantillonnage empirique : l’échantillon reproduit la structure de la population (âge, sexe, quartier, catégorie socioprofessionnelle) connue grâce à l’INSEE. C’est la plus utilisée en pratique.",
+   "ch4"
+  ],
+  [
+   "Panier moyen",
+   "Montant moyen dépensé par passage en caisse : chiffre d’affaires divisé par le nombre de tickets.",
+   "ch4"
+  ],
+  [
+   "Prix psychologique",
+   "Prix que la plupart des clients de la cible jugent acceptable : ni assez bas pour faire douter de la qualité, ni assez haut pour paraître trop cher. Il se mesure par l’étude de marché (méthode de Van Westendorp) ; le seuil « cher » donne le prix maximal, qui sert de plafond au prix de vente (4,80 € TTC pour le pain au levain bio de Nora).",
+   "ch4"
+  ],
+  [
+   "Tri à plat, tri croisé",
+   "Le tri à plat donne la répartition des réponses à chaque question ; le tri croisé compare les réponses selon le profil (âge, quartier, fréquence d’achat).",
+   "ch4"
+  ],
+  [
+   "Verbatim",
+   "Propos d’un client ou d’un interlocuteur, cité mot pour mot.",
+   "ch4"
+  ],
+  [
+   "Zone de chalandise",
+   "Aire géographique d’où provient l’essentiel de la clientèle d’un point de vente. On la découpe en zones primaire, secondaire et tertiaire selon le temps d’accès, à l’aide de courbes isochrones.",
+   "ch4"
+  ],
+  [
+   "Anti-persona",
+   "Portrait du client que l’entreprise renonce à conquérir. Il évite de diluer le positionnement et de céder à des demandes contradictoires : le définir, c’est se donner le droit de dire non.",
+   "ch5"
+  ],
+  [
+   "Carte d’empathie",
+   "Outil (Dave Gray, XPLANE) qui résume ce que le client pense et ressent, entend, voit, dit et fait, ainsi que ses douleurs et les gains qu’il attend. Elle se remplit en équipe à partir des verbatims, jamais de mémoire.",
+   "ch5"
+  ],
+  [
+   "Cible",
+   "Segment, ou ensemble de segments, que l’entreprise choisit de servir en priorité.",
+   "ch5"
+  ],
+  [
+   "Click & collect",
+   "Commande à distance et retrait en boutique : le client commande en ligne, puis vient chercher son achat.",
+   "ch5"
+  ],
+  [
+   "Dépôt-relais",
+   "Point de vente tenu par un autre commerçant (dans le fil rouge, une épicerie de l’écoquartier) qui vend les pains en dépôt, contre une commission. C’est un circuit court (un seul intermédiaire), sans loyer, qui permet de tester la demande d’une nouvelle zone.",
+   "ch5"
+  ],
+  [
+   "Job to be done",
+   "Le « travail » que le client confie au produit (C. M. Christensen et al., 2016). On le rédige souvent en une phrase, au format dit « job story » : « Quand [situation précise], je veux [motivation], afin de [résultat attendu]. » Il révèle les vrais concurrents.",
+   "ch5"
+  ],
+  [
+   "Moment de vérité",
+   "Instant bref du parcours client où le client se forge une opinion (expression de R. Normann, 1984, popularisée par J. Carlzon, 1987).",
+   "ch5"
+  ],
+  [
+   "Parcours client",
+   "Ce que vit le client, étape par étape, depuis le moment où il découvre l’entreprise jusqu’à celui où il devient fidèle. Pour chaque étape, on note ce que fait le client, les points de contact, les irritants et les opportunités.",
+   "ch5"
+  ],
+  [
+   "Persona",
+   "Portrait semi-fictif d’un client type de la cible, construit à partir de données réelles (ventes, entretiens, questionnaire), avec un prénom, un contexte de vie, des objectifs, des frustrations et des habitudes d’achat.",
+   "ch5"
+  ],
+  [
+   "Positionnement",
+   "Place que l’entreprise veut occuper dans l’esprit de sa cible par rapport aux concurrents ; il se formule en une phrase et se prouve par l’offre.",
+   "ch5"
+  ],
+  [
+   "Proposition de valeur",
+   "Ce que l’entreprise fait différemment pour sa cible, au-delà des attentes minimales du marché.",
+   "ch5"
+  ],
+  [
+   "Segment",
+   "Sous-ensemble de clients qui partagent des caractéristiques, des besoins et des comportements d’achat proches, et qui réagiront de façon semblable à une même offre.",
+   "ch5"
+  ],
+  [
+   "STP",
+   "Segmentation, ciblage, positionnement (Segmentation, Targeting, Positioning, P. Kotler) : découper le marché en groupes homogènes, évaluer chaque groupe, choisir ceux que l’on veut servir, puis définir pour chacun une proposition de valeur.",
+   "ch5"
+  ],
+  [
+   "Verbatim",
+   "Propos d’un client ou d’un interlocuteur, cité mot pour mot.",
+   "ch5"
+  ],
+  [
+   "Accord de confidentialité (NDA)",
+   "Engagement de ne pas divulguer les informations reçues. En reprise, il se signe avant d’obtenir les documents sensibles du cédant : bilans, liasses fiscales, bail, contrats.",
+   "ch6"
+  ],
+  [
+   "Annuité",
+   "Somme remboursée chaque année au titre d’un emprunt, capital et intérêts compris ; l’assurance emprunteur et les frais de garantie s’y ajoutent. Le cours raisonne en remboursements annuels pour simplifier ; les banques prélèvent en pratique des mensualités. Pour Nora, l’annuité ne doit pas dépasser 60 % de l’EBE retraité : c’est un plafond, non une cible.",
+   "ch6"
+  ],
+  [
+   "Audit (due diligence)",
+   "Vérification, avant de s’engager, de ce que l’on achète : comptes, bail, contrats, personnel, matériel. En reprise, le diagnostic interne repose sur lui.",
+   "ch6"
+  ],
+  [
+   "Bail commercial",
+   "Contrat de location du local où s’exploite le fonds. À vérifier en reprise : durée restante, loyer et révision, activités autorisées, accord du bailleur. La clause qui interdit de céder le bail à l’acquéreur du fonds est réputée non écrite (art. L.145-16 C. com.).",
+   "ch6"
+  ],
+  [
+   "Condition suspensive",
+   "Événement futur et incertain dont dépend la vente, par exemple l’obtention du prêt. Si elle ne se réalise pas dans le délai prévu, chacun reprend sa liberté.",
+   "ch6"
+  ],
+  [
+   "EBE (excédent brut d’exploitation)",
+   "Ce que l’activité dégage avant de rembourser les emprunts, de renouveler le matériel et de payer l’impôt.",
+   "ch6"
+  ],
+  [
+   "EBE retraité",
+   "EBE comptable du cédant corrigé des charges que le repreneur devra supporter et que les comptes passés ne reflètent pas. Dans le fil rouge : 66 k€, contre 96 k€ dans les comptes, avant toute rémunération de Nora.",
+   "ch6"
+  ],
+  [
+   "Exclusivité d’approvi&shy;sionnement",
+   "Engagement de s’approvisionner auprès d’un seul fournisseur, souvent adossé à un prêt (le « prêt de meunier » en boulangerie). Sa durée est limitée à dix ans (art. L.330-1 C. com.).",
+   "ch6"
+  ],
+  [
+   "Fonds de commerce",
+   "Ensemble des éléments corporels (matériel, outillage, marchandises) et incorporels (clientèle, enseigne, nom commercial, droit au bail) réunis pour exploiter une activité. Le stock est en général payé en plus du prix. Reprendre un fonds n’est pas racheter les parts de la société qui l’exploite.",
+   "ch6"
+  ],
+  [
+   "Garantie d’actif et de passif",
+   "Engagement du cédant de parts sociales d’indemniser le repreneur si un passif né avant la cession apparaît après coup ou si un actif se révèle surévalué. Elle se négocie en cas de rachat de parts sociales.",
+   "ch6"
+  ],
+  [
+   "Liasse fiscale",
+   "Ensemble des tableaux comptables et fiscaux que l’entreprise transmet chaque année à l’administration (bilan, compte de résultat et leurs annexes). En reprise, on demande les trois dernières.",
+   "ch6"
+  ],
+  [
+   "Marge de sécurité",
+   "Part du chiffre d’affaires qui peut être perdue avant d’atteindre le point mort : (CA − point mort) / CA. Pour la boulangerie de l’option A : (412 − 309) / 412 = 25 %.",
+   "ch6"
+  ],
+  [
+   "Matrice IE (interne-externe)",
+   "Matrice qui place chaque option selon son score IFE (en abscisse) et son score EFE (en ordonnée). Ses neuf cases se regroupent en trois familles de recommandations. Dans le fil rouge, l’option A se situe en case V (IFE 2,64 ; EFE 2,58).",
+   "ch6"
+  ],
+  [
+   "Matrice TOWS",
+   "Matrice (H. Weihrich, 1982) qui croise forces et faiblesses avec opportunités et menaces pour en tirer quatre familles de stratégies : SO, WO, ST et WT.",
+   "ch6"
+  ],
+  [
+   "Matrices IFE et EFE",
+   "Matrices d’évaluation des facteurs internes (IFE) et externes (EFE) de F. R. David : 10 à 20 facteurs, des poids dont la somme vaut 1,00, une note de 1 à 4, un score égal au poids multiplié par la note. Le total va de 1 à 4 ; 2,5 marque une position moyenne.",
+   "ch6"
+  ],
+  [
+   "Point mort",
+   "Chiffre d’affaires à partir duquel l’EBE devient positif ; à ce niveau, l’entreprise ne couvre encore ni l’annuité d’emprunt, ni le renouvellement du matériel, ni la rémunération et les cotisations de l’exploitant. Calcul : charges fixes divisées par le taux de marge sur coûts variables. Pour l’option A : 197,7 / 0,64 ≈ 309 k€.",
+   "ch6"
+  ],
+  [
+   "Prêt d’honneur",
+   "Prêt personnel, sans intérêt ni garantie, accordé au porteur de projet par un réseau d’accompagnement. Il facilite le prêt bancaire et se rembourse sur les revenus personnels.",
+   "ch6"
+  ],
+  [
+   "SWOT",
+   "Forces, faiblesses, opportunités et menaces (Strengths, Weaknesses, Opportunities, Threats ; FFOM en français). La matrice classe les facteurs selon leur origine, interne ou externe, et leur effet, positif ou négatif, sur l’objectif.",
+   "ch6"
+  ],
+  [
+   "VRIO",
+   "Grille (J. B. Barney) qui teste chaque ressource : est-elle Valorisable, Rare, difficile à Imiter et exploitée par l’Organisation ? Les réponses vont du désavantage concurrentiel à l’avantage concurrentiel durable.",
+   "ch6"
+  ],
+  [
+   "Code de l’Amirauté",
+   "Grille de cotation d’une information : fiabilité de la source, de A à F, et crédibilité de l’information, de 1 à 6. Les deux se notent séparément : une source fiable peut relayer une information erronée et une source douteuse peut dire vrai.",
+   "ch7"
+  ],
+  [
+   "Flux RSS",
+   "Format qui permet de recevoir automatiquement, dans un lecteur de flux, les nouveaux contenus publiés par un site, sans avoir à le visiter.",
+   "ch7"
+  ],
+  [
+   "Hallucination",
+   "Contenu produit par un modèle d’IA générative qui paraît plausible mais qui est faux ou invérifiable : chiffre inventé, citation inexacte, texte de loi inexistant, source qui ne dit pas ce qui lui est attribué.",
+   "ch7"
+  ],
+  [
+   "Intelligence économique",
+   "Notion plus large que la veille, popularisée en France par le rapport Martre (1994) : elle englobe la veille, mais aussi la protection des informations de l’entreprise et les actions d’influence.",
+   "ch7"
+  ],
+  [
+   "Plan de veille",
+   "Document qui fixe, pour chaque axe de veille (six à dix), la question, l’indicateur, le seuil, les sources et la fréquence.",
+   "ch7"
+  ],
+  [
+   "Prompt (requête)",
+   "Instruction rédigée pour un outil d’IA générative. La méthode RCTFC en fixe les cinq éléments : Rôle, Contexte, Tâche, Format, Contraintes.",
+   "ch7"
+  ],
+  [
+   "RGPD",
+   "Règlement général sur la protection des données : il encadre la collecte et l’utilisation des données personnelles (fichier clients, questionnaire nominatif, outils d’IA).",
+   "ch7"
+  ],
+  [
+   "Seuil d’alerte",
+   "Valeur d’un indicateur, fixée à l’avance, dont le franchissement déclenche une action prévue. Dans le fil rouge : une hausse de la farine de plus de 10 % sur six mois, un kWh à plus de 0,25 € HT.",
+   "ch7"
+  ],
+  [
+   "Signal faible",
+   "Information fragmentaire qui annonce un changement possible avant qu’il ne devienne évident (notion popularisée par H. I. Ansoff, 1975) : un concurrent qui teste la livraison, un projet de piétonnisation évoqué en conseil municipal. On le place sous veille.",
+   "ch7"
+  ],
+  [
+   "Veille stratégique",
+   "Processus continu et organisé par lequel une entreprise recherche, collecte, analyse et diffuse les informations sur son environnement qui annoncent des changements, afin de saisir des opportunités et de réduire les risques. Elle est anticipative : il s’agit moins de savoir ce qui s’est passé que de détecter ce qui va se passer.",
+   "ch7"
+  ],
+  [
+   "Canal de vente",
+   "Point de contact ou mode de vente : boutique, marché, site de click & collect, dépôt. En multicanal, les canaux sont indépendants ; en cross-canal, ils se complètent au cours d’un même achat ; en omnicanal, client, prix et stocks sont partagés entre tous les canaux.",
+   "ch8"
+  ],
+  [
+   "Chaîne de valeur",
+   "Décomposition de l’entreprise (M. Porter, 1985) en activités principales (logistique d’approvisionnement, production, logistique de distribution, commercialisation et vente, services) et activités de soutien. La marge est la différence entre la valeur que le client accepte de payer et le coût de l’ensemble de ces activités.",
+   "ch8"
+  ],
+  [
+   "Circuit court",
+   "Vente directe du producteur au consommateur, ou vente indirecte à condition qu’il n’y ait qu’un seul intermédiaire (ministère de l’Agriculture, 2009). « Court » ne veut pas dire « local » : le nombre d’intermédiaires définit le circuit, non la distance.",
+   "ch8"
+  ],
+  [
+   "Circuit de commer&shy;cialisation",
+   "Manière dont le produit est vendu au client (prix, promotion, relation client, parcours d’achat), quel que soit le canal.",
+   "ch8"
+  ],
+  [
+   "Circuit de distribution",
+   "Chemin suivi par le produit entre le fabricant et le consommateur final, caractérisé par le nombre d’intermédiaires : direct (aucun), court (un seul), long (plusieurs).",
+   "ch8"
+  ],
+  [
+   "Circuit de fabrication",
+   "Ensemble des étapes, des ressources et des partenaires qui transforment les matières premières en produit fini : approvisionnement, production, contrôle.",
+   "ch8"
+  ],
+  [
+   "Click & collect",
+   "Commande à distance et retrait en boutique : le client commande en ligne, puis vient chercher son achat.",
+   "ch8"
+  ],
+  [
+   "Coefficient multi&shy;plicateur",
+   "Prix de vente HT divisé par le coût d’achat (ou coût matière) HT. Certains professionnels le calculent sur le prix TTC : précisez toujours la base.",
+   "ch8"
+  ],
+  [
+   "Coût complet, coût marginal",
+   "Le coût complet intègre toutes les charges, y compris une quote-part de charges fixes ; le coût marginal ne compte que les charges supplémentaires entraînées par la décision. Le premier est pertinent si la décision engage de nouvelles ressources, le second si les ressources existent déjà et sont sous-employées.",
+   "ch8"
+  ],
+  [
+   "Coût de revient",
+   "Somme des coûts d’un produit : matière, main-d’œuvre, énergie et quote-part de charges fixes. C’est le plancher du prix de vente.",
+   "ch8"
+  ],
+  [
+   "Dépôt-relais",
+   "Point de vente tenu par un autre commerçant (dans le fil rouge, une épicerie de l’écoquartier) qui vend les pains en dépôt, contre une commission. C’est un circuit court (un seul intermédiaire), sans loyer, qui permet de tester la demande d’une nouvelle zone.",
+   "ch8"
+  ],
+  [
+   "Exclusivité d’approvi&shy;sionnement",
+   "Engagement de s’approvisionner auprès d’un seul fournisseur, souvent adossé à un prêt (le « prêt de meunier » en boulangerie). Sa durée est limitée à dix ans (art. L.330-1 C. com.).",
+   "ch8"
+  ],
+  [
+   "Faire, faire faire ou acheter (make or buy)",
+   "Choix, pour chaque produit, entre fabriquer soi-même, confier la fabrication à un partenaire ou acheter un produit fini. Il engage la marge, l’image, la charge de travail et la réglementation applicable.",
+   "ch8"
+  ],
+  [
+   "Panier moyen",
+   "Montant moyen dépensé par passage en caisse : chiffre d’affaires divisé par le nombre de tickets.",
+   "ch8"
+  ],
+  [
+   "Parcours client",
+   "Ce que vit le client, étape par étape, depuis le moment où il découvre l’entreprise jusqu’à celui où il devient fidèle. Pour chaque étape, on note ce que fait le client, les points de contact, les irritants et les opportunités.",
+   "ch8"
+  ],
+  [
+   "Taux de marge, taux de marque",
+   "Taux de marge = (prix de vente HT − coût HT) / coût HT. Taux de marque = (prix de vente HT − coût HT) / prix de vente HT.",
+   "ch8"
+  ],
+  [
+   "Annuité",
+   "Somme remboursée chaque année au titre d’un emprunt, capital et intérêts compris ; l’assurance emprunteur et les frais de garantie s’y ajoutent. Le cours raisonne en remboursements annuels pour simplifier ; les banques prélèvent en pratique des mensualités. Pour Nora, l’annuité ne doit pas dépasser 60 % de l’EBE retraité : c’est un plafond, non une cible.",
+   "ch9"
+  ],
+  [
+   "Audit (due diligence)",
+   "Vérification, avant de s’engager, de ce que l’on achète : comptes, bail, contrats, personnel, matériel. En reprise, le diagnostic interne repose sur lui.",
+   "ch9"
+  ],
+  [
+   "Bail commercial",
+   "Contrat de location du local où s’exploite le fonds. À vérifier en reprise : durée restante, loyer et révision, activités autorisées, accord du bailleur. La clause qui interdit de céder le bail à l’acquéreur du fonds est réputée non écrite (art. L.145-16 C. com.).",
+   "ch9"
+  ],
+  [
+   "Biais de décision",
+   "Raccourci de jugement prévisible qui fausse une décision (D. Kahneman et A. Tversky). Le cours en retient cinq : confirmation, ancrage, coûts irrécupérables, excès de confiance, disponibilité. Parades : chercher la preuve contraire, fixer les seuils à l’avance, imaginer l’échec (« pre-mortem »).",
+   "ch9"
+  ],
+  [
+   "Capacité d’auto&shy;financement (CAF)",
+   "Ressource que l’activité dégage sur un exercice et qui reste disponible pour rembourser les emprunts, investir et rémunérer l’exploitant ou les associés. Le banquier la compare à la dette et aux remboursements ; elle se calcule avec l’expert-comptable.",
+   "ch9"
+  ],
+  [
+   "Capacité de remboursement",
+   "Annuité d’emprunt que l’activité peut supporter sans mettre en danger l’entreprise ni la rémunération du dirigeant. Nora la mesure par deux seuils : une annuité d’au plus 60 % de l’EBE retraité et un EBE d’au moins 1,5 fois l’annuité. C’est elle, et non le prix demandé, qui fixe le prix plafond.",
+   "ch9"
+  ],
+  [
+   "Cautionnement",
+   "Engagement personnel du dirigeant de payer la dette si l’entreprise ne le peut pas. Il ne doit pas être manifestement disproportionné à ses revenus et à son patrimoine.",
+   "ch9"
+  ],
+  [
+   "Charges fixes, charges variables",
+   "Les charges fixes ne varient pas avec l’activité à court terme (loyer, salaires, assurances, abonnements) ; les charges variables suivent les ventes (matières premières, emballages, énergie de cuisson, commissions).",
+   "ch9"
+  ],
+  [
+   "Clause de non-concurrence",
+   "Engagement du cédant de ne pas se réinstaller à proximité, limité dans le temps et dans l’espace. Elle complète la garantie légale d’éviction.",
+   "ch9"
+  ],
+  [
+   "Condition suspensive",
+   "Événement futur et incertain dont dépend la vente, par exemple l’obtention du prêt. Si elle ne se réalise pas dans le délai prévu, chacun reprend sa liberté.",
+   "ch9"
+  ],
+  [
+   "Dépôt-relais",
+   "Point de vente tenu par un autre commerçant (dans le fil rouge, une épicerie de l’écoquartier) qui vend les pains en dépôt, contre une commission. C’est un circuit court (un seul intermédiaire), sans loyer, qui permet de tester la demande d’une nouvelle zone.",
+   "ch9"
+  ],
+  [
+   "Droit de préemption de la commune",
+   "Dans un périmètre de sauvegarde du commerce et de l’artisanat de proximité, la cession d’un fonds est précédée d’une déclaration à la mairie ; le silence de la commune pendant deux mois vaut renonciation (art. L.214-1 du Code de l’urbanisme).",
+   "ch9"
+  ],
+  [
+   "Droits d’enregis&shy;trement",
+   "Taxe due par l’acquéreur d’un fonds de commerce, calculée par tranches sur le prix : 0 % jusqu’à 23 000 €, 3 % de 23 000 € à 200 000 €, 5 % au-delà (taux cumulés : art. 719 du CGI et taxes additionnelles départementale et communale). Soit 7 810 € pour un prix de 250 000 €.",
+   "ch9"
+  ],
+  [
+   "EBE (excédent brut d’exploitation)",
+   "Ce que l’activité dégage avant de rembourser les emprunts, de renouveler le matériel et de payer l’impôt.",
+   "ch9"
+  ],
+  [
+   "EBE retraité",
+   "EBE comptable du cédant corrigé des charges que le repreneur devra supporter et que les comptes passés ne reflètent pas. Dans le fil rouge : 66 k€, contre 96 k€ dans les comptes, avant toute rémunération de Nora.",
+   "ch9"
+  ],
+  [
+   "Exclusivité d’approvi&shy;sionnement",
+   "Engagement de s’approvisionner auprès d’un seul fournisseur, souvent adossé à un prêt (le « prêt de meunier » en boulangerie). Sa durée est limitée à dix ans (art. L.330-1 C. com.).",
+   "ch9"
+  ],
+  [
+   "Facteur clé de succès (FCS)",
+   "Ce qu’il faut impérativement réussir, sur ce marché, pour être choisi par les clients et rester rentable.",
+   "ch9"
+  ],
+  [
+   "Fonds de commerce",
+   "Ensemble des éléments corporels (matériel, outillage, marchandises) et incorporels (clientèle, enseigne, nom commercial, droit au bail) réunis pour exploiter une activité. Le stock est en général payé en plus du prix. Reprendre un fonds n’est pas racheter les parts de la société qui l’exploite.",
+   "ch9"
+  ],
+  [
+   "Garantie légale d’éviction",
+   "Obligation légale du vendeur de ne pas troubler l’acheteur dans la jouissance de ce qu’il lui a vendu : le cédant d’un fonds ne peut pas détourner la clientèle cédée. Une clause de non-concurrence la complète.",
+   "ch9"
+  ],
+  [
+   "Go / no go",
+   "Choix d’engager ou non le projet, pris au regard de seuils fixés à l’avance.",
+   "ch9"
+  ],
+  [
+   "Hypothèse critique",
+   "Supposition non encore vérifiée dont dépend le résultat ; si elle se révèle fausse, la décision change.",
+   "ch9"
+  ],
+  [
+   "Lettre d’intention",
+   "Courrier par lequel le repreneur exprime son intérêt et propose un prix, des conditions et un calendrier. Elle ouvre la négociation.",
+   "ch9"
+  ],
+  [
+   "Marge de sécurité",
+   "Part du chiffre d’affaires qui peut être perdue avant d’atteindre le point mort : (CA − point mort) / CA. Pour la boulangerie de l’option A : (412 − 309) / 412 = 25 %.",
+   "ch9"
+  ],
+  [
+   "Marge incrémentale",
+   "Marge dégagée par une vente supplémentaire, une fois déduits les seuls coûts qu’elle entraîne.",
+   "ch9"
+  ],
+  [
+   "Matrice de décision multicritère",
+   "Tableau, aussi appelé matrice pondérée, qui rassemble tous les critères de choix : on répartit 100 points entre les critères avant de noter, on note chaque option de 1 à 5 en citant la preuve, puis on calcule le score pondéré et l’on teste sa sensibilité. Les seuils éliminatoires ne se compensent pas.",
+   "ch9"
+  ],
+  [
+   "Matrice IE (interne-externe)",
+   "Matrice qui place chaque option selon son score IFE (en abscisse) et son score EFE (en ordonnée). Ses neuf cases se regroupent en trois familles de recommandations. Dans le fil rouge, l’option A se situe en case V (IFE 2,64 ; EFE 2,58).",
+   "ch9"
+  ],
+  [
+   "Nantissement du fonds",
+   "Garantie prise par la banque sur le fonds de commerce qu’elle finance (art. L.142-1 et s. C. com.).",
+   "ch9"
+  ],
+  [
+   "Plan de financement",
+   "Tableau qui met en regard les besoins (prix du fonds, droits et frais, stock, travaux, matériel, réserve de trésorerie) et les ressources (apport, prêts, subventions). Le prix n’est pas le besoin de financement.",
+   "ch9"
+  ],
+  [
+   "Plan de repli",
+   "Plan préparé à l’avance pour le scénario défavorable : un déclencheur précis, puis des mesures classées de la moins pénalisante à la plus lourde.",
+   "ch9"
+  ],
+  [
+   "Point mort",
+   "Chiffre d’affaires à partir duquel l’EBE devient positif ; à ce niveau, l’entreprise ne couvre encore ni l’annuité d’emprunt, ni le renouvellement du matériel, ni la rémunération et les cotisations de l’exploitant. Calcul : charges fixes divisées par le taux de marge sur coûts variables. Pour l’option A : 197,7 / 0,64 ≈ 309 k€.",
+   "ch9"
+  ],
+  [
+   "Prêt d’honneur",
+   "Prêt personnel, sans intérêt ni garantie, accordé au porteur de projet par un réseau d’accompagnement. Il facilite le prêt bancaire et se rembourse sur les revenus personnels.",
+   "ch9"
+  ],
+  [
+   "Prix plafond",
+   "Prix maximal que le repreneur peut payer en respectant les seuils qu’il s’est fixés. Pour Nora : 265 000 €.",
+   "ch9"
+  ],
+  [
+   "Promesse (ou protocole) de cession",
+   "Avant-contrat qui fixe le prix, les conditions suspensives et les engagements de chacun, avant l’acte définitif. Pour un fonds de commerce, on parle aussi de compromis.",
+   "ch9"
+  ],
+  [
+   "Question de décision",
+   "Question précise à laquelle l’analyse doit répondre, formulée avant de collecter. Celle de Nora : quelle option offre la meilleure probabilité de dégager, d’ici trois ans, un revenu d’au moins 2 500 € nets par mois avec un risque financier acceptable ?",
+   "ch9"
+  ],
+  [
+   "Reste pour vivre",
+   "Ce que l’exploitant peut réellement prélever pour son foyer, avant impôt sur le revenu, une fois payées ses cotisations sociales et les échéances des prêts, et mis de côté de quoi renouveler le matériel. Calcul du chapitre 9 : EBE − intérêts − amortissement du matériel = résultat avant cotisations ; divisé par 1,45 = rémunération nette ; − capital remboursé des prêts = reste pour vivre annuel.",
+   "ch9"
+  ],
+  [
+   "Scénario",
+   "Jeu cohérent d’hypothèses (pessimiste, réaliste, optimiste) traduit en chiffres.",
+   "ch9"
+  ],
+  [
+   "Séquestre du prix",
+   "Tiers chez qui le prix de vente reste bloqué plusieurs mois, le temps que les créanciers du vendeur puissent faire opposition.",
+   "ch9"
+  ],
+  [
+   "Seuil d’alerte",
+   "Valeur d’un indicateur, fixée à l’avance, dont le franchissement déclenche une action prévue. Dans le fil rouge : une hausse de la farine de plus de 10 % sur six mois, un kWh à plus de 0,25 € HT.",
+   "ch9"
+  ],
+  [
+   "Synthèse stratégique",
+   "Document court qui relie les enseignements des analyses à une décision, en indiquant les preuves, les risques et les conditions.",
+   "ch9"
+  ],
+  [
+   "Tableau de bord",
+   "Série d’indicateurs suivis régulièrement, chacun avec une cible, un seuil d’alerte et une action prévue d’avance. Il tient sur une page et ne contient que des chiffres sur lesquels on peut agir.",
+   "ch9"
+  ],
+  [
+   "Taux de marge sur coûts variables",
+   "Part de chaque euro de chiffre d’affaires qui reste une fois payées les charges variables. Pour l’option A : environ 64 %.",
+   "ch9"
+  ],
+  [
+   "Test de sensibilité",
+   "Calcul qui fait varier une seule hypothèse à la fois, autour du scénario réaliste, et mesure l’effet sur le résultat (dans le fil rouge, le reste pour vivre).",
+   "ch9"
+  ]
+ ]
+}
