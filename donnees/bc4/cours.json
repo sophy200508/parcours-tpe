@@ -22,7 +22,7 @@
    "id": "ch1",
    "num": 1,
    "title": "Maîtriser les techniques de vente CAP et SONCAS",
-   "minutes": 25,
+   "minutes": 34,
    "sections": [
     "1. Vendre en TPE : une relation, pas une transaction",
     "2. Les six étapes de l’entretien de vente",
@@ -35,15 +35,15 @@
     "9. Vendre aux professionnels : la visite des 25 clients"
    ],
    "quiz": 5,
-   "glossary": 15,
+   "glossary": 18,
    "figures": 3,
-   "tables": 9
+   "tables": 14
   },
   {
    "id": "ch2",
    "num": 2,
    "title": "Concevoir un pitch deck commercial convaincant",
-   "minutes": 17,
+   "minutes": 26,
    "sections": [
     "1. Du pitch de financement au pitch commercial",
     "2. La structure d’un deck commercial en dix diapositives",
@@ -54,9 +54,9 @@
     "7. Le document à laisser et le suivi"
    ],
    "quiz": 5,
-   "glossary": 12,
+   "glossary": 14,
    "figures": 3,
-   "tables": 7
+   "tables": 10
   },
   {
    "id": "ch3",
@@ -255,6 +255,21 @@
    "ch1"
   ],
   [
+   "Contrepartie",
+   "Ce que le vendeur demande en échange d’un avantage accordé : volume, durée, commande passée plus tôt.",
+   "ch1"
+  ],
+  [
+   "Réclamation",
+   "Insatisfaction exprimée par un client qui attend une réponse ou une réparation.",
+   "ch1"
+  ],
+  [
+   "Médiateur de la consommation",
+   "Tiers indépendant qui aide un consommateur et un professionnel à régler un litige à l’amiable, gratuitement pour le consommateur.",
+   "ch1"
+  ],
+  [
    "Pitch commercial",
    "Présentation courte et structurée d’une offre à un client ou à un partenaire, qui se termine par une demande précise (un essai, une commande, un rendez-vous).",
    "ch2"
@@ -312,6 +327,16 @@
   [
    "Acheteur public",
    "Collectivité ou établissement public soumis au Code de la commande publique (crèche municipale, cantine, hôpital…).",
+   "ch2"
+  ],
+  [
+   "Prix ferme",
+   "Prix qui ne change pas pendant la durée annoncée, même si les coûts du fournisseur augmentent.",
+   "ch2"
+  ],
+  [
+   "Minimum de livraison",
+   "Montant en dessous duquel l’entreprise ne livre pas, ou facture le déplacement.",
    "ch2"
   ],
   [
