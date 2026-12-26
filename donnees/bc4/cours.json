@@ -22,7 +22,7 @@
    "id": "ch1",
    "num": 1,
    "title": "Maîtriser les techniques de vente CAP et SONCAS",
-   "minutes": 34,
+   "minutes": 35,
    "sections": [
     "1. Vendre en TPE : une relation, pas une transaction",
     "2. Les six étapes de l’entretien de vente",
@@ -37,7 +37,9 @@
    "quiz": 5,
    "glossary": 18,
    "figures": 3,
-   "tables": 14
+   "tables": 14,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch2",
@@ -56,7 +58,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 10
+   "tables": 10,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch3",
@@ -77,7 +81,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 4,
-   "tables": 11
+   "tables": 11,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch4",
@@ -98,13 +104,15 @@
    "quiz": 5,
    "glossary": 15,
    "figures": 4,
-   "tables": 13
+   "tables": 13,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch5",
    "num": 5,
    "title": "Animer les réseaux sociaux avec une stratégie éditoriale",
-   "minutes": 28,
+   "minutes": 29,
    "sections": [
     "1. Choisir ses réseaux selon ses cibles",
     "2. Partir des personas et fixer des objectifs",
@@ -118,7 +126,9 @@
    "quiz": 5,
    "glossary": 15,
    "figures": 4,
-   "tables": 15
+   "tables": 15,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch6",
@@ -137,7 +147,9 @@
    "quiz": 5,
    "glossary": 13,
    "figures": 3,
-   "tables": 14
+   "tables": 14,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch7",
@@ -156,7 +168,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 4,
-   "tables": 16
+   "tables": 16,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch8",
@@ -175,7 +189,9 @@
    "quiz": 5,
    "glossary": 15,
    "figures": 4,
-   "tables": 14
+   "tables": 14,
+   "qcm": 6,
+   "exos": 2
   }
  ],
  "glossary": [
@@ -769,5 +785,6 @@
    "Procédure de marché public dont l’acheteur fixe les modalités selon le montant et l’objet.",
    "ch8"
   ]
- ]
+ ],
+ "evaluation": 13
 }

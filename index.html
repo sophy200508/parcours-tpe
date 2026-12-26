@@ -65,7 +65,7 @@ button{cursor:pointer}
 .lvl{display:flex;gap:16px;align-items:center;margin-bottom:12px}
 .lvl .num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:26px}
 .lvl strong{display:block;font-size:20px}
-.medals{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:16px}
+.medals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:16px}
 .medal{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;border:2px solid var(--route);color:var(--route);background:light-dark(#fde8f2,#3a1529)}
 .medal svg{width:58%;height:58%}
 .medal.off{border-color:var(--line);color:var(--line);background:transparent}
@@ -141,6 +141,8 @@ td.bf{font-weight:700}td.ctr{text-align:center}
 .g-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
 .opt{min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:8px 14px;text-align:left;font-weight:600}
 .opt.good{border-color:var(--ok);background:light-dark(#e3f4ea,#173326)}.opt.bad{border-color:var(--brown);background:light-dark(#f7e7da,#3a2414)}
+.qa .g-opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.opt:disabled{color:var(--ink);opacity:1;cursor:default}
 .chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 4px;border-bottom:1px solid var(--line);cursor:pointer}
 .chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--route)}
 .lex dt{font-weight:800;margin-top:12px}.lex dd{margin:2px 0 0}
@@ -159,7 +161,7 @@ form.f{display:grid;gap:14px;max-width:760px}
 @keyframes up{from{transform:translateY(16px);opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.me .meter{display:none}}
-@media (max-width:600px){table{font-size:13px}.secnav{top:60px}.medals{grid-template-columns:repeat(4,minmax(0,1fr))}.read .lead{font-size:17px}}
+@media (max-width:600px){table{font-size:13px}.secnav{top:60px}.read .lead{font-size:17px}}
 </style>
 </head>
 <body>
@@ -168,6 +170,8 @@ form.f{display:grid;gap:14px;max-width:760px}
  <symbol id="i-chap" viewBox="0 0 24 24"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
  <symbol id="i-cinq" viewBox="0 0 24 24"><path d="M2 20l7-12 4 6 3-4 6 10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
  <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-qcm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="currentColor"/></symbol>
+ <symbol id="i-eval" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3.5 3 8.5 3 12 0v-5.5M22 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
  <symbol id="i-serie" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
  <symbol id="i-lex" viewBox="0 0 24 24"><path d="M5 21L12 3l7 18M8 14h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
  <symbol id="i-check" viewBox="0 0 24 24"><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -185,11 +189,11 @@ const $=s=>document.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const app=$('#app'), LK='parcours-tpe-v1', LD='parcours-tpe-brouillons';
 const C={cat:null,idx:{},chap:{},drafts:[],dbDrafts:false,db:null,uid:null,owner:false,dbOk:false,mapRO:null};
-let P={sec:{},quiz:{},chk:{},glo:{},fin:{},flag:{},best:0,last:'',ts:0};
+let P={sec:{},quiz:{},chk:{},glo:{},fin:{},flag:{},qcm:{},exo:{},eval:{},best:0,last:'',ts:0};
 const COLS=['#d6127e','#a8551b','#0b7a99','#3d6b21','#5a4fcf'];
 const LV=[[0,'Point de départ'],[100,'Premiers repérages'],[300,'Terrain balisé'],[600,'Cap fixé'],[1000,'Itinéraire tracé'],[1600,'Vitesse de croisière'],[2400,'Sommet en vue'],[3400,'Sommet atteint']];
 const cnt=o=>Object.keys(o||{}).length;
-const xp=()=>{let x=0;for(const k in P.sec)x+=P.sec[k].length*10;for(const k in P.quiz)x+=Object.values(P.quiz[k]).filter(v=>v===1).length*15;for(const k in P.chk)x+=P.chk[k].length*5;for(const k in P.glo)x+=cnt(P.glo[k])*5;return x+cnt(P.fin)*50};
+const xp=()=>{let x=0;for(const k in P.sec)x+=P.sec[k].length*10;for(const k in P.quiz)x+=Object.values(P.quiz[k]).filter(v=>v===1).length*15;for(const k in P.chk)x+=P.chk[k].length*5;for(const k in P.glo)x+=cnt(P.glo[k])*5;for(const k in P.qcm)x+=Object.values(P.qcm[k]).filter(v=>v===1).length*5;for(const k in P.exo)x+=Object.values(P.exo[k]).filter(v=>v===1).length*20;for(const k in P.eval)x+=Math.round((P.eval[k].best||0)*10);return x+cnt(P.fin)*50};
 const level=x=>{let i=0;while(i+1<LV.length&&x>=LV[i+1][0])i++;return{n:i+1,name:LV[i][1],from:LV[i][0],to:LV[i+1]?.[0]??null}};
 const hasF=p=>Object.keys(P.flag).some(k=>k.startsWith(p));
 const nGlo=()=>Object.values(P.glo).reduce((a,o)=>a+cnt(o),0);
@@ -197,10 +201,12 @@ const BADGES=[['pas','Premier pas','Lire une première section',()=>Object.value
  ['chap','Étape franchie','Terminer un chapitre',()=>cnt(P.fin)>=1],
  ['cinq','Cinq étapes','Terminer cinq chapitres',()=>cnt(P.fin)>=5],
  ['quiz','Sans faute','Maîtriser toutes les questions d’un quiz',()=>hasF('quiz:')],
+ ['qcm','Bien compris','Réussir toutes les questions à choix d’un chapitre',()=>hasF('qcm:')],
  ['serie','Série de 10','Dix bonnes réponses d’affilée au jeu du lexique',()=>P.best>=10],
  ['lex','Lexique vivant','Maîtriser trente termes du lexique',()=>nGlo()>=30],
  ['check','Prêt à agir','Cocher toute une check-list',()=>hasF('chk:')],
- ['cours','Cours terminé','Terminer tous les chapitres d’un cours',()=>hasF('cours:')]];
+ ['cours','Cours terminé','Terminer tous les chapitres d’un cours',()=>hasF('cours:')],
+ ['eval','Cours validé','Obtenir au moins 14 sur 20 à une évaluation finale',()=>Object.values(P.eval).some(e=>e.best>=14)]];
 const medal=(b,on)=>`<span class="medal${on?'':' off'}" title="${esc(b[1]+' : '+b[2])}" role="img" aria-label="${esc(b[1]+(on?' obtenu':' à obtenir'))}"><svg><use href="#i-${b[0]}"/></svg></span>`;
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
@@ -247,7 +253,7 @@ function route(){if(C.mapRO){C.mapRO.disconnect();C.mapRO=null}
  const h=decodeURIComponent(location.hash.slice(1))||'accueil',p=h.split('-');
  if(h==='accueil')return home();if(h==='creer')return creer();
  const c=byId(p[0]);if(!c)return home();
- if(p.length===1)return course(c);if(p[1]==='jeu')return courseGame(c);
+ if(p.length===1)return course(c);if(p[1]==='jeu')return courseGame(c);if(p[1]==='evaluation')return evalPage(c);
  return chapter(c,p[1],p[2]||'lire')}
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
 
@@ -261,7 +267,7 @@ function home(){const x=xp(),l=level(x),pc=l.to?Math.round((x-l.from)/(l.to-l.fr
  const on=BADGES.filter(b=>b[3]()).length;
  app.innerHTML=`<section class="band"><div class="wrap hero">
   <div><h1>Mon parcours d’entrepreneur de la TPE</h1>
-  <p>Chaque cours est un itinéraire, chaque chapitre une étape. Lisez, répondez aux quiz, jouez avec le lexique et cochez vos check-lists pour gagner de l’expérience.</p>
+  <p>Chaque cours est un itinéraire, chaque chapitre une étape. Lisez, répondez aux quiz, faites les exercices, jouez avec le lexique et cochez vos check-lists pour gagner de l’expérience.</p>
   <div class="row">${lh?`<a class="btn pri" href="#${esc(P.last.split('-').slice(0,2).join('-'))}">Reprendre : ${esc(lc.code)} · ${esc(chName(lh))}</a>`:`<a class="btn pri" href="#${esc(courses()[0]?.id||'creer')}">Commencer le premier cours</a>`}<a class="btn" href="#creer">Créer un cours</a></div></div>
   <div class="prof"><div class="lvl"><span class="num">${l.n}</span><div><strong>${esc(l.name)}</strong><span class="mute">${x} XP${l.to?' · encore '+(l.to-x)+' XP avant le niveau '+(l.n+1):' · niveau maximal'}</span></div></div>
   <div class="meter" role="progressbar" aria-valuenow="${pc}" aria-valuemin="0" aria-valuemax="100" aria-label="Progression vers le niveau suivant"><i style="width:${pc}%"></i></div>
@@ -276,15 +282,15 @@ function home(){const x=xp(),l=level(x),pc=l.to?Math.round((x-l.from)/(l.to-l.fr
 
 /* ---------- carte d'un cours ---------- */
 function course(c){const s=stops(c),ix=C.idx[c.id],g=s.filter(h=>h.gen);
- const min=g.reduce((a,h)=>a+h.minutes,0),q=g.reduce((a,h)=>a+h.quiz,0),p=Math.round(cProg(c)*100);
+ const min=g.reduce((a,h)=>a+h.minutes,0),q=g.reduce((a,h)=>a+h.quiz,0),nx=g.reduce((a,h)=>a+(h.qcm||0)+(h.exos||0),0),p=Math.round(cProg(c)*100);
  app.innerHTML=`<section class="band" style="background:color-mix(in srgb,${col(c)} 16%,var(--sea))"><div class="wrap">
   <div class="crumb"><a href="#accueil">Mes cours</a> › ${esc(c.code)}</div>
   <span class="chip" style="--c:${col(c)}">${esc(c.code)}</span>${c.draft?' <span class="chip draft">Brouillon</span>':''}
   <h1 style="margin-top:10px">${esc(c.title)}</h1><p style="max-width:70ch;margin:0">${esc(c.resume)}</p>
-  <div class="stats"><span><b>${g.length}/${s.length}</b>étapes disponibles</span><span><b>${Math.round(min/6)/10} h</b>de lecture</span><span><b>${q}</b>questions de quiz</span><span><b>${ix?.glossary?.length||0}</b>termes de lexique</span><span><b>${p} %</b>parcouru</span></div>
+  <div class="stats"><span><b>${g.length}/${s.length}</b>étapes disponibles</span><span><b>${Math.round(min/6)/10} h</b>de lecture</span><span><b>${q}</b>questions de quiz</span>${nx?`<span><b>${nx}</b>questions à choix et exercices</span>`:''}<span><b>${ix?.glossary?.length||0}</b>termes de lexique</span><span><b>${p} %</b>parcouru</span></div>
  </div></section>
  <div class="wrap"><div class="map" id="map" style="--c:${col(c)}"></div><div id="gp"></div>
- <div class="row" style="margin-bottom:48px">${ix?.glossary?.length>=4?`<a class="btn pri" href="#${esc(c.id)}-jeu">Jeu du lexique de tout le cours</a>`:''}${c.draft?`<a class="btn" href="#creer">Modifier le brouillon</a>`:''}</div></div>`;
+ <div class="row" style="margin-bottom:48px">${ix?.glossary?.length>=4?`<a class="btn pri" href="#${esc(c.id)}-jeu">Jeu du lexique de tout le cours</a>`:''}${ix?.evaluation?`<a class="btn" href="#${esc(c.id)}-evaluation">Évaluation finale${P.eval[c.id]?.best!=null?' · '+nf(P.eval[c.id].best)+' / 20':''}</a>`:''}${c.draft?`<a class="btn" href="#creer">Modifier le brouillon</a>`:''}</div></div>`;
  const m=$('#map');let w0=0;
  const draw=()=>{const W=m.clientWidth;if(!W||W===w0)return;w0=W;drawMap(m,c,s,W)};
  C.mapRO=new ResizeObserver(draw);C.mapRO.observe(m);draw();
@@ -315,14 +321,14 @@ async function chapter(c,id,tab){const h=(C.idx[c.id]?.chapters||[]).find(x=>x.i
  try{ch=await loadCh(c,id)}catch(e){app.innerHTML='<p class="wait">Ce chapitre n’a pas pu être chargé. Rechargez la page pour réessayer.</p>';return}
  if(location.hash.slice(1).split('-')[1]!==id)return;
  P.last=c.id+'-'+id;save();
- const k=key(c,id),T=[['lire','Lire',''],['quiz','Quiz',ch.quiz.length],['lexique','Lexique',ch.glossary.length],['check','Check-list',ch.checklist?ch.checklist.items.length:0],['res','Ressources',ch.resources.length]].filter(t=>t[0]==='lire'||t[2]);
+ const k=key(c,id),T=[['lire','Lire',''],['quiz','Quiz',ch.quiz.length],['exos','Exercices',(ch.qcm||[]).length+(ch.exos||[]).length],['lexique','Lexique',ch.glossary.length],['check','Check-list',ch.checklist?ch.checklist.items.length:0],['res','Ressources',ch.resources.length]].filter(t=>t[0]==='lire'||t[2]);
  if(!T.some(t=>t[0]===tab))tab='lire';
  app.innerHTML=`<section class="band" style="padding-bottom:0;background:color-mix(in srgb,${col(c)} 16%,var(--sea))"><div class="wrap">
   <div class="crumb"><a href="#accueil">Mes cours</a> › <a href="#${esc(c.id)}">${esc(c.code)}</a> › ${esc(chName(h))}</div>
   <h1 style="font-size:clamp(26px,3.6vw,40px)">${ch.title}</h1><p class="mute" style="margin:0">${h.minutes} min de lecture · ${h.sections.length} sections · ${Math.round(chProg(c,h)*100)} % lu</p>
   <nav class="tabs">${T.map(t=>`<a href="#${esc(c.id)}-${esc(id)}${t[0]==='lire'?'':'-'+t[0]}" class="${t[0]===tab?'on':''}">${t[1]}${t[2]?` <span>${t[2]}</span>`:''}</a>`).join('')}</nav>
  </div></section><div class="wrap" id="tab"></div>`;
- const el=$('#tab');({lire:readTab,quiz:quizTab,lexique:lexTab,check:checkTab,res:resTab})[tab](el,c,h,ch,k)}
+ const el=$('#tab');({lire:readTab,quiz:quizTab,exos:exoTab,lexique:lexTab,check:checkTab,res:resTab})[tab](el,c,h,ch,k)}
 function blk(b){switch(b.t){
  case'h2':return`<h2>${b.x}</h2>`;case'h3':return`<h3>${b.x}</h3>`;case'h4':return`<h4>${b.x}</h4>`;
  case'lead':return`<p class="lead">${b.x}</p>`;case'small':return`<p class="small">${b.x}</p>`;case'cap':return`<p class="cap">${b.x}</p>`;
@@ -340,7 +346,7 @@ function readTab(el,c,h,ch,k){const secs=[[]];for(const b of ch.blocks){if(b.t==
  const nav=()=>`${secs.slice(1).map((s,i)=>`<button data-go="${i}" class="${rd().includes(i)?'ok':''}">${rd().includes(i)?'✓ ':''}${i+1}</button>`).join('')}`;
  const all=C.idx[c.id].chapters,pos=all.findIndex(x=>x.id===h.id),nx=all[pos+1];
  el.innerHTML=`${n?`<nav class="secnav" aria-label="Sections">${nav()}</nav>`:''}<article class="read">${secs.map((s,i)=>`<section data-s="${i}">${s.map(blk).join('')}${i&&n?`<div class="markrow"><button class="btn sm" data-read="${i-1}"></button></div>`:''}</section>`).join('')}
-  <div class="panel"><h3>Et maintenant ?</h3><div class="row">${ch.quiz.length?`<a class="btn pri" href="#${esc(c.id)}-${esc(h.id)}-quiz">Passer au quiz</a>`:''}${nx?`<a class="btn" href="#${esc(c.id)}-${esc(nx.id)}">${esc(chName(nx))} →</a>`:`<a class="btn" href="#${esc(c.id)}">Retour à la carte</a>`}</div></div></article>`;
+  <div class="panel"><h3>Et maintenant ?</h3><div class="row">${ch.quiz.length?`<a class="btn pri" href="#${esc(c.id)}-${esc(h.id)}-quiz">Passer au quiz</a>`:''}${ch.qcm?.length?`<a class="btn" href="#${esc(c.id)}-${esc(h.id)}-exos">Faire les exercices</a>`:''}${nx?`<a class="btn" href="#${esc(c.id)}-${esc(nx.id)}">${esc(chName(nx))} →</a>`:`<a class="btn" href="#${esc(c.id)}">Retour à la carte</a>`}</div></div></article>`;
  $$('.svgw svg,.cellfig svg',el).forEach(s=>{const w=parseFloat(s.dataset.w);if(w){s.style.maxWidth=Math.round(w*1.45)+'px';if(w>380)s.classList.add('big')}});
  const paint=()=>{$$('[data-read]',el).forEach(b=>{const on=rd().includes(+b.dataset.read);b.classList.toggle('done',on);b.textContent=on?'✓ Section lue':'J’ai lu cette section · +10 XP'});const sn=$('.secnav',el);if(sn)sn.innerHTML=nav()};
  paint();
@@ -355,12 +361,60 @@ function quizTab(el,c,h,ch,k){const st=()=>P.quiz[k]||(P.quiz[k]={});
   el.innerHTML=`<div class="read"><h2 style="margin-top:0">${ch.quizTitle||'Quiz'}</h2><p class="mute">Répondez de tête ou par écrit, puis révélez le corrigé et évaluez-vous honnêtement. ${ok} / ${ch.quiz.length} maîtrisées · 15 XP par question maîtrisée.</p>
   ${ch.quiz.map((q,i)=>`<div class="qa ${s[i]===1?'k1':s[i]===0?'k0':''}"><p style="margin-top:0"><b>Question ${i+1}.</b> ${q.q}</p>
    ${s[i]===undefined&&!open.has(i)?`<button class="btn sm" data-show="${i}">Voir le corrigé</button>`:`<div class="ans"><b>Corrigé.</b> ${q.a}<div class="row" style="margin-top:12px"><button class="btn sm${s[i]===1?' pri':''}" data-k="${i}" data-v="1">Je savais</button><button class="btn sm" data-k="${i}" data-v="0">À revoir</button>${s[i]===1?'<span class="tag" style="color:var(--ok)">Maîtrisée</span>':s[i]===0?'<span class="tag" style="color:var(--brown)">À revoir</span>':''}</div></div>`}</div>`).join('')}
-  <div class="row"><a class="btn" href="#${esc(c.id)}-${esc(h.id)}-lexique">Jouer avec le lexique</a><a class="btn" href="#${esc(c.id)}">Retour à la carte</a></div></div>`};
+  <div class="row">${ch.qcm?.length?`<a class="btn pri" href="#${esc(c.id)}-${esc(h.id)}-exos">Faire les exercices</a>`:''}<a class="btn" href="#${esc(c.id)}-${esc(h.id)}-lexique">Jouer avec le lexique</a><a class="btn" href="#${esc(c.id)}">Retour à la carte</a></div></div>`};
  const open=new Set();paint();
  el.addEventListener('click',e=>{const sh=e.target.closest('[data-show]');if(sh){open.add(+sh.dataset.show);paint();return}
   const b=e.target.closest('[data-k]');if(!b)return;gain();st()[b.dataset.k]=+b.dataset.v;
   if(Object.values(st()).filter(v=>v===1).length>=ch.quiz.length)P.flag['quiz:'+k]=1;
   settle();const y=scrollY;paint();scrollTo(0,y)})}
+const nf=n=>String(Math.round(n*100)/100).replace('.',',');
+const NIV={1:'Niveau 1 · comprendre',2:'Niveau 2 · appliquer',3:'Niveau 3 · décider'};
+function exoTab(el,c,h,ch,k){const Q=ch.qcm||[],X=ch.exos||[],mq=()=>P.qcm[k]||(P.qcm[k]={}),mx=()=>P.exo[k]||(P.exo[k]={});
+ let ans={},ord=[],list=[];const open=new Set();
+ const start=l=>{list=l;ans={};ord=Q.map(q=>shuffle(q.c.map((_,j)=>j)))};
+ const qHtml=i=>{const q=Q[i],a=ans[i],done=a!==undefined;
+  return`<div class="qa ${done?(a===q.ok?'k1':'k0'):''}" data-q="${i}"><p style="margin-top:0"><b>${i+1}.</b> ${q.q}${!done&&mq()[i]===1?' <span class="tag" style="color:var(--ok)">Déjà réussie</span>':''}</p>
+   <div class="g-opts">${ord[i].map(j=>`<button class="opt${done&&j===q.ok?' good':''}${done&&j===a&&a!==q.ok?' bad':''}" data-qo="${j}"${done?' disabled':''}>${q.c[j]}</button>`).join('')}</div>
+   <div aria-live="polite">${done?`<div class="ans"><b style="color:var(--${a===q.ok?'ok':'brown'})">${a===q.ok?'Exact.':'Pas cette fois.'}</b> ${q.e}</div>`:''}</div></div>`};
+ const res=()=>{const n=list.length,d=list.filter(i=>ans[i]!==undefined).length,g=list.filter(i=>ans[i]===Q[i].ok).length;
+  if(d<n)return`<p class="mute">${d} / ${n} questions traitées</p>`;
+  return`<div class="panel"><h3>${g} / ${n}</h3><p>${g===n?'Tout est juste : passez aux exercices.':g>=n*.8?'Le chapitre est bien compris. Relisez les explications des questions manquées, puis passez aux exercices.':'Relisez les sections concernées avant de recommencer : les explications ci-dessus disent quoi revoir.'}</p><div class="row">${g<n?'<button class="btn sm pri" data-re="ko">Refaire les questions manquées</button>':''}<button class="btn sm" data-re="all">Tout refaire</button></div></div>`};
+ const xHtml=(x,i)=>{const s=mx()[i],o=open.has(i);
+  return`<div class="qa ${s===1?'k1':s===0?'k0':''}" data-x="${i}"><h3 style="margin-top:0">Exercice ${i+1} · ${x.titre}</h3><p class="small">${NIV[x.niveau]||''} · environ ${x.duree} min${s===1?' · <span class="tag" style="color:var(--ok)">Réussi</span>':s===0?' · <span class="tag" style="color:var(--brown)">À refaire</span>':''}</p>${x.enonce.map(blk).join('')}
+   ${o?`<div class="ans"><p style="margin-top:0"><b>Corrigé</b></p>${x.corrige.map(blk).join('')}<div class="row" style="margin-top:12px"><button class="btn sm${s===1?' pri':''}" data-xv="1">J’ai réussi</button><button class="btn sm" data-xv="0">À refaire</button><button class="btn sm" data-xt>Masquer le corrigé</button></div></div>`:'<button class="btn sm" data-xt>Voir le corrigé</button>'}</div>`};
+ const nOk=o=>Object.values(o).filter(v=>v===1).length;
+ const paint=()=>{el.innerHTML=`<div class="read">${Q.length?`<h2 style="margin-top:0">Questions à choix</h2><p class="mute">Une seule bonne réponse par question, avec l’explication aussitôt. <span id="nq"></span> · 5 XP par question réussie.</p>${list.map(qHtml).join('')}<div id="qres">${res()}</div>`:''}
+  ${X.length?`<h2>Exercices</h2><p class="mute">Faites le travail sur papier ou dans un tableur avant d’ouvrir le corrigé, puis comparez chaque étape. 20 XP par exercice réussi. Les entreprises et les chiffres sont fictifs.</p>${X.map(xHtml).join('')}`:''}
+  <div class="row"><a class="btn" href="#${esc(c.id)}-${esc(h.id)}">Relire le chapitre</a><a class="btn" href="#${esc(c.id)}">Retour à la carte</a></div></div>`;count()};
+ const count=()=>{const n=$('#nq',el);if(n)n.textContent=nOk(mq())+' / '+Q.length+' réussies'};
+ start(Q.map((_,i)=>i));paint();
+ el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.qo!==undefined){const d=b.closest('[data-q]'),i=+d.dataset.q;if(ans[i]!==undefined)return;ans[i]=+b.dataset.qo;gain();
+   if(ans[i]===Q[i].ok)mq()[i]=1;else if(mq()[i]!==1)mq()[i]=0;
+   if(nOk(mq())>=Q.length)P.flag['qcm:'+k]=1;settle();d.outerHTML=qHtml(i);$('#qres',el).innerHTML=res();count();return}
+  if(b.dataset.re){start(b.dataset.re==='ko'?list.filter(i=>ans[i]!==Q[i].ok):Q.map((_,i)=>i));paint();el.scrollIntoView();return}
+  const x=b.closest('[data-x]');if(!x)return;const i=+x.dataset.x;
+  if(b.dataset.xv!==undefined){gain();mx()[i]=+b.dataset.xv;settle()}else open.has(i)?open.delete(i):open.add(i);
+  x.outerHTML=xHtml(X[i],i)})}
+async function evalPage(c){const h0=location.hash;if(!C.idx[c.id]?.evaluation)return course(c);
+ app.innerHTML='<p class="wait">Ouverture de l’évaluation…</p>';const kk=c.id+'/evaluation';
+ try{if(!C.chap[kk])C.chap[kk]=await getJ(`donnees/${c.id}/evaluation.json`)}catch(e){app.innerHTML='<p class="wait">L’évaluation n’a pas pu être chargée. Rechargez la page pour réessayer.</p>';return}
+ if(location.hash!==h0)return;
+ const E=C.chap[kk],st=()=>P.eval[c.id]||(P.eval[c.id]={n:{}}),all=E.parties.flatMap(p=>p.questions),open=new Set();
+ let z=0;const num=E.parties.map(p=>p.questions.map(()=>z++));
+ app.innerHTML=`<section class="band" style="background:color-mix(in srgb,${col(c)} 16%,var(--sea))"><div class="wrap"><div class="crumb"><a href="#accueil">Mes cours</a> › <a href="#${esc(c.id)}">${esc(c.code)}</a> › Évaluation finale</div><h1 style="font-size:clamp(26px,3.6vw,40px)">Évaluation finale · ${E.titre}</h1><p style="margin:0;max-width:70ch">Durée conseillée : ${E.duree} · notée sur 20 · calculatrice ou tableur autorisé. Rédigez vos réponses, puis ouvrez chaque corrigé et attribuez-vous les points honnêtement.</p></div></section><div class="wrap"><div class="read" id="ev"></div></div>`;
+ const el=$('#ev'),sum=()=>all.reduce((a,_,i)=>a+(st().n[i]??0),0),dn=()=>all.filter((_,i)=>st().n[i]!==undefined).length;
+ const qH=i=>{const q=all[i],v=st().n[i],o=open.has(i)||v!==undefined,B=[[0,'Pas acquis'],[q.p/2,'En partie'],[q.p,'Acquis']];
+  return`<div class="qa ${v===undefined?'':v===q.p?'k1':'k0'}" data-e="${i}"><p style="margin-top:0"><b>Question ${i+1}.</b> ${q.q} <span class="mute">(${nf(q.p)} point${q.p>=2?'s':''})</span></p>${o?`<div class="ans"><p style="margin-top:0"><b>Corrigé</b></p>${q.a.map(blk).join('')}<div class="row" style="margin-top:12px">${B.map(b=>`<button class="btn sm${v===b[0]?' pri':''}" data-pt="${b[0]}">${b[1]} · ${nf(b[0])}</button>`).join('')}</div></div>`:'<button class="btn sm" data-see>Voir le corrigé</button>'}</div>`};
+ const rH=()=>{const s=sum(),d=dn(),b=st().best;
+  return`<div class="panel"><h3>${nf(s)} / 20</h3><p>${d<all.length?`${d} question${d>1?'s':''} notée${d>1?'s':''} sur ${all.length}.`:s>=14?'Le cours est acquis.':s>=10?'Reprenez les parties où vous avez perdu des points, puis recommencez.':'Refaites les exercices des chapitres avant de recommencer.'}${b!=null?` Meilleure note : ${nf(b)} / 20.`:''}</p><div class="row">${d?'<button class="btn sm" data-new>Recommencer l’évaluation</button>':''}<a class="btn sm" href="#${esc(c.id)}">Retour à la carte</a></div></div>`};
+ const paint=()=>{el.innerHTML=E.contexte.map(blk).join('')+E.parties.map((p,j)=>`<h2>${p.titre} <span class="mute" style="font-size:.7em">${nf(p.questions.reduce((a,q)=>a+q.p,0))} points</span></h2>${num[j].map(qH).join('')}`).join('')+`<div id="er">${rH()}</div>`};
+ paint();
+ el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.new!==undefined){st().n={};open.clear();save();paint();scrollTo(0,0);return}
+  const d=b.closest('[data-e]');if(!d)return;const i=+d.dataset.e;
+  if(b.dataset.pt!==undefined){gain();st().n[i]=+b.dataset.pt;if(dn()===all.length)st().best=Math.max(st().best??0,sum());settle()}else open.add(i);
+  d.outerHTML=qH(i);$('#er',el).innerHTML=rH()})}
 function lexTab(el,c,h,ch,k){const pool=C.idx[c.id].glossary||[],mine=pool.filter(t=>t[2]===h.id);
  el.innerHTML=`<div class="read"><div id="g"></div><details class="panel"><summary><b>Tout le lexique du chapitre</b> (${ch.glossary.length} termes)</summary><dl class="lex">${ch.glossary.map(t=>`<dt>${t[0]}</dt><dd>${t[1]}</dd>`).join('')}</dl></details></div>`;
  game($('#g',el),mine.length?mine:pool,pool,c)}

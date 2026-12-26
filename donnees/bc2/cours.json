@@ -22,7 +22,7 @@
    "id": "ch1",
    "num": 1,
    "title": "Construire un Business Circular Canvas adapté au modèle économique de la TPE",
-   "minutes": 31,
+   "minutes": 32,
    "sections": [
     "1. Le modèle économique : de quoi parle-t-on ?",
     "2. Le Business Model Canvas : neuf blocs pour décrire l’entreprise",
@@ -37,13 +37,15 @@
    "quiz": 5,
    "glossary": 13,
    "figures": 4,
-   "tables": 7
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch2",
    "num": 2,
    "title": "Choisir et justifier le statut juridique le plus adapté à son projet",
-   "minutes": 31,
+   "minutes": 32,
    "sections": [
     "1. Ce que le statut engage",
     "2. Panorama des statuts en 2026",
@@ -58,13 +60,15 @@
    "quiz": 5,
    "glossary": 15,
    "figures": 4,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch3",
    "num": 3,
    "title": "Planifier les étapes de création ou de reprise avec un diagramme de Gantt",
-   "minutes": 30,
+   "minutes": 31,
    "sections": [
     "1. Pourquoi planifier une création ou une reprise",
     "2. Découper le projet : l’organigramme des tâches",
@@ -79,7 +83,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 4,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch4",
@@ -100,7 +106,9 @@
    "quiz": 5,
    "glossary": 15,
    "figures": 4,
-   "tables": 7
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch5",
@@ -121,13 +129,15 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 8
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch6",
    "num": 6,
    "title": "Préparer et réaliser un pitch de présentation efficace pour des investisseurs ou partenaires",
-   "minutes": 36,
+   "minutes": 37,
    "sections": [
     "1. Le pitch : à quoi il sert et sous quelles formes",
     "2. Analyser son public avant d’écrire une ligne",
@@ -142,13 +152,15 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 8
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch7",
    "num": 7,
    "title": "Développer son réseau professionnel et ses partenariats stratégiques",
-   "minutes": 34,
+   "minutes": 35,
    "sections": [
     "1. Pourquoi le réseau est un actif de la TPE",
     "2. Panorama des réseaux utiles à une TPE",
@@ -162,13 +174,15 @@
    "quiz": 5,
    "glossary": 12,
    "figures": 3,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch8",
    "num": 8,
    "title": "Piloter la mise en œuvre opérationnelle du projet d’entreprise",
-   "minutes": 32,
+   "minutes": 33,
    "sections": [
     "1. Du plan à l’exécution : pourquoi les plans échouent",
     "2. Organiser le système de pilotage",
@@ -183,7 +197,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 4,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   }
  ],
  "glossary": [
@@ -742,5 +758,6 @@
    "Rendez-vous périodique où le dirigeant examine les résultats, les risques et les leviers, et décide de poursuivre, d’ajuster ou d’arrêter.",
    "ch8"
   ]
- ]
+ ],
+ "evaluation": 12
 }

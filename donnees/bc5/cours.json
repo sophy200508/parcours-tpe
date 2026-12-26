@@ -35,13 +35,15 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 6
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch2",
    "num": 2,
    "title": "Identifier et gérer les parties prenantes du projet",
-   "minutes": 18,
+   "minutes": 19,
    "sections": [
     "1. Qu’est-ce qu’une partie prenante ?",
     "2. Cartographier les parties prenantes du Fournil",
@@ -54,13 +56,15 @@
    "quiz": 5,
    "glossary": 13,
    "figures": 3,
-   "tables": 5
+   "tables": 5,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch3",
    "num": 3,
    "title": "Définir et mesurer des KPI RSE",
-   "minutes": 19,
+   "minutes": 20,
    "sections": [
     "1. Du principe à l’indicateur",
     "2. Trois référentiels pour ne pas tout inventer",
@@ -73,13 +77,15 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 6
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch4",
    "num": 4,
    "title": "Appliquer la méthode PDCA aux pratiques écoresponsables",
-   "minutes": 19,
+   "minutes": 20,
    "sections": [
     "1. Le PDCA, du coup d’éclat à l’amélioration continue",
     "2. Premier cycle : l’énergie du fournil",
@@ -92,13 +98,15 @@
    "quiz": 5,
    "glossary": 12,
    "figures": 3,
-   "tables": 6
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch5",
    "num": 5,
    "title": "Communiquer de manière transparente et authentique sur les engagements RSE",
-   "minutes": 17,
+   "minutes": 18,
    "sections": [
     "1. Pourquoi la transparence",
     "2. Le cadre : ce que la loi interdit",
@@ -111,7 +119,9 @@
    "quiz": 5,
    "glossary": 12,
    "figures": 2,
-   "tables": 5
+   "tables": 5,
+   "qcm": 6,
+   "exos": 2
   }
  ],
  "glossary": [
@@ -440,5 +450,6 @@
    "Quelques règles écrites que l’entreprise applique à tout message sur ses engagements, avec une personne qui valide.",
    "ch5"
   ]
- ]
+ ],
+ "evaluation": 14
 }

@@ -22,7 +22,7 @@
    "id": "ch1",
    "num": 1,
    "title": "Élaborer le plan de financement initial et identifier les sources de financement",
-   "minutes": 24,
+   "minutes": 25,
    "sections": [
     "1. Pourquoi un plan de financement",
     "2. Recenser les besoins",
@@ -36,13 +36,15 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch2",
    "num": 2,
    "title": "Construire le business plan financier sur 3 ans",
-   "minutes": 28,
+   "minutes": 29,
    "sections": [
     "1. Trois documents qui se parlent",
     "2. Écrire les hypothèses",
@@ -57,13 +59,15 @@
    "quiz": 5,
    "glossary": 13,
    "figures": 3,
-   "tables": 6
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch3",
    "num": 3,
    "title": "Le besoin en fonds de roulement",
-   "minutes": 17,
+   "minutes": 18,
    "sections": [
     "1. Le cycle d’exploitation",
     "2. Calculer le BFR d’exploitation",
@@ -78,13 +82,15 @@
    "quiz": 5,
    "glossary": 12,
    "figures": 3,
-   "tables": 6
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch4",
    "num": 4,
    "title": "Suivre et optimiser la trésorerie au quotidien",
-   "minutes": 23,
+   "minutes": 24,
    "sections": [
     "1. Résultat, CAF et trésorerie : trois chiffres différents",
     "2. Prolonger le budget sur l’année 2",
@@ -100,13 +106,15 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch5",
    "num": 5,
    "title": "Calculer le retour sur investissement (ROI) des actions et des projets",
-   "minutes": 20,
+   "minutes": 21,
    "sections": [
     "1. Trois questions avant d’investir",
     "2. La méthode : coût complet et raisonnement différentiel",
@@ -121,7 +129,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 3,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch6",
@@ -141,13 +151,15 @@
    "quiz": 5,
    "glossary": 11,
    "figures": 3,
-   "tables": 8
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch7",
    "num": 7,
    "title": "Mettre en place un tableau de bord de reporting avec des KPI financiers",
-   "minutes": 20,
+   "minutes": 21,
    "sections": [
     "1. Du business plan au pilotage",
     "2. Choisir une douzaine d’indicateurs",
@@ -161,7 +173,9 @@
    "quiz": 5,
    "glossary": 13,
    "figures": 3,
-   "tables": 6
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
   }
  ],
  "glossary": [
@@ -620,5 +634,6 @@
    "Demande faite au dépôt des comptes pour qu’ils ne soient pas consultables par le public.",
    "ch7"
   ]
- ]
+ ],
+ "evaluation": 14
 }

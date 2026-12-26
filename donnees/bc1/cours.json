@@ -25,7 +25,7 @@
    "id": "ch1",
    "num": 1,
    "title": "Réaliser une analyse macro-environnementale avec la méthode PESTEL",
-   "minutes": 17,
+   "minutes": 18,
    "sections": [
     "1. Définition, origine et place dans la démarche",
     "2. Les six dimensions en détail",
@@ -37,7 +37,9 @@
    "quiz": 5,
    "glossary": 11,
    "figures": 2,
-   "tables": 8
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch2",
@@ -57,13 +59,15 @@
    "quiz": 5,
    "glossary": 11,
    "figures": 3,
-   "tables": 11
+   "tables": 11,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch3",
    "num": 3,
    "title": "Effectuer un benchmark concurrentiel approfondi pour positionner son offre",
-   "minutes": 14,
+   "minutes": 16,
    "sections": [
     "1. Définition, origines et types de benchmark",
     "2. La démarche en six étapes",
@@ -75,13 +79,15 @@
    "quiz": 5,
    "glossary": 12,
    "figures": 3,
-   "tables": 7
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch4",
    "num": 4,
    "title": "Concevoir et mener une étude de marché (quantitative et qualitative)",
-   "minutes": 18,
+   "minutes": 19,
    "sections": [
     "1. Rôle et démarche de l’étude de marché",
     "2. L’étude documentaire : exploiter l’existant",
@@ -95,13 +101,15 @@
    "quiz": 5,
    "glossary": 13,
    "figures": 2,
-   "tables": 9
+   "tables": 9,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch5",
    "num": 5,
    "title": "Construire des personas clients pour segmenter et cibler son marché",
-   "minutes": 24,
+   "minutes": 25,
    "sections": [
     "1. Segmenter, cibler, positionner : la démarche STP",
     "2. Les segments de clientèle de Nora",
@@ -115,7 +123,9 @@
    "quiz": 5,
    "glossary": 14,
    "figures": 4,
-   "tables": 10
+   "tables": 10,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch6",
@@ -136,13 +146,15 @@
    "quiz": 5,
    "glossary": 19,
    "figures": 4,
-   "tables": 9
+   "tables": 9,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch7",
    "num": 7,
    "title": "Mettre en place une veille stratégique assistée par l’intelligence artificielle",
-   "minutes": 26,
+   "minutes": 27,
    "sections": [
     "1. Comprendre la veille stratégique",
     "2. Le cycle de la veille",
@@ -157,13 +169,15 @@
    "quiz": 5,
    "glossary": 10,
    "figures": 2,
-   "tables": 11
+   "tables": 11,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch8",
    "num": 8,
    "title": "Identifier et analyser les circuits de fabrication, de distribution et de commercialisation",
-   "minutes": 25,
+   "minutes": 26,
    "sections": [
     "1. Comprendre les circuits et la chaîne de valeur",
     "2. Cartographier la filière et les approvisionnements",
@@ -178,13 +192,15 @@
    "quiz": 5,
    "glossary": 16,
    "figures": 2,
-   "tables": 10
+   "tables": 10,
+   "qcm": 6,
+   "exos": 2
   },
   {
    "id": "ch9",
    "num": 9,
    "title": "Synthétiser les informations clés pour orienter les décisions stratégiques de création ou reprise",
-   "minutes": 56,
+   "minutes": 57,
    "sections": [
     "1. Des données à la décision",
     "2. Le tableau de synthèse : une ligne par outil",
@@ -198,7 +214,9 @@
    "quiz": 5,
    "glossary": 42,
    "figures": 3,
-   "tables": 18
+   "tables": 18,
+   "qcm": 6,
+   "exos": 2
   }
  ],
  "glossary": [
@@ -992,5 +1010,6 @@
    "Calcul qui fait varier une seule hypothèse à la fois, autour du scénario réaliste, et mesure l’effet sur le résultat (dans le fil rouge, le reste pour vivre).",
    "ch9"
   ]
- ]
+ ],
+ "evaluation": 12
 }
