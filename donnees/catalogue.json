@@ -40,6 +40,14 @@
    "resume": "17 h de formation et de tutorat : RSE et ISO 26000 dans la stratégie, parties prenantes et matérialité, KPI RSE et bilan carbone simplifié, méthode PDCA appliquée aux pratiques écoresponsables, communication transparente et sans écoblanchiment.",
    "couleur": "#4d7c2a",
    "prevus": []
+  },
+  {
+   "id": "mt",
+   "code": "MT",
+   "title": "Projet entrepreneurial et IA (fil rouge)",
+   "resume": "12 h de formation et de tutorat : conduire le projet de bout en bout, Executive Summary, Business Circular Canvas, Business Plan, pitch d’une minute et soutenance de 20 minutes, avec l’IA générative à chaque étape.",
+   "couleur": "#2b4c7e",
+   "prevus": []
   }
  ]
 }

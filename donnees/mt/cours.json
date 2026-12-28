@@ -1,0 +1,290 @@
+{
+ "id": "mt",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "Un projet, cinq productions, un jury",
+   "minutes": 6,
+   "sections": [
+    "1. Pourquoi un module « fil rouge »",
+    "2. Cinq productions, dans cet ordre",
+    "3. Le fil rouge de l’exemple : le dossier de Nora",
+    "4. La place de l’IA dans ce module",
+    "5. Ce que le jury attend, et comment utiliser ce cours"
+   ],
+   "quiz": 0,
+   "glossary": 0,
+   "figures": 2,
+   "tables": 1
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Conduire le projet de bout en bout, avec l’IA comme assistante",
+   "minutes": 10,
+   "sections": [
+    "1. Un projet, pas une suite de devoirs",
+    "2. Le rétroplanning : partir de la fin",
+    "3. Le dossier de preuves : chaque chiffre a une source",
+    "4. L’IA comme assistante : ce qu’elle fait bien, ce qu’elle fait mal",
+    "5. Une demande en quatre parties",
+    "6. Les règles à respecter et le registre d’usage"
+   ],
+   "quiz": 5,
+   "glossary": 7,
+   "figures": 2,
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Rédiger l’Executive Summary",
+   "minutes": 9,
+   "sections": [
+    "1. À quoi sert le résumé, et ce qu’il n’est pas",
+    "2. Les sept rubriques",
+    "3. Choisir six à huit chiffres",
+    "4. Le résumé de Nora",
+    "5. De la première version à la version finale",
+    "6. Avec l’IA : resserrer, tester, mais pas inventer"
+   ],
+   "quiz": 5,
+   "glossary": 3,
+   "figures": 0,
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Formaliser le modèle économique dans le Business Circular Canvas",
+   "minutes": 7,
+   "sections": [
+    "1. Le canevas en bref",
+    "2. Le canevas de Nora, version d’avril 2027",
+    "3. Mettre le canevas à jour",
+    "4. Contrôler le canevas en dix points",
+    "5. Lire le canevas à voix haute, en deux minutes",
+    "6. Avec l’IA : un regard extérieur sur le canevas"
+   ],
+   "quiz": 5,
+   "glossary": 5,
+   "figures": 1,
+   "tables": 5,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Construire le Business Plan complet, stratégique et financier",
+   "minutes": 9,
+   "sections": [
+    "1. Un dossier, deux parties, un seul récit",
+    "2. Le sommaire : chaque partie vient d’un bloc",
+    "3. La partie stratégique : expliquer vos choix",
+    "4. La partie financière : faire parler les tableaux",
+    "5. Le contrôle croisé en douze points",
+    "6. Les annexes, la forme et l’IA"
+   ],
+   "quiz": 5,
+   "glossary": 5,
+   "figures": 1,
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Préparer et réaliser un pitch d’une minute",
+   "minutes": 8,
+   "sections": [
+    "1. À quoi sert un pitch d’une minute",
+    "2. Cinq temps, cent cinquante mots",
+    "3. Le pitch de Nora",
+    "4. La voix, le regard, le corps",
+    "5. Répéter avec méthode",
+    "6. Avec l’IA : un partenaire de répétition"
+   ],
+   "quiz": 5,
+   "glossary": 4,
+   "figures": 1,
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch6",
+   "num": 6,
+   "title": "Soutenir le projet : vingt minutes, puis les questions du jury",
+   "minutes": 9,
+   "sections": [
+    "1. Ce qui se joue en vingt minutes",
+    "2. Le plan de l’exposé et le découpage du temps",
+    "3. Des diapositives qui soutiennent la parole",
+    "4. Les questions du jury : une banque de vingt réponses",
+    "5. La soutenance blanche et le jour de l’épreuve",
+    "6. Avec l’IA, puis après la soutenance"
+   ],
+   "quiz": 5,
+   "glossary": 5,
+   "figures": 1,
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
+  }
+ ],
+ "glossary": [
+  [
+   "Rétroplanning",
+   "Calendrier construit à l’envers, en partant de la date finale pour fixer les dates intermédiaires.",
+   "ch1"
+  ],
+  [
+   "Jalon",
+   "Date à laquelle un document précis doit être terminé et montré à quelqu’un.",
+   "ch1"
+  ],
+  [
+   "IA générative",
+   "Outil qui produit du texte, des images ou du code à partir d’une demande rédigée en langage courant.",
+   "ch1"
+  ],
+  [
+   "Prompt",
+   "Demande écrite adressée à un outil d’IA. Ce cours dit aussi « demande ».",
+   "ch1"
+  ],
+  [
+   "Hallucination",
+   "Réponse fausse mais plausible produite par un outil d’IA, par exemple un chiffre ou une référence inventés.",
+   "ch1"
+  ],
+  [
+   "Registre d’usage de l’IA",
+   "Tableau où l’on note chaque usage d’un outil d’IA dans le projet et les vérifications faites.",
+   "ch1"
+  ],
+  [
+   "Donnée personnelle",
+   "Toute information qui se rapporte à une personne identifiée ou identifiable.",
+   "ch1"
+  ],
+  [
+   "Executive Summary",
+   "Résumé d’une page placé en tête du Business Plan, qui présente le projet, ses chiffres clés et la demande faite au lecteur. On dit aussi « résumé opérationnel ».",
+   "ch2"
+  ],
+  [
+   "Chiffre clé",
+   "Chiffre que le lecteur doit retenir, repris à l’identique dans tout le dossier.",
+   "ch2"
+  ],
+  [
+   "Demande",
+   "Ce que le porteur de projet attend du lecteur : un prêt, un accord, un avis.",
+   "ch2"
+  ],
+  [
+   "Modèle économique",
+   "Façon dont une entreprise crée de la valeur pour ses clients, la leur apporte et en tire un revenu.",
+   "ch3"
+  ],
+  [
+   "Business Model Canvas",
+   "Schéma en neuf cases qui décrit un modèle économique sur une page.",
+   "ch3"
+  ],
+  [
+   "Business Circular Canvas",
+   "Canevas qui ajoute au modèle classique les boucles de matière et d’énergie et les effets sur le territoire et l’environnement.",
+   "ch3"
+  ],
+  [
+   "Proposition de valeur",
+   "Ce que l’entreprise apporte à un client précis, et que ce client ne trouve pas aussi bien ailleurs.",
+   "ch3"
+  ],
+  [
+   "Boucle",
+   "Circuit par lequel une matière, un produit ou une énergie est réutilisé au lieu d’être perdu.",
+   "ch3"
+  ],
+  [
+   "Business Plan",
+   "Dossier qui présente un projet d’entreprise, sa stratégie et ses prévisions financières, en général sur trois ans. On dit aussi « plan d’affaires ».",
+   "ch4"
+  ],
+  [
+   "Hypothèse",
+   "Choix chiffré sur lequel repose une prévision : un prix, un nombre de clients, un taux.",
+   "ch4"
+  ],
+  [
+   "Contrôle croisé",
+   "Vérification qu’une même information est identique partout où elle apparaît.",
+   "ch4"
+  ],
+  [
+   "Scénario",
+   "Jeu d’hypothèses cohérent : réaliste, pessimiste ou optimiste.",
+   "ch4"
+  ],
+  [
+   "Annexe",
+   "Pièce justificative placée à la fin du dossier : devis, bail, bilans, lettre d’intention.",
+   "ch4"
+  ],
+  [
+   "Pitch",
+   "Présentation orale très courte d’un projet, destinée à faire comprendre et à donner envie d’en savoir plus.",
+   "ch5"
+  ],
+  [
+   "Accroche",
+   "Première phrase du pitch, qui capte l’attention par un fait, un chiffre ou une image.",
+   "ch5"
+  ],
+  [
+   "Débit",
+   "Nombre de mots prononcés par minute.",
+   "ch5"
+  ],
+  [
+   "Appel à l’action",
+   "Dernière phrase du pitch, qui dit ce que l’on attend de l’auditeur.",
+   "ch5"
+  ],
+  [
+   "Soutenance",
+   "Présentation orale d’un projet devant un jury, suivie d’un échange de questions et de réponses.",
+   "ch6"
+  ],
+  [
+   "Fil conducteur",
+   "Idée principale qui relie toutes les parties d’un exposé.",
+   "ch6"
+  ],
+  [
+   "Soutenance blanche",
+   "Répétition générale faite dans les conditions de l’épreuve, devant un public qui joue le jury.",
+   "ch6"
+  ],
+  [
+   "Banque de questions",
+   "Liste des questions probables du jury, avec une réponse préparée pour chacune.",
+   "ch6"
+  ],
+  [
+   "Retour d’expérience",
+   "Bilan écrit, après l’épreuve, de ce qui a marché et de ce qu’il faut changer.",
+   "ch6"
+  ]
+ ],
+ "evaluation": 11
+}

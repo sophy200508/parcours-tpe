@@ -483,7 +483,10 @@ const ASSETS={'fichiers/bc3/Modele-financier-Fournil-des-Halles-BC3.xlsx':'/_blo
  'fichiers/bc4/Gabarit-pitch-deck-commercial-BC4.pptx':'/_blob/4d998cd85abc417cc8c8b5adadfc2b65',
  'fichiers/bc4/Calendrier-editorial-CRM-Fournil-BC4.xlsx':'/_blob/60846a6437c69d78f3ba5bc96553ae72',
  'fichiers/bc5/Classeur-pilotage-RSE-Fournil-BC5.xlsx':'/_blob/347fde3e1ff8b43ecfa763e59762e8fa',
- 'fichiers/bc5/Gabarit-bilan-RSE-une-page-BC5.docx':'/_blob/84a7d2d1c4fa493d579c8e0c6765b7c3'};
+ 'fichiers/bc5/Gabarit-bilan-RSE-une-page-BC5.docx':'/_blob/84a7d2d1c4fa493d579c8e0c6765b7c3',
+ 'fichiers/mt/Classeur-suivi-projet-MT.xlsx':'/_blob/aa4f92ebda713275a779ab62da183626',
+ 'fichiers/mt/Modele-Executive-Summary-MT.docx':'/_blob/e7c7812e335204be889379934aa2f46d',
+ 'fichiers/mt/Diaporama-soutenance-MT.pptx':'/_blob/bae0610ddce84e31d9c1cd4970c3a86f'};
 document.addEventListener('click',async e=>{const a=e.target.closest('a[data-file]');if(!a||!window.claude?.use)return;e.preventDefault();
  const st=a.parentElement.querySelector('.dlst'),say=t=>{if(st)st.textContent=t};say('');
  try{const d=await claude.use('downloads');if(!d){say('Téléchargement indisponible dans cette vue.');return}
