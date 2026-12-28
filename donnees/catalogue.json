@@ -48,6 +48,14 @@
    "resume": "12 h de formation et de tutorat : conduire le projet de bout en bout, Executive Summary, Business Circular Canvas, Business Plan, pitch d’une minute et soutenance de 20 minutes, avec l’IA générative à chaque étape.",
    "couleur": "#2b4c7e",
    "prevus": []
+  },
+  {
+   "id": "f1",
+   "code": "F1",
+   "title": "Se positionner sur le marché des solutions d’intelligence artificielle",
+   "resume": "15 h de formation et de tutorat : analyser le marché des solutions d’IA pour les TPE et PME, distinguer les offres, choisir une niche métier et un cœur de cible, définir son offre et ses modèles économiques, identifier les coûts récurrents.",
+   "couleur": "#0f6e8c",
+   "prevus": []
   }
  ]
 }

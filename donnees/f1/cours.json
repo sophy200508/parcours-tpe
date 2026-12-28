@@ -1,0 +1,391 @@
+{
+ "id": "f1",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": 0,
+   "title": "Trouver sa place avant de vendre",
+   "minutes": 5,
+   "sections": [
+    "1. Pourquoi commencer par le positionnement",
+    "2. Le parcours en six chapitres",
+    "3. Le fil rouge de l’exemple : le projet d’Élise",
+    "4. Des prix réels, datés, à relire",
+    "5. Comment travailler avec ce support"
+   ],
+   "quiz": 0,
+   "glossary": 0,
+   "figures": 1,
+   "tables": 1
+  },
+  {
+   "id": "ch1",
+   "num": 1,
+   "title": "Le marché des solutions d’IA pour les TPE et PME : besoins et demande",
+   "minutes": 10,
+   "sections": [
+    "1. De quoi parle-t-on ?",
+    "2. Où en sont les entreprises : les chiffres",
+    "3. Les besoins, fonction par fonction",
+    "4. Ce qui retient les entreprises",
+    "5. Mesurer la demande dans votre zone",
+    "6. Le cadre : règles et soutiens publics"
+   ],
+   "quiz": 5,
+   "glossary": 7,
+   "figures": 1,
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch2",
+   "num": 2,
+   "title": "Les acteurs du marché et leurs pratiques tarifaires",
+   "minutes": 8,
+   "sections": [
+    "1. Qui vend quoi : la carte des acteurs",
+    "2. La place d’un indépendant",
+    "3. Relever les prix : la méthode",
+    "4. Les cinq façons de facturer",
+    "5. Lire l’offre d’un concurrent",
+    "6. La carte de positionnement"
+   ],
+   "quiz": 5,
+   "glossary": 7,
+   "figures": 0,
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch3",
+   "num": 3,
+   "title": "Les cinq familles d’offres : de l’automatisation au logiciel en ligne",
+   "minutes": 9,
+   "sections": [
+    "1. Cinq familles, du plus léger au plus lourd",
+    "2. L’automatisation",
+    "3. Le site internet avec assistant",
+    "4. L’application métier",
+    "5. L’ERP, ou progiciel de gestion intégré",
+    "6. Le logiciel en ligne (SaaS)",
+    "7. Comparer et choisir"
+   ],
+   "quiz": 5,
+   "glossary": 8,
+   "figures": 1,
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch4",
+   "num": 4,
+   "title": "Choisir une niche métier et un cœur de cible",
+   "minutes": 8,
+   "sections": [
+    "1. Pourquoi se concentrer",
+    "2. Trouver des niches possibles",
+    "3. La grille de choix : cinq critères",
+    "4. Du métier au cœur de cible",
+    "5. Le portrait du client idéal",
+    "6. Tester la niche avant de s’engager"
+   ],
+   "quiz": 5,
+   "glossary": 8,
+   "figures": 2,
+   "tables": 6,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch5",
+   "num": 5,
+   "title": "Définir son offre et ses modèles économiques",
+   "minutes": 10,
+   "sections": [
+    "1. De la compétence à l’offre",
+    "2. Quatre modèles économiques",
+    "3. Calculer son taux journalier",
+    "4. Construire un forfait",
+    "5. Le revenu récurrent : maintenance et abonnement",
+    "6. La grille tarifaire et la simulation sur douze mois"
+   ],
+   "quiz": 5,
+   "glossary": 9,
+   "figures": 1,
+   "tables": 8,
+   "qcm": 6,
+   "exos": 2
+  },
+  {
+   "id": "ch6",
+   "num": 6,
+   "title": "Identifier et maîtriser les coûts récurrents",
+   "minutes": 10,
+   "sections": [
+    "1. Trois familles de coûts récurrents",
+    "2. Les abonnements",
+    "3. L’usage des API",
+    "4. L’hébergement et le nom de domaine",
+    "5. Le tableau des coûts récurrents",
+    "6. La marge par client"
+   ],
+   "quiz": 5,
+   "glossary": 10,
+   "figures": 1,
+   "tables": 7,
+   "qcm": 6,
+   "exos": 2
+  }
+ ],
+ "glossary": [
+  [
+   "Intelligence artificielle générative",
+   "Famille d’outils qui produisent du texte, des images, du son ou du code à partir d’une consigne écrite en langage courant.",
+   "ch1"
+  ],
+  [
+   "Solution d’IA",
+   "Ensemble formé par un outil d’IA, son réglage, son raccordement aux outils du client et le service qui l’accompagne.",
+   "ch1"
+  ],
+  [
+   "Besoin",
+   "Problème rencontré par une entreprise, qu’elle l’exprime ou non.",
+   "ch1"
+  ],
+  [
+   "Demande",
+   "Besoin reconnu par l’entreprise, pour lequel elle est prête à payer.",
+   "ch1"
+  ],
+  [
+   "Marché utile",
+   "Part des entreprises d’un marché qui rencontrent réellement le problème visé.",
+   "ch1"
+  ],
+  [
+   "Marché accessible",
+   "Part du marché utile que vous pouvez atteindre et qui est prête à payer.",
+   "ch1"
+  ],
+  [
+   "Frein",
+   "Raison qui retient une entreprise d’acheter : doute sur l’utilité, manque de temps, coût, crainte pour les données.",
+   "ch1"
+  ],
+  [
+   "Éditeur",
+   "Entreprise qui conçoit un logiciel et le vend à de nombreux clients.",
+   "ch2"
+  ],
+  [
+   "Intégrateur",
+   "Prestataire qui installe, règle et relie des logiciels chez un client.",
+   "ch2"
+  ],
+  [
+   "Forfait",
+   "Prix fixe annoncé à l’avance pour un résultat décrit.",
+   "ch2"
+  ],
+  [
+   "Prix médian",
+   "Prix qui partage les relevés en deux moitiés : autant de prix au-dessus qu’en dessous.",
+   "ch2"
+  ],
+  [
+   "Carte de positionnement",
+   "Schéma à deux axes sur lequel on place ses concurrents et soi-même.",
+   "ch2"
+  ],
+  [
+   "Prix d’appel",
+   "Prix d’entrée bas, destiné à attirer, auquel s’ajoutent d’autres frais.",
+   "ch2"
+  ],
+  [
+   "Coût total sur douze mois",
+   "Somme de tout ce que le client paie la première année : mise en place, abonnements, outils.",
+   "ch2"
+  ],
+  [
+   "Automatisation",
+   "Enchaînement de tâches entre plusieurs logiciels, déclenché sans intervention humaine.",
+   "ch3"
+  ],
+  [
+   "Assistant de site",
+   "Outil de conversation placé sur un site, qui répond aux visiteurs à partir des informations de l’entreprise.",
+   "ch3"
+  ],
+  [
+   "Application métier",
+   "Logiciel construit pour un client, autour de sa façon de travailler.",
+   "ch3"
+  ],
+  [
+   "Progiciel de gestion intégré (ERP)",
+   "Logiciel qui réunit les grandes fonctions de l’entreprise autour d’une seule base de données.",
+   "ch3"
+  ],
+  [
+   "Logiciel en ligne (SaaS)",
+   "Logiciel utilisé par internet, sans installation, payé par abonnement.",
+   "ch3"
+  ],
+  [
+   "Base de connaissances",
+   "Ensemble des documents et des réponses dans lesquels un assistant va chercher.",
+   "ch3"
+  ],
+  [
+   "Sans code",
+   "Se dit d’un outil qui permet de construire sans écrire de programme.",
+   "ch3"
+  ],
+  [
+   "Revenu récurrent",
+   "Revenu qui revient chaque mois sans nouvelle vente : abonnement, maintenance.",
+   "ch3"
+  ],
+  [
+   "Segment",
+   "Groupe de clients qui ont des caractéristiques ou des besoins proches.",
+   "ch4"
+  ],
+  [
+   "Niche métier",
+   "Partie étroite d’un marché : un métier précis, avec un problème précis.",
+   "ch4"
+  ],
+  [
+   "Cible",
+   "Ensemble des clients à qui une offre peut convenir.",
+   "ch4"
+  ],
+  [
+   "Cœur de cible",
+   "Partie de la cible pour laquelle l’offre est la plus utile et la plus facile à vendre.",
+   "ch4"
+  ],
+  [
+   "Portrait du client idéal",
+   "Description d’une personne type du cœur de cible : situation, problème, objections, lieux où la rencontrer.",
+   "ch4"
+  ],
+  [
+   "Offre pilote",
+   "Première vente faite à quelques clients pour vérifier l’offre en conditions réelles.",
+   "ch4"
+  ],
+  [
+   "Prescripteur",
+   "Personne ou organisme qui recommande un prestataire à ses propres clients ou adhérents.",
+   "ch4"
+  ],
+  [
+   "Critère éliminatoire",
+   "Critère dont une note trop basse suffit à écarter un choix, quel que soit le total.",
+   "ch4"
+  ],
+  [
+   "Offre",
+   "Ce que vous vendez, décrit du point de vue du client : un résultat, un contenu, un délai, un prix.",
+   "ch5"
+  ],
+  [
+   "Modèle économique",
+   "Façon dont l’entreprise gagne de l’argent : ce qu’elle facture, à qui, à quel rythme.",
+   "ch5"
+  ],
+  [
+   "Taux journalier",
+   "Prix d’une journée de travail facturée, hors taxes.",
+   "ch5"
+  ],
+  [
+   "Jour facturable",
+   "Journée de travail qu’un client paie, par opposition au temps de prospection ou de gestion.",
+   "ch5"
+  ],
+  [
+   "Maintenance",
+   "Service mensuel qui garde une solution en état de marche : surveillance, corrections, petites évolutions.",
+   "ch5"
+  ],
+  [
+   "Abonnement",
+   "Prix fixe payé chaque mois pour un service continu, souvent avec un engagement de durée.",
+   "ch5"
+  ],
+  [
+   "Acompte",
+   "Part du prix versée à la commande, avant le début du travail.",
+   "ch5"
+  ],
+  [
+   "Diagnostic",
+   "Courte prestation payante qui précède une commande : observer, mesurer, proposer.",
+   "ch5"
+  ],
+  [
+   "Franchise en base de TVA",
+   "Régime qui dispense de facturer la TVA tant que le chiffre d’affaires reste sous un seuil.",
+   "ch5"
+  ],
+  [
+   "Coût récurrent",
+   "Dépense qui revient à intervalle régulier, le plus souvent chaque mois.",
+   "ch6"
+  ],
+  [
+   "Coût fixe",
+   "Coût qui ne dépend pas de l’activité : un abonnement, une assurance.",
+   "ch6"
+  ],
+  [
+   "Coût variable",
+   "Coût qui augmente avec l’usage : la consommation d’API.",
+   "ch6"
+  ],
+  [
+   "Jeton",
+   "Morceau de mot, unité de facturation des modèles de langage. En français, un mot compte souvent pour un peu plus d’un jeton.",
+   "ch6"
+  ],
+  [
+   "Jetons d’entrée et de sortie",
+   "Ce que l’on envoie au modèle, et ce qu’il produit. Les deux sont facturés, à des prix différents.",
+   "ch6"
+  ],
+  [
+   "Contexte",
+   "Tout ce que le modèle relit à chaque échange : consignes, documents, début de la conversation.",
+   "ch6"
+  ],
+  [
+   "Hébergement",
+   "Location d’un espace sur un serveur relié à internet, pour un site ou un programme.",
+   "ch6"
+  ],
+  [
+   "Nom de domaine",
+   "Adresse d’un site, louée à l’année.",
+   "ch6"
+  ],
+  [
+   "Marge",
+   "Ce qui reste du prix de vente une fois les coûts retirés.",
+   "ch6"
+  ],
+  [
+   "Plafond de dépense",
+   "Limite mensuelle fixée chez un fournisseur, au-delà de laquelle le service s’arrête ou alerte.",
+   "ch6"
+  ]
+ ],
+ "evaluation": 13
+}
